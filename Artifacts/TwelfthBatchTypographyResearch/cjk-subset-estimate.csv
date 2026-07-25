@@ -1,0 +1,10 @@
+axis,locale,full_file,full_bytes,corpus_unique_nonspace_characters,corpus_subset_bytes
+sans,zh-Hant,SourceHanSansTW-Bold.otf,5832296,165,44792
+sans,ja,SourceHanSansJP-Bold.otf,4665748,194,72952
+sans,ko,SourceHanSansKR-Bold.otf,4782548,131,34660
+serif,zh-Hant,SourceHanSerifTW-Bold.otf,8253648,165,63436
+serif,ja,SourceHanSerifJP-Bold.otf,6479516,194,102872
+serif,ko,SourceHanSerifKR-Bold.otf,7910576,131,59932
+TOTAL,,,37924332,,378644
+NET_NEW_VS_EXISTING_SOURCE_HAN_SERIF_TW,,,29670684,,
+CORPUS_NEW_IF_EXISTING_SERIF_TW_IS_RETAINED,,,,,315208

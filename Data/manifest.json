@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-07-17T19:05:05.539363+00:00",
+  "collection_method": "DuckDuckGo image discovery; local validation and perceptual deduplication",
+  "target_per_category": 50,
+  "categories": {
+    "zh": {
+      "label": "中文",
+      "count": 50,
+      "queries": [
+        "美术馆 展览 主视觉 海报",
+        "美術展 海報 直排 標題",
+        "展览海报 竖排 标题",
+        "藝術家 個展 海報",
+        "艺术展览 海报 设计",
+        "当代艺术 个展 海报",
+        "當代藝術 展覽 主視覺",
+        "藝術展覽 海報 設計"
+      ],
+      "ocr_languages": [
+        "zh-Hans"
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "count": 50,
+      "queries": [
+        "美術展 ポスター デザイン",
+        "展覧会 ポスター グラフィック",
+        "展覧会 縦書き ポスター",
+        "芸術祭 ポスター デザイン",
+        "美術館 企画展 ポスター",
+        "アート 展示 ポスター",
+        "現代美術 個展 ポスター"
+      ],
+      "ocr_languages": [
+        "ja-JP"
+      ]
+    },
+    "ko": {
+      "label": "한국어",
+      "count": 50,
+      "queries": [
+        "미술 전시 포스터 디자인",
+        "아트 페어 포스터 디자인",
+        "전시회 세로쓰기 포스터",
+        "미술관 기획전 포스터",
+        "현대미술 전시회 포스터",
+        "작가 개인전 포스터",
+        "예술 전시 포스터 타이포그래피"
+      ],
+      "ocr_languages": [
+        "ko-KR"
+      ]
+    },
+    "th": {
+      "label": "ไทย",
+      "count": 50,
+      "queries": [
+        "art exhibition poster Thai typography",
+        "โปสเตอร์ หอศิลป์ นิทรรศการ",
+        "โปสเตอร์ แสดงผลงาน ศิลปิน",
+        "โปสเตอร์ นิทรรศการ ศิลปะร่วมสมัย",
+        "โปสเตอร์ เทศกาลศิลปะ typography",
+        "ออกแบบโปสเตอร์ นิทรรศการศิลปะ",
+        "โปสเตอร์ นิทรรศการ ศิลปะ"
+      ],
+      "ocr_languages": [
+        "th-TH"
+      ]
+    },
+    "en": {
+      "label": "English",
+      "count": 50,
+      "queries": [
+        "museum art exhibition poster graphic design",
+        "artist solo exhibition poster",
+        "gallery exhibition poster experimental typography",
+        "art exhibition poster long title",
+        "contemporary art exhibition poster typography",
+        "art show poster vertical typography",
+        "modern art exhibition visual identity poster"
+      ],
+      "ocr_languages": [
+        "en-US"
+      ]
+    },
+    "es": {
+      "label": "Español",
+      "count": 50,
+      "queries": [
+        "cartel exposición de arte diseño",
+        "cartel museo exposición tipografía",
+        "cartel muestra individual artista",
+        "afiche exposición artística diseño",
+        "cartel festival de arte tipografía",
+        "cartel exposición arte contemporáneo",
+        "cartel exposición título largo"
+      ],
+      "ocr_languages": [
+        "es-ES"
+      ]
+    },
+    "ar": {
+      "label": "العربية",
+      "count": 50,
+      "queries": [
+        "دعوة معرض فن تشكيلي تصميم بوستر",
+        "بوستر معرض الخط العربي تصميم",
+        "ملصق افتتاح معرض الفن العربي",
+        "site:behance.net معرض فني بوستر عربي",
+        "site:behance.net Arabic art exhibition poster typography",
+        "Manually verified Arabic visual-art exhibition source"
+      ],
+      "ocr_languages": [
+        "ar-SA"
+      ]
+    },
+    "sv": {
+      "label": "Svenska",
+      "count": 50,
+      "queries": [
+        "affisch konstutställning design",
+        "utställningsaffisch konstmuseum",
+        "konstnär separatutställning affisch",
+        "museiutställning affisch typografi",
+        "svensk konstutställning poster",
+        "affisch samtidskonst utställning",
+        "konsthall utställning grafisk affisch"
+      ],
+      "ocr_languages": [
+        "sv-SE"
+      ]
+    },
+    "no": {
+      "label": "Norsk",
+      "count": 50,
+      "queries": [
+        "plakat kunstutstilling design",
+        "utstillingsplakat kunstmuseum",
+        "plakat samtidskunst utstilling",
+        "kunstner separatutstilling plakat",
+        "museumsutstilling plakat typografi",
+        "norsk kunstutstilling poster",
+        "kunsthall utstilling grafisk plakat"
+      ],
+      "ocr_languages": [
+        "nb-NO"
+      ]
+    },
+    "zh_en": {
+      "label": "中英混排",
+      "count": 50,
+      "queries": [
+        "當代藝術 展覽 海報 English",
+        "美术馆 展览 海报 中文 英文",
+        "香港 藝術展 海報 中文 English",
+        "台灣 美術館 展覽 主視覺 海報 英文",
+        "毕业展 海报 中文 English",
+        "展览 海报 中文 English 艺术",
+        "藝術節 主視覺 海報 中文 English",
+        "藝術家 個展 海報 English 中文"
+      ],
+      "ocr_languages": [
+        "zh-Hans",
+        "en-US"
+      ]
+    },
+    "ja_en": {
+      "label": "日英混排",
+      "count": 50,
+      "queries": [
+        "現代美術 展覧会 poster English 日本",
+        "美術館 企画展 ポスター 英文",
+        "グラフィック 展覧会 ポスター 日本語 English",
+        "展覧会 ポスター 英語 日本語 美術館",
+        "芸術祭 ポスター English 日本語",
+        "卒業制作展 ポスター English 日本語",
+        "Tokyo art exhibition poster Japanese typography"
+      ],
+      "ocr_languages": [
+        "ja-JP",
+        "en-US"
+      ]
+    }
+  },
+  "total": 550,
+  "rights_notice": "Downloaded images are an internal typography-research reference set. Copyright and permission to reuse remain with each linked source.",
+  "finalized_at": "2026-07-17T20:09:29.764290+00:00",
+  "validation": {
+    "native_script_audit": "Data/native_curation_audit.json",
+    "mixed_script_audit": "Data/mixed_curation_audit.json",
+    "ocr_layout": "Data/ocr_layout.json"
+  }
+}

@@ -1,0 +1,23 @@
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode build products and per-user state
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.xcresult
+*.xctestproducts
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.xcarchive
+
+# Local tooling caches
+__pycache__/
+*.py[cod]

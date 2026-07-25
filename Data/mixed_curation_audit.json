@@ -1,0 +1,1316 @@
+{
+  "zh_en": {
+    "selected": 50,
+    "ocr_confirmed_both_scripts": 50,
+    "fallback_count": 0,
+    "items": [
+      {
+        "id": "zh_en_001",
+        "confirmed": true,
+        "score": 126.22,
+        "script_counts": {
+          "han": 165,
+          "kana": 21,
+          "latin": 501
+        },
+        "source_id": "zh_en_064",
+        "source_page": "http://big5.china.com.cn/gate/big5/art.china.cn/txt/2025-04/02/content_43072341.htm",
+        "sha256": "0a45fb02242a7490a285b59f5132f3981877fd9664559757e2e4874a12168be2"
+      },
+      {
+        "id": "zh_en_002",
+        "confirmed": true,
+        "score": 100.175,
+        "script_counts": {
+          "han": 276,
+          "kana": 8,
+          "latin": 718
+        },
+        "source_id": "zh_en_091",
+        "source_page": "https://www.sj51.net/93690.html",
+        "sha256": "35102ec28d9ed795f167dd3000a7c8d35183465dd367a75fce0118aee8b2bd4c"
+      },
+      {
+        "id": "zh_en_003",
+        "confirmed": true,
+        "score": 98.19,
+        "script_counts": {
+          "han": 115,
+          "kana": 7,
+          "latin": 273
+        },
+        "source_id": "zh_en_085",
+        "source_page": "https://www.sj51.net/93690.html",
+        "sha256": "47193c409379c5a95a6ce316e72f3f1b67b4a6dfd0a59d57a1f68f0b3d188260"
+      },
+      {
+        "id": "zh_en_004",
+        "confirmed": true,
+        "score": 96.265,
+        "script_counts": {
+          "han": 86,
+          "kana": 6,
+          "latin": 141
+        },
+        "source_id": "zh_en_052",
+        "source_page": "https://www.sj51.net/109746.html",
+        "sha256": "c9ddd42b893ffbcff6aea31ba8cbd8d750b7e915f5cce52b610ce0ef8b3e36bd"
+      },
+      {
+        "id": "zh_en_005",
+        "confirmed": true,
+        "score": 90.725,
+        "script_counts": {
+          "han": 189,
+          "kana": 4,
+          "latin": 38
+        },
+        "source_id": "zh_en_021",
+        "source_page": "https://www.cna.com.tw/postwrite/chi/331998",
+        "sha256": "87ab312ebf4727422f618fa2fa2a45322c95a820bcaf8405c8140401c9b7c22c"
+      },
+      {
+        "id": "zh_en_006",
+        "confirmed": true,
+        "score": 90.355,
+        "script_counts": {
+          "han": 275,
+          "kana": 5,
+          "latin": 578
+        },
+        "source_id": "zh_en_005",
+        "source_page": "https://www.behance.net/gallery/28566915/Poster-DesignUrban-Legend",
+        "sha256": "35ba4c52f6eabc5d8ae58707c6eaaa0ba0681c2520588dcaadc6940baa0afe89"
+      },
+      {
+        "id": "zh_en_007",
+        "confirmed": true,
+        "score": 88.31,
+        "script_counts": {
+          "han": 60,
+          "kana": 2,
+          "latin": 213
+        },
+        "source_id": "zh_en_034",
+        "source_page": "https://artemperor.tw/focus/5833",
+        "sha256": "97ee399a400f3b1d6669d2e366fbc72b289100a85c2064dfaf380fe085bc9455"
+      },
+      {
+        "id": "zh_en_008",
+        "confirmed": true,
+        "score": 88.16,
+        "script_counts": {
+          "han": 88,
+          "kana": 2,
+          "latin": 59
+        },
+        "source_id": "zh_en_096",
+        "source_page": "https://www.nipic.cn/show/50096899.html",
+        "sha256": "9dcbcd4a0f2b095ee03de576c2991ff7cf83c17fef70d30feb408095f666fafc"
+      },
+      {
+        "id": "zh_en_009",
+        "confirmed": true,
+        "score": 86.235,
+        "script_counts": {
+          "han": 96,
+          "kana": 1,
+          "latin": 330
+        },
+        "source_id": "zh_en_065",
+        "source_page": "https://www.sj51.net/9341.html",
+        "sha256": "5a5c08f3497fb09101f40694b99d4ce8032f0b3a23efcbbeb85e11f8063f2d2a"
+      },
+      {
+        "id": "zh_en_010",
+        "confirmed": true,
+        "score": 86.22,
+        "script_counts": {
+          "han": 42,
+          "kana": 1,
+          "latin": 100
+        },
+        "source_id": "zh_en_071",
+        "source_page": "https://www.sj51.net/9341.html",
+        "sha256": "1a2b301cacf68307495a3caf3c071e28bd2cb0b93afd6a3211a015c91a97417c"
+      },
+      {
+        "id": "zh_en_011",
+        "confirmed": true,
+        "score": 86.205,
+        "script_counts": {
+          "han": 436,
+          "kana": 1,
+          "latin": 64
+        },
+        "source_id": "zh_en_062",
+        "source_page": "https://www.kcbckg.edu.hk/%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E8%AA%8D%E8%AD%98%E9%A6%99%E6%B8%AF%E5%A1%AB%E8%89%B2%E6%AF%94%E8%B3%BD%E6%B5%B7%E5%A0%B1/",
+        "sha256": "efd09b6ad86fb791eb9f1d27236d40965135b7670af599004212613ee97ca304"
+      },
+      {
+        "id": "zh_en_012",
+        "confirmed": true,
+        "score": 86.205,
+        "script_counts": {
+          "han": 40,
+          "kana": 1,
+          "latin": 161
+        },
+        "source_id": "zh_en_078",
+        "source_page": "https://k.sina.com.cn/article_1787105072_p6a850f30027006tmv.html",
+        "sha256": "30b325bb3e6716b7b2e4695d23d3cba0b45b4503a637c6b483aa7c7f2ad7ec52"
+      },
+      {
+        "id": "zh_en_013",
+        "confirmed": true,
+        "score": 86.1,
+        "script_counts": {
+          "han": 49,
+          "kana": 1,
+          "latin": 248
+        },
+        "source_id": "zh_en_093",
+        "source_page": "https://www.behance.net/gallery/91416139/_",
+        "sha256": "2cb9de20e7335cbc582d011ab4dc53a1db85131731a3c204a402d1e7f1797a6c"
+      },
+      {
+        "id": "zh_en_014",
+        "confirmed": true,
+        "score": 86.085,
+        "script_counts": {
+          "han": 50,
+          "kana": 1,
+          "latin": 246
+        },
+        "source_id": "zh_en_098",
+        "source_page": "https://www.behance.net/gallery/91416139/_",
+        "sha256": "cec031bf1d6c5abe3d50db361b5465a87f58590f01c74d6ad7bcf409f149b97b"
+      },
+      {
+        "id": "zh_en_015",
+        "confirmed": true,
+        "score": 84.385,
+        "script_counts": {
+          "han": 107,
+          "kana": 0,
+          "latin": 268
+        },
+        "source_id": "zh_en_003",
+        "source_page": "https://k.sina.com.cn/article_1233285822_p498272be02700kupi.html",
+        "sha256": "4848cbb44809a9e3c9e876c83a62f808971d58c3a84755429de2bfd0c1c4db38"
+      },
+      {
+        "id": "zh_en_016",
+        "confirmed": true,
+        "score": 84.385,
+        "script_counts": {
+          "han": 48,
+          "kana": 0,
+          "latin": 127
+        },
+        "source_id": "zh_en_004",
+        "source_page": "https://artemperor.tw/focus/5833",
+        "sha256": "ecfa17c1e71a0f28780a8b193ef4be6c4d74373065d66fa062de929edc7dc08f"
+      },
+      {
+        "id": "zh_en_017",
+        "confirmed": true,
+        "score": 84.37,
+        "script_counts": {
+          "han": 96,
+          "kana": 0,
+          "latin": 64
+        },
+        "source_id": "zh_en_007",
+        "source_page": "https://zhuanlan.zhihu.com/p/638757724",
+        "sha256": "3c01d61efa4f6648092554f6ea70718c94be231a4e7d5022861aa26edb122f16"
+      },
+      {
+        "id": "zh_en_018",
+        "confirmed": true,
+        "score": 84.37,
+        "script_counts": {
+          "han": 212,
+          "kana": 0,
+          "latin": 87
+        },
+        "source_id": "zh_en_008",
+        "source_page": "https://chinesedora.com/news/94897.htm",
+        "sha256": "96736ded6338e7fe100c4121180762ed1bcf6d0d6d182ba194472db131cd4d4e"
+      },
+      {
+        "id": "zh_en_019",
+        "confirmed": true,
+        "score": 84.355,
+        "script_counts": {
+          "han": 170,
+          "kana": 0,
+          "latin": 195
+        },
+        "source_id": "zh_en_012",
+        "source_page": "https://wlt.hubei.gov.cn/hbmoa/zxdt/gx/202209/t20220923_4319402.shtml",
+        "sha256": "d079cda4b6d6ff289d1a3e008a6d15e47674bf2cf0e83ce2dccc4418f56bd381"
+      },
+      {
+        "id": "zh_en_020",
+        "confirmed": true,
+        "score": 84.34,
+        "script_counts": {
+          "han": 54,
+          "kana": 0,
+          "latin": 73
+        },
+        "source_id": "zh_en_020",
+        "source_page": "https://zhuanlan.zhihu.com/p/372221117",
+        "sha256": "1e584e99ec17db35b6f16a37c9a5cda299a1e221aca37c6e3aa4cfc430fff342"
+      },
+      {
+        "id": "zh_en_021",
+        "confirmed": true,
+        "score": 84.325,
+        "script_counts": {
+          "han": 120,
+          "kana": 0,
+          "latin": 162
+        },
+        "source_id": "zh_en_023",
+        "source_page": "https://huaban.com/pins/3493261315",
+        "sha256": "564c790e0e678e9ab03d9c572d81896a2473d08d2d1eecd64e539b7c716d19fa"
+      },
+      {
+        "id": "zh_en_022",
+        "confirmed": true,
+        "score": 84.325,
+        "script_counts": {
+          "han": 51,
+          "kana": 0,
+          "latin": 222
+        },
+        "source_id": "zh_en_024",
+        "source_page": "https://www.sohu.com/a/369471538_120104822",
+        "sha256": "aa957775eb9b8949755f1a6ab36a276c42ae417f0ce24f8b9eb5c8520aecb419"
+      },
+      {
+        "id": "zh_en_023",
+        "confirmed": true,
+        "score": 84.31,
+        "script_counts": {
+          "han": 79,
+          "kana": 0,
+          "latin": 172
+        },
+        "source_id": "zh_en_019",
+        "source_page": "https://kknews.cc/zh-hk/education/bam2o4j.html",
+        "sha256": "0ab161b3d50e99b2aafc2107880a58ac87240f63fa7f29b83dbb19de1ceb0554"
+      },
+      {
+        "id": "zh_en_024",
+        "confirmed": true,
+        "score": 84.31,
+        "script_counts": {
+          "han": 72,
+          "kana": 0,
+          "latin": 206
+        },
+        "source_id": "zh_en_031",
+        "source_page": "https://www.sj51.net/9341.html",
+        "sha256": "6596f5090aef5b0b21a2b15848baa31766bd580cc882221765d46ba59358d2e5"
+      },
+      {
+        "id": "zh_en_025",
+        "confirmed": true,
+        "score": 84.31,
+        "script_counts": {
+          "han": 100,
+          "kana": 0,
+          "latin": 141
+        },
+        "source_id": "zh_en_033",
+        "source_page": "https://www.digitaling.com/articles/37054.html",
+        "sha256": "d8f67269544853d6f27a9201b1eb5a9aad7ca123a20a62a302f847c58dc6fe4d"
+      },
+      {
+        "id": "zh_en_026",
+        "confirmed": true,
+        "score": 84.295,
+        "script_counts": {
+          "han": 104,
+          "kana": 0,
+          "latin": 81
+        },
+        "source_id": "zh_en_036",
+        "source_page": "https://www.moc.gov.tw/News_Content.aspx?n=105&s=50652",
+        "sha256": "36d9acec9a4c4af26f31f1f5d3b6a48f0eb44950cdba4594bc08b6ffe55bd94e"
+      },
+      {
+        "id": "zh_en_027",
+        "confirmed": true,
+        "score": 84.295,
+        "script_counts": {
+          "han": 121,
+          "kana": 0,
+          "latin": 60
+        },
+        "source_id": "zh_en_040",
+        "source_page": "https://www.nccu.edu.tw/p/406-1000-21252,r17.php?Lang=zh-tw",
+        "sha256": "bc19543928bbffc5455f273bb32d78b49ac7db61d21c9756854c4ce94f91ac19"
+      },
+      {
+        "id": "zh_en_028",
+        "confirmed": true,
+        "score": 84.28,
+        "script_counts": {
+          "han": 88,
+          "kana": 0,
+          "latin": 776
+        },
+        "source_id": "zh_en_035",
+        "source_page": "https://tube.hk/zh-hk/movie/2022/%E5%A8%9C%E5%A8%9C%E7%9A%84%E9%80%9D%E6%B0%B4%E5%B9%B4%E8%8F%AF/gallery/1/",
+        "sha256": "2e219626b916e31ef873196b56809f50ebf3d26efcfbe6168ddffac9881e1bb6"
+      },
+      {
+        "id": "zh_en_029",
+        "confirmed": true,
+        "score": 84.265,
+        "script_counts": {
+          "han": 312,
+          "kana": 0,
+          "latin": 151
+        },
+        "source_id": "zh_en_041",
+        "source_page": "https://www.police.gov.hk/offbeat/1293/chi/9018.html",
+        "sha256": "ab9a95ed46d56647e096d8861c0934b80a6471125b6f23dee7c09a54036193f1"
+      },
+      {
+        "id": "zh_en_030",
+        "confirmed": true,
+        "score": 84.265,
+        "script_counts": {
+          "han": 73,
+          "kana": 0,
+          "latin": 49
+        },
+        "source_id": "zh_en_044",
+        "source_page": "https://ncuearts.ncue.edu.tw/p/406-1026-5551,r114.php?Lang=zh-tw",
+        "sha256": "849434a377b9749d01b8a517e7d194f0146a72e5809bcb036308d62b1ebfdc16"
+      },
+      {
+        "id": "zh_en_031",
+        "confirmed": true,
+        "score": 84.25,
+        "script_counts": {
+          "han": 96,
+          "kana": 0,
+          "latin": 390
+        },
+        "source_id": "zh_en_048",
+        "source_page": "https://designbypods.hk/our-works/graphic-design-poster-miscellaneous-hong-kong",
+        "sha256": "7576ce21cf28d692bc3e2650a71e4cd0511b71615b2d509fc01b4069e7e76ca6"
+      },
+      {
+        "id": "zh_en_032",
+        "confirmed": true,
+        "score": 84.235,
+        "script_counts": {
+          "han": 41,
+          "kana": 0,
+          "latin": 85
+        },
+        "source_id": "zh_en_058",
+        "source_page": "https://artemperor.tw/tidbits/18707",
+        "sha256": "559f1142dd8686ea795e66011da0644dcdb54ab096325ccc62936a24d52897f4"
+      },
+      {
+        "id": "zh_en_033",
+        "confirmed": true,
+        "score": 84.235,
+        "script_counts": {
+          "han": 139,
+          "kana": 0,
+          "latin": 106
+        },
+        "source_id": "zh_en_060",
+        "source_page": "https://www.behance.net/gallery/37599751/CITY-BEING-DIGITAL-",
+        "sha256": "fef38108c7f03ee4e195907cc3f9d468d73fabf17a782e49336e7d0d0798beff"
+      },
+      {
+        "id": "zh_en_034",
+        "confirmed": true,
+        "score": 84.22,
+        "script_counts": {
+          "han": 569,
+          "kana": 2,
+          "latin": 60
+        },
+        "source_id": "zh_en_046",
+        "source_page": "https://www.plurk.com/p/3hoxxipy9w",
+        "sha256": "ee8bd12f6f72f65d2b9366cf2f778b0b8a3ddfa062630aed5aef6fe908b86b77"
+      },
+      {
+        "id": "zh_en_035",
+        "confirmed": true,
+        "score": 84.22,
+        "script_counts": {
+          "han": 50,
+          "kana": 0,
+          "latin": 64
+        },
+        "source_id": "zh_en_069",
+        "source_page": "https://huaban.com/pins/4903580987",
+        "sha256": "658c34f43bbb3546767d173b59c8b14cbc29272e0f7ab563f15b1816f9057bef"
+      },
+      {
+        "id": "zh_en_036",
+        "confirmed": true,
+        "score": 84.19,
+        "script_counts": {
+          "han": 177,
+          "kana": 0,
+          "latin": 581
+        },
+        "source_id": "zh_en_059",
+        "source_page": "https://www.hkdaa.hk/elite-poster",
+        "sha256": "9c5b6f2dd1fd7baeafd70bdd4ad7eeb5a695d6af36bfe59266b5ba9d8c0f2aad"
+      },
+      {
+        "id": "zh_en_037",
+        "confirmed": true,
+        "score": 84.19,
+        "script_counts": {
+          "han": 59,
+          "kana": 0,
+          "latin": 140
+        },
+        "source_id": "zh_en_077",
+        "source_page": "https://reading.udn.com/read/story/122858/7803087",
+        "sha256": "546ac185d0f328c92aef0ea4b947e738c308735c3d547b07c3896304776ca0df"
+      },
+      {
+        "id": "zh_en_038",
+        "confirmed": true,
+        "score": 84.19,
+        "script_counts": {
+          "han": 98,
+          "kana": 0,
+          "latin": 74
+        },
+        "source_id": "zh_en_080",
+        "source_page": "https://huaban.com/pins/6216190047",
+        "sha256": "992af23661eb6050da5d3ca755d96a21af3b1949fd9c940df36e5fc5592285e4"
+      },
+      {
+        "id": "zh_en_039",
+        "confirmed": true,
+        "score": 84.175,
+        "script_counts": {
+          "han": 50,
+          "kana": 0,
+          "latin": 132
+        },
+        "source_id": "zh_en_075",
+        "source_page": "https://www.harpersbazaar.com/tw/culture/exhibition/g44089203/julie-hung-untamed/",
+        "sha256": "6ee8a7cd785e26b93529ff5741b38b901bcf0211755baa442f9b03ff32c29042"
+      },
+      {
+        "id": "zh_en_040",
+        "confirmed": true,
+        "score": 84.175,
+        "script_counts": {
+          "han": 70,
+          "kana": 0,
+          "latin": 216
+        },
+        "source_id": "zh_en_087",
+        "source_page": "https://huaban.com/pins/6323514747/",
+        "sha256": "59e4b7f7bcfc3b46bed70af036b3c8946b410447095de18d0cceac138cd59d98"
+      },
+      {
+        "id": "zh_en_041",
+        "confirmed": true,
+        "score": 84.145,
+        "script_counts": {
+          "han": 106,
+          "kana": 0,
+          "latin": 56
+        },
+        "source_id": "zh_en_095",
+        "source_page": "https://kknews.cc/zh-mo/news/nk94yr8.html",
+        "sha256": "ff100e3c4c9bb9a4bcbc0cca3127f604069f74d5d572628118367a68b807f625"
+      },
+      {
+        "id": "zh_en_042",
+        "confirmed": true,
+        "score": 84.13,
+        "script_counts": {
+          "han": 72,
+          "kana": 0,
+          "latin": 238
+        },
+        "source_id": "zh_en_097",
+        "source_page": "https://www.sj51.net/22036.html",
+        "sha256": "901a921f4b6d29b1f1427b16b5abf979c2dadd3efb0debbf23bb122013d3b85d"
+      },
+      {
+        "id": "zh_en_043",
+        "confirmed": true,
+        "score": 84.1,
+        "script_counts": {
+          "han": 263,
+          "kana": 0,
+          "latin": 170
+        },
+        "source_id": "zh_en_089",
+        "source_page": "https://art.tut.edu.tw/p/406-1073-18445,r48.php?Lang=zh-tw",
+        "sha256": "976bf69a64e2581246c2f589d93fca11f4cd268292cafbdfbbb639044f478332"
+      },
+      {
+        "id": "zh_en_044",
+        "confirmed": true,
+        "score": 83.34,
+        "script_counts": {
+          "han": 39,
+          "kana": 0,
+          "latin": 73
+        },
+        "source_id": "zh_en_016",
+        "source_page": "https://www.design006.com/detail-31531800097",
+        "sha256": "c3fa7a2dd76be4bb011f0b7ebc78cef2c497fbb96889f4e59b4e00f6c02e77ad"
+      },
+      {
+        "id": "zh_en_045",
+        "confirmed": true,
+        "score": 82.74,
+        "script_counts": {
+          "han": 141,
+          "kana": 0,
+          "latin": 38
+        },
+        "source_id": "zh_en_018",
+        "source_page": "https://www.shetu66.com/so-sucai/meishuzhanlanhaibao/",
+        "sha256": "dfc925acefd7c901246bcd4d15d4e3c74bdb48ea4c3cfef6edba99d7c65de790"
+      },
+      {
+        "id": "zh_en_046",
+        "confirmed": true,
+        "score": 82.71,
+        "script_counts": {
+          "han": 46,
+          "kana": 1,
+          "latin": 46
+        },
+        "source_id": "zh_en_029",
+        "source_page": "https://news.owlting.com/articles/254162",
+        "sha256": "cac50b8e383f290da4f2279381066b8370a318f350d6cb886aa49f9219b9320a"
+      },
+      {
+        "id": "zh_en_047",
+        "confirmed": true,
+        "score": 82.385,
+        "script_counts": {
+          "han": 114,
+          "kana": 1,
+          "latin": 224
+        },
+        "source_id": "zh_en_002",
+        "source_page": "https://museum.shu.edu.cn/info/1030/2041.htm",
+        "sha256": "a4889f5ca729ec4eec50069d0ada643afa5b1f9310d4fe230f80ad4727f20868"
+      },
+      {
+        "id": "zh_en_048",
+        "confirmed": true,
+        "score": 80.355,
+        "script_counts": {
+          "han": 113,
+          "kana": 0,
+          "latin": 68
+        },
+        "source_id": "zh_en_013",
+        "source_page": "https://www.tsinghua.edu.cn/info/1002/104777.htm",
+        "sha256": "f36c3a128b96efe210407982bbe95d26edf6bfd4b460405b88514b221abeaf91"
+      },
+      {
+        "id": "zh_en_049",
+        "confirmed": true,
+        "score": 80.34,
+        "script_counts": {
+          "han": 46,
+          "kana": 0,
+          "latin": 49
+        },
+        "source_id": "zh_en_006",
+        "source_page": "https://n.yam.com/Article/20241109378299",
+        "sha256": "447716aac16de4b0bc2ad8c4734793d437ce7c618c9826f21804a6ba942e3dcd"
+      },
+      {
+        "id": "zh_en_050",
+        "confirmed": true,
+        "score": 80.205,
+        "script_counts": {
+          "han": 58,
+          "kana": 0,
+          "latin": 298
+        },
+        "source_id": "zh_en_070",
+        "source_page": "https://www.klook.com/zh-HK/event-detail/101026988-2024-hongkong-design-annex/",
+        "sha256": "5282601e67b48196f7c003aee58d19a899d8200a501d9c7365563344e1752dc6"
+      }
+    ]
+  },
+  "ja_en": {
+    "selected": 50,
+    "ocr_confirmed_both_scripts": 50,
+    "fallback_count": 0,
+    "items": [
+      {
+        "id": "ja_en_001",
+        "confirmed": true,
+        "score": 132.385,
+        "script_counts": {
+          "han": 197,
+          "kana": 58,
+          "latin": 167
+        },
+        "source_id": "ja_en_002",
+        "source_page": "https://www.tokyoartbeat.com/events/-/The-New-Kyoto-Nihonga-Exhibition-2025/004-CF-69-C/2025-02-07",
+        "sha256": "49ab195b6c464c9f2c3b06d699b52bcfaded7b02631ce311d1d435681d848573"
+      },
+      {
+        "id": "ja_en_002",
+        "confirmed": true,
+        "score": 132.34,
+        "script_counts": {
+          "han": 240,
+          "kana": 73,
+          "latin": 764
+        },
+        "source_id": "ja_en_015",
+        "source_page": "https://www.mimoca.jp/exhibitions/post_320/",
+        "sha256": "6f557540af3ce21136797b3191850260dc5e4b9fc86cee500faec11c270786f6"
+      },
+      {
+        "id": "ja_en_003",
+        "confirmed": true,
+        "score": 132.34,
+        "script_counts": {
+          "han": 125,
+          "kana": 110,
+          "latin": 136
+        },
+        "source_id": "ja_en_016",
+        "source_page": "https://www.nmwa.go.jp/jp/exhibitions/2023spain.html",
+        "sha256": "cbfcd39b5e987b58631471b82c77d14792d031d85a6ad537f1421d1d095e075a"
+      },
+      {
+        "id": "ja_en_004",
+        "confirmed": true,
+        "score": 132.34,
+        "script_counts": {
+          "han": 99,
+          "kana": 59,
+          "latin": 170
+        },
+        "source_id": "ja_en_019",
+        "source_page": "https://news.livedoor.com/article/detail/25136809/",
+        "sha256": "ddd5678e5f45fec32322630c942a5c70f758193e93733a24a47ecbac3682bbbc"
+      },
+      {
+        "id": "ja_en_005",
+        "confirmed": true,
+        "score": 132.34,
+        "script_counts": {
+          "han": 85,
+          "kana": 114,
+          "latin": 158
+        },
+        "source_id": "ja_en_021",
+        "source_page": "https://kisspress.jp/articles/12798/",
+        "sha256": "3d23c29fb4c4b36795e4f04ef47b700a79e859591b6348c55befc082328893f2"
+      },
+      {
+        "id": "ja_en_006",
+        "confirmed": true,
+        "score": 132.325,
+        "script_counts": {
+          "han": 191,
+          "kana": 54,
+          "latin": 149
+        },
+        "source_id": "ja_en_026",
+        "source_page": "https://www.tokyoartbeat.com/articles/-/tokyo-metropolitan-art-museum-british-museum-news-202511",
+        "sha256": "6400ef0370eab74e1881f4f83f1e4319c9d99fda65aab13cdd4681c410e5c960"
+      },
+      {
+        "id": "ja_en_007",
+        "confirmed": true,
+        "score": 132.325,
+        "script_counts": {
+          "han": 437,
+          "kana": 285,
+          "latin": 134
+        },
+        "source_id": "ja_en_029",
+        "source_page": "https://www.diversity-in-the-arts.jp/news/40922",
+        "sha256": "c7659ea6897d4717681a55debc433b1be897b2f69ae16d0e4f7549a6704b4297"
+      },
+      {
+        "id": "ja_en_008",
+        "confirmed": true,
+        "score": 132.31,
+        "script_counts": {
+          "han": 69,
+          "kana": 46,
+          "latin": 222
+        },
+        "source_id": "ja_en_030",
+        "source_page": "https://kisspress.jp/articles/52633/img/",
+        "sha256": "0aad5516a5763ece7c59f31cc9fa006facb7d71a33504d4dbfe839aacc8d64d9"
+      },
+      {
+        "id": "ja_en_009",
+        "confirmed": true,
+        "score": 132.28,
+        "script_counts": {
+          "han": 156,
+          "kana": 87,
+          "latin": 235
+        },
+        "source_id": "ja_en_038",
+        "source_page": "https://artexhibition.jp/topics/news/20251024-AEJ2766501/",
+        "sha256": "f1e5c8e58dfd31ada7a5abfb2ef98eb7152af0a0b656dda6eeb5659d490041b8"
+      },
+      {
+        "id": "ja_en_010",
+        "confirmed": true,
+        "score": 132.265,
+        "script_counts": {
+          "han": 215,
+          "kana": 112,
+          "latin": 85
+        },
+        "source_id": "ja_en_039",
+        "source_page": "https://atelier506.jp/archives/news/oukyomaruyama",
+        "sha256": "2cf123ccde5618c0706768edfa068422eb786206683c2534e44cba7c7e0d8e41"
+      },
+      {
+        "id": "ja_en_011",
+        "confirmed": true,
+        "score": 132.25,
+        "script_counts": {
+          "han": 178,
+          "kana": 130,
+          "latin": 196
+        },
+        "source_id": "ja_en_049",
+        "source_page": "https://www.fashionsnap.com/article/2023-10-09/21-21-moji/",
+        "sha256": "fe519e94921f0ed7f654acdae2ac107ea08e77e320039630846332e600c4260a"
+      },
+      {
+        "id": "ja_en_012",
+        "confirmed": true,
+        "score": 132.235,
+        "script_counts": {
+          "han": 205,
+          "kana": 32,
+          "latin": 86
+        },
+        "source_id": "ja_en_060",
+        "source_page": "https://fukushimapref-edu.note.jp/n/n3a902c4d9162",
+        "sha256": "e23d745c67108927b1586e12d721e603edf56c514c471776fca55e1f5d029086"
+      },
+      {
+        "id": "ja_en_013",
+        "confirmed": true,
+        "score": 132.235,
+        "script_counts": {
+          "han": 487,
+          "kana": 163,
+          "latin": 61
+        },
+        "source_id": "ja_en_068",
+        "source_page": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkaevent/1053512/index.html",
+        "sha256": "3ecdeb1709835138e0fffc58f396bac89f02f76d2e7cf3a920f516db68ed594a"
+      },
+      {
+        "id": "ja_en_014",
+        "confirmed": true,
+        "score": 132.22,
+        "script_counts": {
+          "han": 124,
+          "kana": 42,
+          "latin": 81
+        },
+        "source_id": "ja_en_058",
+        "source_page": "https://osakahaku.ocm.osaka/events/details/2184/",
+        "sha256": "c6b30186955783cc6a64670bbdcb28d1662e57514cadc99e7161b491964fc5e7"
+      },
+      {
+        "id": "ja_en_015",
+        "confirmed": true,
+        "score": 132.22,
+        "script_counts": {
+          "han": 102,
+          "kana": 134,
+          "latin": 100
+        },
+        "source_id": "ja_en_075",
+        "source_page": "https://www.hayama-npo.or.jp/news/7037",
+        "sha256": "6ce7eccfcaf6e3584540f191deea841dd2d394181f684a8e01e97319fdfbc7fb"
+      },
+      {
+        "id": "ja_en_016",
+        "confirmed": true,
+        "score": 132.19,
+        "script_counts": {
+          "han": 458,
+          "kana": 154,
+          "latin": 238
+        },
+        "source_id": "ja_en_081",
+        "source_page": "https://www.mistore.jp/store/kyoto/museum/event_list/event04.html",
+        "sha256": "a6fe6ce2b90377d1423caff44795ffd1b4d9ae33aa36f25639ca074f78a55ff2"
+      },
+      {
+        "id": "ja_en_017",
+        "confirmed": true,
+        "score": 132.175,
+        "script_counts": {
+          "han": 539,
+          "kana": 318,
+          "latin": 50
+        },
+        "source_id": "ja_en_089",
+        "source_page": "https://www.shinagawa-culture.or.jp/o-art/event/exhibition/2023_1014.html",
+        "sha256": "54fb3014b9ea59b75bec056903560995dbcd4361bf21ccac7a4b8a494888734e"
+      },
+      {
+        "id": "ja_en_018",
+        "confirmed": true,
+        "score": 132.145,
+        "script_counts": {
+          "han": 77,
+          "kana": 81,
+          "latin": 154
+        },
+        "source_id": "ja_en_095",
+        "source_page": "https://www.museum.or.jp/jyunkai/110282",
+        "sha256": "7821a7e390ec21479c79220b9108dbc7c27117998877d411b8716f8273917625"
+      },
+      {
+        "id": "ja_en_019",
+        "confirmed": true,
+        "score": 132.145,
+        "script_counts": {
+          "han": 165,
+          "kana": 62,
+          "latin": 375
+        },
+        "source_id": "ja_en_099",
+        "source_page": "https://www.tokyoartbeat.com/events/-/JAGDA-International-Student-Poster-Award-2022/62826D7D/2022-11-30",
+        "sha256": "9af6e7787871e6a8dcf8cd127102f853e9a4771474d4865d4c79edee6d25e087"
+      },
+      {
+        "id": "ja_en_020",
+        "confirmed": true,
+        "score": 132.1,
+        "script_counts": {
+          "han": 265,
+          "kana": 69,
+          "latin": 210
+        },
+        "source_id": "ja_en_088",
+        "source_page": "https://shozokan.nich.go.jp/exhibitions/2025niigata",
+        "sha256": "b5c6d13c48c9a944e7c88a741474d0ac92971583c501f58913963a447df68086"
+      },
+      {
+        "id": "ja_en_021",
+        "confirmed": true,
+        "score": 129.76,
+        "script_counts": {
+          "han": 66,
+          "kana": 36,
+          "latin": 57
+        },
+        "source_id": "ja_en_097",
+        "source_page": "https://abc0120.net/2025/07/10/169588/",
+        "sha256": "0d910f329422aea6b9d7cbc6a9a5b05fbdba17f63a926f42fc48d1c8af176e47"
+      },
+      {
+        "id": "ja_en_022",
+        "confirmed": true,
+        "score": 129.095,
+        "script_counts": {
+          "han": 113,
+          "kana": 40,
+          "latin": 36
+        },
+        "source_id": "ja_en_033",
+        "source_page": "https://www.lancers.jp/profile/_hug3/portfolio_popup/419569",
+        "sha256": "31bbf76aa8aca615db6ca1aafc1c1d809955d4c50e4423eb27076558e5330fc9"
+      },
+      {
+        "id": "ja_en_023",
+        "confirmed": true,
+        "score": 129.02,
+        "script_counts": {
+          "han": 69,
+          "kana": 76,
+          "latin": 36
+        },
+        "source_id": "ja_en_048",
+        "source_page": "https://www.design-ac.net/en/free-template/poster-template-14558",
+        "sha256": "67141862fd802d582363cafb7c7a4eaf66ef5b23bfdc1255a58fcc15d1dfe7c8"
+      },
+      {
+        "id": "ja_en_024",
+        "confirmed": true,
+        "score": 128.205,
+        "script_counts": {
+          "han": 89,
+          "kana": 22,
+          "latin": 229
+        },
+        "source_id": "ja_en_065",
+        "source_page": "https://nikkei-revive.com/culture/article-11150/",
+        "sha256": "7ae3458a471e8caf82462027c0d3378579dec10348eb8e7b01a0426fd4242c2f"
+      },
+      {
+        "id": "ja_en_025",
+        "confirmed": true,
+        "score": 125.235,
+        "script_counts": {
+          "han": 33,
+          "kana": 38,
+          "latin": 142
+        },
+        "source_id": "ja_en_055",
+        "source_page": "https://www.liebbooks.com/product-page/idea-%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2-376-2017-1-%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%A8%E5%B1%95%E8%A6%A7%E4%BC%9A",
+        "sha256": "c62a99873902fb61c752814e78d5026b16e52dbf219676db6e6c307e86af70ee"
+      },
+      {
+        "id": "ja_en_026",
+        "confirmed": true,
+        "score": 123.465,
+        "script_counts": {
+          "han": 36,
+          "kana": 29,
+          "latin": 44
+        },
+        "source_id": "ja_en_044",
+        "source_page": "https://www.tobikan.jp/exhibition/h24_mauritshuis.html",
+        "sha256": "c7630e518fc664162cf03d8b6090b6bf3316e7dded1b957101231954abd3f81a"
+      },
+      {
+        "id": "ja_en_027",
+        "confirmed": true,
+        "score": 118.31,
+        "script_counts": {
+          "han": 53,
+          "kana": 17,
+          "latin": 217
+        },
+        "source_id": "ja_en_027",
+        "source_page": "https://www.satosakura.jp/?page_id=11932",
+        "sha256": "530dff51f32aa57c821db59fec024c932441c2304918046906825708547e504f"
+      },
+      {
+        "id": "ja_en_028",
+        "confirmed": true,
+        "score": 114.205,
+        "script_counts": {
+          "han": 26,
+          "kana": 44,
+          "latin": 52
+        },
+        "source_id": "ja_en_082",
+        "source_page": "https://compe.japandesign.ne.jp/news/2020/06/52105/",
+        "sha256": "602f7a02ab920b077fa75c65a620089d55e8ed6a3aeb17d794166b1288c7eb6d"
+      },
+      {
+        "id": "ja_en_029",
+        "confirmed": true,
+        "score": 112.37,
+        "script_counts": {
+          "han": 24,
+          "kana": 37,
+          "latin": 126
+        },
+        "source_id": "ja_en_007",
+        "source_page": "https://macg.roppongihills.com/jp/exhibitions/la_Galerie_du_19M_Tokyo/",
+        "sha256": "708abdc6815289f641f0fc47e8a18cf5d3ee24db07f99d5767c48430c1f31524"
+      },
+      {
+        "id": "ja_en_030",
+        "confirmed": true,
+        "score": 112.235,
+        "script_counts": {
+          "han": 45,
+          "kana": 14,
+          "latin": 312
+        },
+        "source_id": "ja_en_053",
+        "source_page": "https://www.rekibun.or.jp/grutto/blog/20250128-5810/",
+        "sha256": "b7dbcb96013f39bbbdc282f5dd3df648aa30fd707f623491b862bff78e0085a9"
+      },
+      {
+        "id": "ja_en_031",
+        "confirmed": true,
+        "score": 110.19,
+        "script_counts": {
+          "han": 46,
+          "kana": 13,
+          "latin": 71
+        },
+        "source_id": "ja_en_072",
+        "source_page": "https://note.com/expo2025_caat/n/n1ddace9096c6",
+        "sha256": "6dfc7535cede637e96324d855c9abff0d8bd178d8174117c3631e81e58be341c"
+      },
+      {
+        "id": "ja_en_032",
+        "confirmed": true,
+        "score": 108.51,
+        "script_counts": {
+          "han": 90,
+          "kana": 15,
+          "latin": 35
+        },
+        "source_id": "ja_en_034",
+        "source_page": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkaevent/1080440/index.html",
+        "sha256": "a39123c19fa281f43c3d0c26834a59c5a635ae1a8321f838978ce8ecfbbe2ce0"
+      },
+      {
+        "id": "ja_en_033",
+        "confirmed": true,
+        "score": 107.355,
+        "script_counts": {
+          "han": 37,
+          "kana": 13,
+          "latin": 44
+        },
+        "source_id": "ja_en_014",
+        "source_page": "http://tobikan.jp/exhibition/h27_newwave.html",
+        "sha256": "dff2946470e68dea7a4a0a99d8981abf79178eae38aae13495187a7ca2c4f2a1"
+      },
+      {
+        "id": "ja_en_034",
+        "confirmed": true,
+        "score": 107.25,
+        "script_counts": {
+          "han": 25,
+          "kana": 19,
+          "latin": 124
+        },
+        "source_id": "ja_en_045",
+        "source_page": "https://gingerweb.jp/trend/article/lifestyle/20241210-art_mimt",
+        "sha256": "4ad90a55b861292a1633f8cf0317eb688dc29331607c2d38accb5b921e509f2e"
+      },
+      {
+        "id": "ja_en_035",
+        "confirmed": true,
+        "score": 103.39,
+        "script_counts": {
+          "han": 85,
+          "kana": 16,
+          "latin": 24
+        },
+        "source_id": "ja_en_066",
+        "source_page": "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/activity-museums_and_exhibitions/ka0549462/",
+        "sha256": "13e2d974649a9fea3e8e05c3be74bf9bc8856b59feaedcd47f6c0b345267adc3"
+      },
+      {
+        "id": "ja_en_036",
+        "confirmed": true,
+        "score": 103.295,
+        "script_counts": {
+          "han": 23,
+          "kana": 31,
+          "latin": 30
+        },
+        "source_id": "ja_en_018",
+        "source_page": "https://www.edulog.jp/tjk/archives/2796",
+        "sha256": "260d96079308e230d0539da5d706983a85002ba17aa15949015cdc18092f2f5b"
+      },
+      {
+        "id": "ja_en_037",
+        "confirmed": true,
+        "score": 102.895,
+        "script_counts": {
+          "han": 25,
+          "kana": 27,
+          "latin": 25
+        },
+        "source_id": "ja_en_041",
+        "source_page": "https://www.kagawa-arts.or.jp/event/202410/event02568.php",
+        "sha256": "9b97757eeb4498306a4354a24eb48cbce74b87b27fd68904e362cc3741c433ee"
+      },
+      {
+        "id": "ja_en_038",
+        "confirmed": true,
+        "score": 100.945,
+        "script_counts": {
+          "han": 13,
+          "kana": 25,
+          "latin": 54
+        },
+        "source_id": "ja_en_077",
+        "source_page": "https://www.diy.com/departments/tokyo-ramen-exhibition-japanese-wall-art-woodblock-poster-a4-black-/5061113272208_BQ.prd",
+        "sha256": "26c2d11a6e0284ff2bac2b3c924fe210b5dd5c4032cd6358ee99b85f850e6ccb"
+      },
+      {
+        "id": "ja_en_039",
+        "confirmed": true,
+        "score": 94.96,
+        "script_counts": {
+          "han": 30,
+          "kana": 20,
+          "latin": 19
+        },
+        "source_id": "ja_en_087",
+        "source_page": "https://www.tobikan.jp/exhibition/h27_monet.html",
+        "sha256": "e8752098d7b60ef5d2e10ebc920e15c8f665f14f7490c9e0e6f0286ad1de2b8c"
+      },
+      {
+        "id": "ja_en_040",
+        "confirmed": true,
+        "score": 93.205,
+        "script_counts": {
+          "han": 31,
+          "kana": 9,
+          "latin": 203
+        },
+        "source_id": "ja_en_059",
+        "source_page": "https://www.satosakura.jp/?page_id=10013",
+        "sha256": "8a190eedc33419c294044f33f5f68a4431af0f22d1b024e337debdb22129aaf3"
+      },
+      {
+        "id": "ja_en_041",
+        "confirmed": true,
+        "score": 92.775,
+        "script_counts": {
+          "han": 23,
+          "kana": 16,
+          "latin": 67
+        },
+        "source_id": "ja_en_079",
+        "source_page": "https://mag.japaaan.com/archives/255899",
+        "sha256": "def282932d6983703669cc2422e75fb6c791039fa2fb77084643077b458bb691"
+      },
+      {
+        "id": "ja_en_042",
+        "confirmed": true,
+        "score": 91.125,
+        "script_counts": {
+          "han": 24,
+          "kana": 12,
+          "latin": 141
+        },
+        "source_id": "ja_en_022",
+        "source_page": "https://www.japandesign.ne.jp/news/2022/09/67151/",
+        "sha256": "f95eea991299592c90ea69ba1d61115bb418a57ebecbb34f6f7a340511596fb8"
+      },
+      {
+        "id": "ja_en_043",
+        "confirmed": true,
+        "score": 91.115,
+        "script_counts": {
+          "han": 23,
+          "kana": 12,
+          "latin": 105
+        },
+        "source_id": "ja_en_091",
+        "source_page": "https://tomigayaletterpress.com/blogs/tomigaya-letterpress-diary/tomigayaletterpress_event_post9",
+        "sha256": "018f0a6c0e5eb16a6011fa6f5c81be124b1aac72cc30049b47d864e0ed92e2b0"
+      },
+      {
+        "id": "ja_en_044",
+        "confirmed": true,
+        "score": 91.08,
+        "script_counts": {
+          "han": 36,
+          "kana": 11,
+          "latin": 26
+        },
+        "source_id": "ja_en_047",
+        "source_page": "https://www.pref.tochigi.lg.jp/culture/event/211.html",
+        "sha256": "152ca4182b5fd0e330ed745d4dd446930991b210e75694618cad8dc56f76a1f6"
+      },
+      {
+        "id": "ja_en_045",
+        "confirmed": true,
+        "score": 89.155,
+        "script_counts": {
+          "han": 78,
+          "kana": 14,
+          "latin": 17
+        },
+        "source_id": "ja_en_010",
+        "source_page": "https://www.osaka-kyoiku.ac.jp/university/kouhou/relations/blog/act/detail.html?itemid=9544&dispmid=5665",
+        "sha256": "072694a70c81913976491015a703ea06cff91eab6d7c4a543b44f3a65c19abf0"
+      },
+      {
+        "id": "ja_en_046",
+        "confirmed": true,
+        "score": 85.865,
+        "script_counts": {
+          "han": 35,
+          "kana": 7,
+          "latin": 33
+        },
+        "source_id": "ja_en_054",
+        "source_page": "https://bijutsu.press/books/3380/",
+        "sha256": "5a576119dea64796d601ce9e7dfac3e94f2b5cead0b08e6f514ae5759b7a6345"
+      },
+      {
+        "id": "ja_en_047",
+        "confirmed": true,
+        "score": 83.37,
+        "script_counts": {
+          "han": 23,
+          "kana": 8,
+          "latin": 143
+        },
+        "source_id": "ja_en_009",
+        "source_page": "https://sakae.keizai.biz/photoflash/3160/",
+        "sha256": "71693f2c070c409706e13dd7e996019eccfd168b80277c0b31e6300ea38bf8cf"
+      },
+      {
+        "id": "ja_en_048",
+        "confirmed": true,
+        "score": 83.175,
+        "script_counts": {
+          "han": 31,
+          "kana": 6,
+          "latin": 244
+        },
+        "source_id": "ja_en_098",
+        "source_page": "https://colors-design.com/works/poster/poster-kintaikyo-art-festival2020/",
+        "sha256": "b019b5e197d5458383847296f456b599e9c7451bb39625a10977ff24517333ef"
+      },
+      {
+        "id": "ja_en_049",
+        "confirmed": true,
+        "score": 78.77,
+        "script_counts": {
+          "han": 23,
+          "kana": 6,
+          "latin": 60
+        },
+        "source_id": "ja_en_006",
+        "source_page": "https://findingpatrickburke.com/%E5%8D%9A%E7%89%A9%E9%A4%A8%E4%BC%81%E7%94%BB%E5%B1%95-%E5%8D%9A%E7%89%A9%E9%A4%A8-%E4%BC%81%E7%94%BB%E5%B1%95-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC/",
+        "sha256": "4214a8735c36cb5e7c4009cbdba254e9fe87253fb6b1bda8ee4f9af598913a07"
+      },
+      {
+        "id": "ja_en_050",
+        "confirmed": true,
+        "score": 78.77,
+        "script_counts": {
+          "han": 6,
+          "kana": 24,
+          "latin": 20
+        },
+        "source_id": "ja_en_011",
+        "source_page": "https://www.kyotodeasobo.com/art/exhibitions/modernEXPOposters/",
+        "sha256": "1077ae4f8365af3961751dac6dada0d8a190fae2f53dc11cc296507ef1181e7a"
+      }
+    ]
+  }
+}

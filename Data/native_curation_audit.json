@@ -1,0 +1,3543 @@
+{
+  "ar": {
+    "selected": 50,
+    "ocr_confirmed_native_script": 50,
+    "fallback_count": 0,
+    "manual_visual_review": 50,
+    "scope_note": "Twelve items were recovered from pages whose copy explicitly identifies a visual-art exhibition. Arabic poster-search scarcity still required a limited adjacent set of art-fair, book-fair, calligraphy, theatre, typography, and cultural-awareness poster references; commercial product and service ads were rejected.",
+    "items": [
+      {
+        "id": "ar_001",
+        "source_id": "search_ar_003",
+        "source_page": "https://www.iraqipas.com/2019/03/19/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B9%D8%B1%D8%B6-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-2/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_002",
+        "source_id": "search_ar_004",
+        "source_page": "https://www.behance.net/gallery/195743581/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_003",
+        "source_id": "search_ar_005",
+        "source_page": "http://www.iraqipas.com/2024/03/05/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B9%D8%B1%D8%B6-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-3/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_004",
+        "source_id": "search_ar_006",
+        "source_page": "https://www.annahar.com/arabic/culture/%D9%85%D8%B9%D8%A7%D8%B1%D8%B6160%D9%88%D9%85%D8%B3%D8%A7%D8%B1%D8%AD/286835/%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A3%D9%85%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_005",
+        "source_id": "search_ar_007",
+        "source_page": "https://www.behance.net/gallery/73408759/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_006",
+        "source_id": "search_ar_009",
+        "source_page": "https://www.masrawy.com/news/news_egypt/details/2023/11/16/2496526/%D9%85%D8%B9%D8%B1%D8%B6-%D9%81%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%89-%D8%A8%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7-%D9%8A%D8%B3%D8%AA%D9%84%D9%87%D9%85-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%B5%D9%88%D8%B1",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_007",
+        "source_id": "search_ar_010",
+        "source_page": "https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/4641071-%C2%AB%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%C2%BB-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%84",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_008",
+        "source_id": "search_ar_011",
+        "source_page": "https://www.behance.net/gallery/195743581/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_009",
+        "source_id": "search_ar_012",
+        "source_page": "https://www.behance.net/gallery/91215775/Poster-Cairo-Book-Fair-",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_010",
+        "source_id": "search_ar_014",
+        "source_page": "https://akkanet.net/104641/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_011",
+        "source_id": "search_ar_017",
+        "source_page": "https://www.behance.net/gallery/67606473/-2018",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_012",
+        "source_id": "search_ar_019",
+        "source_page": "https://gate.ahram.org.eg/News/4431577.aspx",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_013",
+        "source_id": "search_ar_023",
+        "source_page": "https://www.artphotographynews.com/news/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%81%D9%88%D8%AA/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_014",
+        "source_id": "search_ar_027",
+        "source_page": "https://www.behance.net/gallery/156151981/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_015",
+        "source_id": "search_ar_029",
+        "source_page": "https://alarab.qa/article/21/11/2023/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D9%81%D9%8A-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_016",
+        "source_id": "search_ar_030",
+        "source_page": "https://www.tasmimak.com/ar/templates/posters?page=2",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_017",
+        "source_id": "search_ar_032",
+        "source_page": "https://www.culture.gov.ly/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B9%D8%B1%D8%B6-%D9%81%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A-%D9%88%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%82%D8%A7%D8%B9%D8%A9/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_018",
+        "source_id": "search_ar_033",
+        "source_page": "https://addiyar.com/article/2283351-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%84%D9%86%D8%AF%D9%86",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_019",
+        "source_id": "search_ar_034",
+        "source_page": "https://www.behance.net/gallery/162065087/-poster",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_020",
+        "source_id": "search_ar_036",
+        "source_page": "https://www.behance.net/gallery/91215775/Poster-Cairo-Book-Fair-",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_021",
+        "source_id": "search_ar_038",
+        "source_page": "https://www.behance.net/gallery/159678593/-poster",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_022",
+        "source_id": "search_ar_044",
+        "source_page": "https://darelhilal.com/News/2715883.aspx",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_023",
+        "source_id": "search_ar_049",
+        "source_page": "https://artconnection.com.sa/ar/event/Arabic-calligraphy-gallery",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_024",
+        "source_id": "search_ar_050",
+        "source_page": "https://www.behance.net/gallery/36414107/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_025",
+        "source_id": "search_ar_054",
+        "source_page": "https://www.tasmimak.com/ar/templates/posters?page=2",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_026",
+        "source_id": "search_ar_060",
+        "source_page": "https://www.almasryalyoum.com/news/details/4276868",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_027",
+        "source_id": "search_ar_078",
+        "source_page": "https://cofarts.uobaghdad.edu.iq/?p=33073",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_028",
+        "source_id": "search_ar_082",
+        "source_page": "https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/4641071-%C2%AB%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%C2%BB-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%84",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_029",
+        "source_id": "search_ar_087",
+        "source_page": "https://www.behance.net/gallery/137564525/science-poster-",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_030",
+        "source_id": "search_ar_089",
+        "source_page": "https://www.3ain.net/Article/175613/%D8%A8%D9%88%D8%B3%D8%AA%D8%B1-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%88%D8%B1%D9%85%D8%B2%D9%8A%D8%AA%D9%87%D8%A7",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_031",
+        "source_id": "search_ar_090",
+        "source_page": "https://www.behance.net/gallery/88866645/Cairo-International-Book-Fair-51/modules/513877573",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_032",
+        "source_id": "search_ar_092",
+        "source_page": "https://alarabinuk.com/events/%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B9%D8%B1%D8%B6-%D8%B3%D9%8E%D8%B1%D9%92%D8%AF-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_033",
+        "source_id": "search_ar_097",
+        "source_page": "https://www.behance.net/gallery/60719261/-49",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_034",
+        "source_id": "search_ar_100",
+        "source_page": "https://www.almasryalyoum.com/news/details/3076486",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_035",
+        "source_id": "search_ar_101",
+        "source_page": "https://www.behance.net/gallery/156151981/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_036",
+        "source_id": "search_ar_105",
+        "source_page": "https://www.behance.net/gallery/171695075/Art-Exhibition-announcement-poster",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_037",
+        "source_id": "search_ar_108",
+        "source_page": "https://www.behance.net/gallery/146875691/_",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_038",
+        "source_id": "search_ar_112",
+        "source_page": "https://www.behance.net/gallery/75083247/Exhibition-Poster-Design",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_039",
+        "source_id": "verified_001",
+        "source_page": "https://www.albayan.ae/books/from-arab-library/2015-05-08-1.2370039",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_040",
+        "source_id": "verified_002",
+        "source_page": "https://culturedumaroc.com/articles14517.html",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_041",
+        "source_id": "verified_005",
+        "source_page": "https://vaf.ps/media/1561.html",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_042",
+        "source_id": "verified_008",
+        "source_page": "https://www.altreeq.com/382230",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_043",
+        "source_id": "verified_018",
+        "source_page": "https://ffa.najah.edu/ar/about/announcements/2018/04/16/daao-lhdor-lmaard-lfny-omdt-laaml-tlb-ksm-lfnon-ltshkyly-2018/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_044",
+        "source_id": "verified_022",
+        "source_page": "https://raseef22.net/article/1090963-%D8%B3%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A-%D8%B5%D8%B1%D8%AD-%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D8%B6-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_045",
+        "source_id": "verified_024",
+        "source_page": "https://artconnection.com.sa/event/Colorful-spaces--2",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_046",
+        "source_id": "verified_030",
+        "source_page": "https://www.culturenews.info/2026/01/07/%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A3%D8%AA/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_047",
+        "source_id": "verified_032",
+        "source_page": "https://ibdaa-art.com/en/12626/",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_048",
+        "source_id": "verified_035",
+        "source_page": "https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%87%D8%A7%D8%AA/94062-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%A8%D9%86%D8%A7%D8%A8%D9%84-%D8%AA%D8%AD%D8%AA%D8%B6-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A-%D9%85%D9%86%D9%85%D9%86%D9%85%D8%A7%D8%AA",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_049",
+        "source_id": "verified_036",
+        "source_page": "https://lana.gov.ly/post.php?id=330882&lang=ar",
+        "visual_review": "accepted"
+      },
+      {
+        "id": "ar_050",
+        "source_id": "verified_040",
+        "source_page": "https://ffa.najah.edu/ar/about/announcements/2018/02/13/daao-lhdor-maard-bdaat/",
+        "visual_review": "accepted"
+      }
+    ]
+  },
+  "zh": {
+    "selected": 50,
+    "ocr_confirmed_native_script": 50,
+    "fallback_count": 0,
+    "with_exhibition_keyword_in_image": 48,
+    "items": [
+      {
+        "id": "zh_001",
+        "confirmed": true,
+        "score": 93.59,
+        "keyword_hits": 19,
+        "script_counts": {
+          "han": 221,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 66
+        },
+        "source_id": "zh_003",
+        "source_page": "https://www.sj51.net/51413.html"
+      },
+      {
+        "id": "zh_002",
+        "confirmed": true,
+        "score": 93.59,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 306,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 107
+        },
+        "source_id": "zh_007",
+        "source_page": "https://www.cksmh.gov.tw/News_Content.aspx?n=6217&s=227036"
+      },
+      {
+        "id": "zh_003",
+        "confirmed": true,
+        "score": 93.49,
+        "keyword_hits": 16,
+        "script_counts": {
+          "han": 273,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 29
+        },
+        "source_id": "zh_059",
+        "source_page": "https://huaban.com/pins/5384626935"
+      },
+      {
+        "id": "zh_004",
+        "confirmed": true,
+        "score": 93.43,
+        "keyword_hits": 9,
+        "script_counts": {
+          "han": 186,
+          "kana": 5,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 461
+        },
+        "source_id": "zh_088",
+        "source_page": "https://www.sj51.net/9341.html"
+      },
+      {
+        "id": "zh_005",
+        "confirmed": true,
+        "score": 92.802,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 133,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 44
+        },
+        "source_id": "zh_021",
+        "source_page": "https://www.weishiang.com.tw/%E8%8F%8A%E9%87%8E%E7%BE%8E%E8%A1%93%E6%9C%83%E5%B1%95%E8%A6%BD%E6%B4%BB%E5%8B%95%E6%B5%B7%E5%A0%B1%E8%A8%AD%E8%A8%88/"
+      },
+      {
+        "id": "zh_006",
+        "confirmed": true,
+        "score": 92.207,
+        "keyword_hits": 18,
+        "script_counts": {
+          "han": 259,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 171
+        },
+        "source_id": "zh_047",
+        "source_page": "https://art.tut.edu.tw/p/406-1073-18445,r887.php?lang=zh-tw"
+      },
+      {
+        "id": "zh_007",
+        "confirmed": true,
+        "score": 92.017,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 109,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 176
+        },
+        "source_id": "zh_001",
+        "source_page": "https://www.nipic.com/show/51799485.html"
+      },
+      {
+        "id": "zh_008",
+        "confirmed": true,
+        "score": 91.207,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 154,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 109
+        },
+        "source_id": "zh_034",
+        "source_page": "https://k.sina.cn/article_1941624714_p73bad78a02700u7bw.html"
+      },
+      {
+        "id": "zh_009",
+        "confirmed": true,
+        "score": 90.84,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 238,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 19
+        },
+        "source_id": "zh_009",
+        "source_page": "https://huaban.com/pins/5650309761"
+      },
+      {
+        "id": "zh_010",
+        "confirmed": true,
+        "score": 90.673,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 99,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 1
+        },
+        "source_id": "zh_028",
+        "source_page": "https://kknews.cc/zh-hk/education/ymxyg3n.html"
+      },
+      {
+        "id": "zh_011",
+        "confirmed": true,
+        "score": 90.33,
+        "keyword_hits": 9,
+        "script_counts": {
+          "han": 93,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 173
+        },
+        "source_id": "zh_065",
+        "source_page": "https://kknews.cc/zh-hk/education/onkrg55.html"
+      },
+      {
+        "id": "zh_012",
+        "confirmed": true,
+        "score": 89.222,
+        "keyword_hits": 9,
+        "script_counts": {
+          "han": 160,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 62
+        },
+        "source_id": "zh_073",
+        "source_page": "https://www.behance.net/gallery/171589177/_"
+      },
+      {
+        "id": "zh_013",
+        "confirmed": true,
+        "score": 88.669,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 91,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 28
+        },
+        "source_id": "zh_029",
+        "source_page": "https://www.design006.com/detail-15531749545"
+      },
+      {
+        "id": "zh_014",
+        "confirmed": true,
+        "score": 87.236,
+        "keyword_hits": 11,
+        "script_counts": {
+          "han": 248,
+          "kana": 5,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 96
+        },
+        "source_id": "zh_035",
+        "source_page": "https://shopee.tw/%E2%AD%90%E6%B5%81%E9%87%8F%E5%AF%86%E7%A2%BC-%E8%97%9D%E8%A1%93%E5%B1%95%E7%BE%8E%E8%A1%93%E5%B1%95%E9%A4%A8%E6%B4%BB%E5%8B%95%E7%95%A2%E6%A5%AD%E5%B1%95%E4%BD%9C%E5%93%81%E9%9B%86%E8%A8%AD%E8%A8%88%E6%9B%B8%E7%95%AB%E5%B1%95%E6%B5%B7%E5%A0%B1PSD%E8%A8%AD%E8%A8%88%E7%B4%A0%E6%9D%90%E6%A8%A1%E6%9D%BF-i.241523102.25086572443"
+      },
+      {
+        "id": "zh_015",
+        "confirmed": true,
+        "score": 86.423,
+        "keyword_hits": 15,
+        "script_counts": {
+          "han": 86,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 310
+        },
+        "source_id": "zh_031",
+        "source_page": "https://www.sichuanart.com/newsitem/278645703"
+      },
+      {
+        "id": "zh_016",
+        "confirmed": true,
+        "score": 86.117,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 122,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 43
+        },
+        "source_id": "zh_050",
+        "source_page": "https://www.shetu66.com/muban/637453461084050428"
+      },
+      {
+        "id": "zh_017",
+        "confirmed": true,
+        "score": 85.132,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 125,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 87
+        },
+        "source_id": "zh_032",
+        "source_page": "https://www.ndhu.edu.tw/p/406-1000-208535,r5927.php?Lang=zh-tw"
+      },
+      {
+        "id": "zh_018",
+        "confirmed": true,
+        "score": 82.495,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 109,
+          "kana": 2,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 124
+        },
+        "source_id": "zh_072",
+        "source_page": "https://zhuanlan.zhihu.com/p/67788775"
+      },
+      {
+        "id": "zh_019",
+        "confirmed": true,
+        "score": 81.465,
+        "keyword_hits": 12,
+        "script_counts": {
+          "han": 88,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 71
+        },
+        "source_id": "zh_004",
+        "source_page": "https://cansarts.com/contemporary/asian-contemporary-art-best-of-the-year/2025bestartceofounder/"
+      },
+      {
+        "id": "zh_020",
+        "confirmed": true,
+        "score": 81.21,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 85,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 348
+        },
+        "source_id": "zh_051",
+        "source_page": "https://www.ad.tsinghua.edu.cn/info/1206/10352.htm"
+      },
+      {
+        "id": "zh_021",
+        "confirmed": true,
+        "score": 81.196,
+        "keyword_hits": 11,
+        "script_counts": {
+          "han": 85,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 217
+        },
+        "source_id": "zh_037",
+        "source_page": "https://sichuan.scol.com.cn/ggxw/202305/58897257.html"
+      },
+      {
+        "id": "zh_022",
+        "confirmed": true,
+        "score": 81.127,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 84,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 105
+        },
+        "source_id": "zh_011",
+        "source_page": "https://cansarts.com/contemporary/asian-contemporary-art-best-of-the-year/2025bestartceofounder/"
+      },
+      {
+        "id": "zh_023",
+        "confirmed": true,
+        "score": 81.11,
+        "keyword_hits": 10,
+        "script_counts": {
+          "han": 76,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 69
+        },
+        "source_id": "zh_024",
+        "source_page": "https://art.icity.ly/events/n1cj9s8"
+      },
+      {
+        "id": "zh_024",
+        "confirmed": true,
+        "score": 80.692,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 171,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 106
+        },
+        "source_id": "zh_089",
+        "source_page": "https://www.behance.net/gallery/171589177/_"
+      },
+      {
+        "id": "zh_025",
+        "confirmed": true,
+        "score": 78.166,
+        "keyword_hits": 11,
+        "script_counts": {
+          "han": 69,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 54
+        },
+        "source_id": "zh_096",
+        "source_page": "https://www.nipic.com/show/49230086.html"
+      },
+      {
+        "id": "zh_026",
+        "confirmed": true,
+        "score": 77.658,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 119,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 141
+        },
+        "source_id": "zh_040",
+        "source_page": "https://www.nipic.com/show/42602012.html"
+      },
+      {
+        "id": "zh_027",
+        "confirmed": true,
+        "score": 77.146,
+        "keyword_hits": 10,
+        "script_counts": {
+          "han": 65,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 86
+        },
+        "source_id": "zh_076",
+        "source_page": "https://www.nipic.com/show/49438980.html"
+      },
+      {
+        "id": "zh_028",
+        "confirmed": true,
+        "score": 75.926,
+        "keyword_hits": 9,
+        "script_counts": {
+          "han": 66,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 8
+        },
+        "source_id": "zh_075",
+        "source_page": "https://kknews.cc/zh-tw/education/28pvgnz.html"
+      },
+      {
+        "id": "zh_029",
+        "confirmed": true,
+        "score": 74.904,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 63,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 86
+        },
+        "source_id": "zh_017",
+        "source_page": "https://huaban.com/pins/6391238722"
+      },
+      {
+        "id": "zh_030",
+        "confirmed": true,
+        "score": 71.89,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 122,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 60
+        },
+        "source_id": "zh_036",
+        "source_page": "https://www.nipic.com/show/27269802.html"
+      },
+      {
+        "id": "zh_031",
+        "confirmed": true,
+        "score": 69.891,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 123,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 103
+        },
+        "source_id": "zh_020",
+        "source_page": "https://k.sina.cn/article_1787105072_p6a850f30027006tmv.html"
+      },
+      {
+        "id": "zh_032",
+        "confirmed": true,
+        "score": 69.64,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 57,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 39
+        },
+        "source_id": "zh_005",
+        "source_page": "https://tw.news.yahoo.com/%E6%9E%97%E5%B9%B8%E7%8F%8D%E7%BA%96%E7%B6%AD%E8%97%9D%E8%A1%93%E5%89%B5%E4%BD%9C%E5%80%8B%E5%B1%95-%E8%87%BA%E5%8D%97%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%B8%E9%A4%A8%E5%B1%95%E5%87%BA-063854148.html"
+      },
+      {
+        "id": "zh_033",
+        "confirmed": true,
+        "score": 68.226,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 83,
+          "kana": 4,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 40
+        },
+        "source_id": "zh_014",
+        "source_page": "https://www.cna.com.tw/postwrite/chi/399411"
+      },
+      {
+        "id": "zh_034",
+        "confirmed": true,
+        "score": 67.997,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 84,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 75
+        },
+        "source_id": "zh_063",
+        "source_page": "https://www.behance.net/gallery/116349053/_"
+      },
+      {
+        "id": "zh_035",
+        "confirmed": true,
+        "score": 66.85,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 74,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 58
+        },
+        "source_id": "zh_030",
+        "source_page": "https://www.nipic.com/show/43683582.html"
+      },
+      {
+        "id": "zh_036",
+        "confirmed": true,
+        "score": 65.023,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 47,
+          "kana": 2,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 96
+        },
+        "source_id": "zh_052",
+        "source_page": "https://www.shetu66.com/so-sucai/yishuzhanhaibao/"
+      },
+      {
+        "id": "zh_037",
+        "confirmed": true,
+        "score": 64.659,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 70,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 22
+        },
+        "source_id": "zh_039",
+        "source_page": "https://artemperor.tw/tidbits/8757"
+      },
+      {
+        "id": "zh_038",
+        "confirmed": true,
+        "score": 62.634,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 36,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 112
+        },
+        "source_id": "zh_067",
+        "source_page": "http://big5.china.com.cn/gate/big5/art.china.cn/txt/2024-05/01/content_42777619.htm"
+      },
+      {
+        "id": "zh_039",
+        "confirmed": true,
+        "score": 61.66,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 38,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 105
+        },
+        "source_id": "zh_099",
+        "source_page": "https://www.shetu66.com/muban/648713024177314232"
+      },
+      {
+        "id": "zh_040",
+        "confirmed": true,
+        "score": 61.23,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 59,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 58
+        },
+        "source_id": "zh_043",
+        "source_page": "https://tyenews.com/2023/04/366366/"
+      },
+      {
+        "id": "zh_041",
+        "confirmed": true,
+        "score": 60.766,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 138,
+          "kana": 6,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 211
+        },
+        "source_id": "zh_006",
+        "source_page": "https://zhuanlan.zhihu.com/p/110480617"
+      },
+      {
+        "id": "zh_042",
+        "confirmed": true,
+        "score": 59.35,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 29,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 32
+        },
+        "source_id": "zh_056",
+        "source_page": "https://www.nipic.com/show/42506601.html"
+      },
+      {
+        "id": "zh_043",
+        "confirmed": true,
+        "score": 57.703,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 32,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 55
+        },
+        "source_id": "zh_002",
+        "source_page": "https://www.nipic.com/show/52446015.html"
+      },
+      {
+        "id": "zh_044",
+        "confirmed": true,
+        "score": 56.589,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 92,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 59
+        },
+        "source_id": "zh_094",
+        "source_page": "https://kknews.cc/zh-mo/news/nk94yr8.html"
+      },
+      {
+        "id": "zh_045",
+        "confirmed": true,
+        "score": 56.174,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 68,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 237
+        },
+        "source_id": "zh_027",
+        "source_page": "https://tyenews.com/2023/07/412895/"
+      },
+      {
+        "id": "zh_046",
+        "confirmed": true,
+        "score": 54.006,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 27,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 74
+        },
+        "source_id": "zh_016",
+        "source_page": "https://www.design006.com/detail-75981335950"
+      },
+      {
+        "id": "zh_047",
+        "confirmed": true,
+        "score": 52.716,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 32,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 22
+        },
+        "source_id": "zh_013",
+        "source_page": "https://818ps.com/pic/ikdowsk9tk.html"
+      },
+      {
+        "id": "zh_048",
+        "confirmed": true,
+        "score": 52.555,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 43,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 148
+        },
+        "source_id": "zh_010",
+        "source_page": "https://art.icity.ly/events/n1cj9s8"
+      },
+      {
+        "id": "zh_049",
+        "confirmed": true,
+        "score": 51.213,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 44,
+          "kana": 1,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 121
+        },
+        "source_id": "zh_023",
+        "source_page": "https://collection.sina.cn/2023-12-26/detail-imzzkitp9399595.d.html?vt=4&wm=3049_0005462365184;wm=3049_0005462365184"
+      },
+      {
+        "id": "zh_050",
+        "confirmed": true,
+        "score": 51.122,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 39,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 29
+        },
+        "source_id": "zh_090",
+        "source_page": "https://artemperor.tw/tidbits/18900"
+      }
+    ]
+  },
+  "ja": {
+    "selected": 50,
+    "ocr_confirmed_native_script": 50,
+    "fallback_count": 0,
+    "with_exhibition_keyword_in_image": 50,
+    "items": [
+      {
+        "id": "ja_001",
+        "confirmed": true,
+        "score": 93.57,
+        "keyword_hits": 24,
+        "script_counts": {
+          "han": 395,
+          "kana": 240,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 282
+        },
+        "source_id": "ja_014",
+        "source_page": "https://crackcoupons.com/%E7%BE%8E%E8%A1%93%E5%B1%95-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E8%A6%8B%E6%9C%AC-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E7%BE%8E%E8%A1%93%E9%A4%A8-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E4%B8%80/"
+      },
+      {
+        "id": "ja_002",
+        "confirmed": true,
+        "score": 93.52,
+        "keyword_hits": 30,
+        "script_counts": {
+          "han": 599,
+          "kana": 738,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 214
+        },
+        "source_id": "ja_048",
+        "source_page": "http://rakugentyou.blogspot.com/2017/08/blog-post_28.html"
+      },
+      {
+        "id": "ja_003",
+        "confirmed": true,
+        "score": 93.52,
+        "keyword_hits": 26,
+        "script_counts": {
+          "han": 1049,
+          "kana": 709,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 59
+        },
+        "source_id": "ja_051",
+        "source_page": "https://kampokan.com/2024/02/higashiomishi-hakubutukan-bizyutsukan-poster-2024-spring/"
+      },
+      {
+        "id": "ja_004",
+        "confirmed": true,
+        "score": 93.52,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 321,
+          "kana": 155,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 60
+        },
+        "source_id": "ja_053",
+        "source_page": "https://okimu.jp/exhibition/geijutsubunkasai2023/"
+      },
+      {
+        "id": "ja_005",
+        "confirmed": true,
+        "score": 93.51,
+        "keyword_hits": 30,
+        "script_counts": {
+          "han": 1361,
+          "kana": 860,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 54
+        },
+        "source_id": "ja_057",
+        "source_page": "https://kampokan.com/2023/06/higashiomishi-hakubutukan-bizyutsukan-poster-2023-summer/"
+      },
+      {
+        "id": "ja_006",
+        "confirmed": true,
+        "score": 93.5,
+        "keyword_hits": 34,
+        "script_counts": {
+          "han": 1226,
+          "kana": 645,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 46
+        },
+        "source_id": "ja_063",
+        "source_page": "https://kampokan.com/2023/02/higashiomishi-hakubutukan-bizyutsukan-poster-2023-spring/"
+      },
+      {
+        "id": "ja_007",
+        "confirmed": true,
+        "score": 93.48,
+        "keyword_hits": 10,
+        "script_counts": {
+          "han": 617,
+          "kana": 668,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 71
+        },
+        "source_id": "ja_076",
+        "source_page": "https://abc0120.net/2023/09/06/108624/"
+      },
+      {
+        "id": "ja_008",
+        "confirmed": true,
+        "score": 93.47,
+        "keyword_hits": 12,
+        "script_counts": {
+          "han": 147,
+          "kana": 7,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 65
+        },
+        "source_id": "ja_079",
+        "source_page": "https://www.fukuoka-art-museum.jp/exhibition/54th-fukuokacity_art_competition/"
+      },
+      {
+        "id": "ja_009",
+        "confirmed": true,
+        "score": 93.008,
+        "keyword_hits": 10,
+        "script_counts": {
+          "han": 205,
+          "kana": 60,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 26
+        },
+        "source_id": "ja_039",
+        "source_page": "https://e-kaisyaannai.com/topics/flier/286/"
+      },
+      {
+        "id": "ja_010",
+        "confirmed": true,
+        "score": 92.823,
+        "keyword_hits": 15,
+        "script_counts": {
+          "han": 259,
+          "kana": 280,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 86
+        },
+        "source_id": "ja_038",
+        "source_page": "https://abc0120.net/2024/06/27/152221/"
+      },
+      {
+        "id": "ja_011",
+        "confirmed": true,
+        "score": 92.394,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 535,
+          "kana": 426,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 58
+        },
+        "source_id": "ja_047",
+        "source_page": "https://www.now-net.co.jp/works-flyer-sp/sp-02.html"
+      },
+      {
+        "id": "ja_012",
+        "confirmed": true,
+        "score": 92.355,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 254,
+          "kana": 65,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 152
+        },
+        "source_id": "ja_010",
+        "source_page": "https://egaku98.com/all/graphic/3285/"
+      },
+      {
+        "id": "ja_013",
+        "confirmed": true,
+        "score": 91.614,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 334,
+          "kana": 133,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 544
+        },
+        "source_id": "ja_002",
+        "source_page": "https://milesdownunder.com/%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E5%80%8B%E5%B1%95%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E4%BD%9C%E4%BE%8B/"
+      },
+      {
+        "id": "ja_014",
+        "confirmed": true,
+        "score": 91.298,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 170,
+          "kana": 77,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 36
+        },
+        "source_id": "ja_064",
+        "source_page": "https://www.library.metro.tokyo.lg.jp/guide/event/exhibition/7344_20251105.html"
+      },
+      {
+        "id": "ja_015",
+        "confirmed": true,
+        "score": 90.88,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 44,
+          "kana": 50,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 74
+        },
+        "source_id": "ja_012",
+        "source_page": "https://asatan.com/articles/9933"
+      },
+      {
+        "id": "ja_016",
+        "confirmed": true,
+        "score": 90.725,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 157,
+          "kana": 77,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 138
+        },
+        "source_id": "ja_087",
+        "source_page": "https://www.jagda.or.jp/news/8593/"
+      },
+      {
+        "id": "ja_017",
+        "confirmed": true,
+        "score": 90.4,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 153,
+          "kana": 47,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 63
+        },
+        "source_id": "ja_073",
+        "source_page": "https://cooksbaby.com/%E7%BE%8E%E8%A1%93%E5%B1%95%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E7%BE%8E%E8%A1%93%E5%B1%95-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88/"
+      },
+      {
+        "id": "ja_018",
+        "confirmed": true,
+        "score": 90.108,
+        "keyword_hits": 32,
+        "script_counts": {
+          "han": 531,
+          "kana": 278,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 25
+        },
+        "source_id": "ja_065",
+        "source_page": "https://www.oita-pjc.ac.jp/archives/2023/vd_oitaartculturecestival2023.html"
+      },
+      {
+        "id": "ja_019",
+        "confirmed": true,
+        "score": 89.938,
+        "keyword_hits": 20,
+        "script_counts": {
+          "han": 417,
+          "kana": 171,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 40
+        },
+        "source_id": "ja_040",
+        "source_page": "https://www.oita-pjc.ac.jp/archives/2020/vd_oitaartculturecestival2020.html"
+      },
+      {
+        "id": "ja_020",
+        "confirmed": true,
+        "score": 89.79,
+        "keyword_hits": 12,
+        "script_counts": {
+          "han": 186,
+          "kana": 206,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 17
+        },
+        "source_id": "ja_026",
+        "source_page": "https://takasho-digitec.jp/news/20231004/"
+      },
+      {
+        "id": "ja_021",
+        "confirmed": true,
+        "score": 89.739,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 121,
+          "kana": 92,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 119
+        },
+        "source_id": "ja_093",
+        "source_page": "https://cooksbaby.com/%E7%BE%8E%E8%A1%93%E5%B1%95%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E7%BE%8E%E8%A1%93%E5%B1%95-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88/"
+      },
+      {
+        "id": "ja_022",
+        "confirmed": true,
+        "score": 88.581,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 160,
+          "kana": 14,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "ja_066",
+        "source_page": "https://tao-observatory.com/%E7%BE%8E%E8%A1%93-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E3%81%8A%E3%81%97%E3%82%83%E3%82%8C%E3%81%AA%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC/"
+      },
+      {
+        "id": "ja_023",
+        "confirmed": true,
+        "score": 88.58,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 155,
+          "kana": 97,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 414
+        },
+        "source_id": "ja_011",
+        "source_page": "https://www.fashionsnap.com/article/2023-10-09/21-21-moji/"
+      },
+      {
+        "id": "ja_024",
+        "confirmed": true,
+        "score": 88.56,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 110,
+          "kana": 127,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 113
+        },
+        "source_id": "ja_021",
+        "source_page": "https://www.wave-inc.co.jp/design/projects/flyer_assist_85/"
+      },
+      {
+        "id": "ja_025",
+        "confirmed": true,
+        "score": 88.53,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 111,
+          "kana": 81,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 185
+        },
+        "source_id": "ja_044",
+        "source_page": "https://www.tokyoartbeat.com/articles/-/tobikan-2026-schedule-news-202511"
+      },
+      {
+        "id": "ja_026",
+        "confirmed": true,
+        "score": 88.52,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 470,
+          "kana": 692,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 230
+        },
+        "source_id": "ja_049",
+        "source_page": "https://crackcoupons.com/%E7%BE%8E%E8%A1%93%E5%B1%95-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E8%A6%8B%E6%9C%AC-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E7%BE%8E%E8%A1%93%E9%A4%A8-%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-%E4%B8%80/"
+      },
+      {
+        "id": "ja_027",
+        "confirmed": true,
+        "score": 88.339,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 41,
+          "kana": 84,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 42
+        },
+        "source_id": "ja_006",
+        "source_page": "https://prtimes.jp/main/html/rd/p/000000002.000059913.html"
+      },
+      {
+        "id": "ja_028",
+        "confirmed": true,
+        "score": 88.275,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 155,
+          "kana": 32,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 81
+        },
+        "source_id": "ja_004",
+        "source_page": "https://fukushimapref-edu.note.jp/n/n3a902c4d9162"
+      },
+      {
+        "id": "ja_029",
+        "confirmed": true,
+        "score": 87.33,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 83,
+          "kana": 94,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 62
+        },
+        "source_id": "ja_019",
+        "source_page": "https://www.design-ac.net/en/free-template/poster-template-6384"
+      },
+      {
+        "id": "ja_030",
+        "confirmed": true,
+        "score": 85.7,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 76,
+          "kana": 29,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "ja_097",
+        "source_page": "https://www.canva.com/ja_jp/templates/s/tenrankai/"
+      },
+      {
+        "id": "ja_031",
+        "confirmed": true,
+        "score": 85.05,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 67,
+          "kana": 18,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 67
+        },
+        "source_id": "ja_096",
+        "source_page": "https://www.fashionsnap.com/article/2022-10-14/nhk-design-museum-japan/"
+      },
+      {
+        "id": "ja_032",
+        "confirmed": true,
+        "score": 83.48,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 106,
+          "kana": 67,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 53
+        },
+        "source_id": "ja_077",
+        "source_page": "https://www.canva.com/ja_jp/templates/s/tenrankai/"
+      },
+      {
+        "id": "ja_033",
+        "confirmed": true,
+        "score": 81.551,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 154,
+          "kana": 36,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 56
+        },
+        "source_id": "ja_085",
+        "source_page": "https://sagabai.com/main/?cont=event&eid=197597"
+      },
+      {
+        "id": "ja_034",
+        "confirmed": true,
+        "score": 80.72,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 171,
+          "kana": 93,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 37
+        },
+        "source_id": "ja_082",
+        "source_page": "http://rakugentyou.blogspot.com/2017/10/blog-post_30.html"
+      },
+      {
+        "id": "ja_035",
+        "confirmed": true,
+        "score": 80.123,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 136,
+          "kana": 22,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 4
+        },
+        "source_id": "ja_001",
+        "source_page": "https://saga-museum.jp/museum/exhibition/limited/2022/11/004053.html"
+      },
+      {
+        "id": "ja_036",
+        "confirmed": true,
+        "score": 78.56,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 153,
+          "kana": 96,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 724
+        },
+        "source_id": "ja_022",
+        "source_page": "https://www.teien-art-museum.ne.jp/event/lecture0420/"
+      },
+      {
+        "id": "ja_037",
+        "confirmed": true,
+        "score": 78.47,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 93,
+          "kana": 47,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 59
+        },
+        "source_id": "ja_083",
+        "source_page": "https://www.nmwa.go.jp/jp/"
+      },
+      {
+        "id": "ja_038",
+        "confirmed": true,
+        "score": 77.459,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 56,
+          "kana": 35,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 65
+        },
+        "source_id": "ja_059",
+        "source_page": "https://cream-ds.com/bijyutu-art/"
+      },
+      {
+        "id": "ja_039",
+        "confirmed": true,
+        "score": 77.033,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 134,
+          "kana": 81,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 52
+        },
+        "source_id": "ja_092",
+        "source_page": "https://www.japandesign.ne.jp/event/kudoyamaart-2025/"
+      },
+      {
+        "id": "ja_040",
+        "confirmed": true,
+        "score": 76.102,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 122,
+          "kana": 44,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 32
+        },
+        "source_id": "ja_100",
+        "source_page": "https://pando.life/cdg/article/1739963"
+      },
+      {
+        "id": "ja_041",
+        "confirmed": true,
+        "score": 70.526,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 47,
+          "kana": 28,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 90
+        },
+        "source_id": "ja_024",
+        "source_page": "https://artexhibition.jp/topics/events/members/20241216-AEJ2540183/"
+      },
+      {
+        "id": "ja_042",
+        "confirmed": true,
+        "score": 70.346,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 114,
+          "kana": 8,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 154
+        },
+        "source_id": "ja_062",
+        "source_page": "https://abc0120.net/2022/10/19/80015/"
+      },
+      {
+        "id": "ja_043",
+        "confirmed": true,
+        "score": 67.743,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 82,
+          "kana": 22,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 29
+        },
+        "source_id": "ja_050",
+        "source_page": "https://www.musee-ando.com/products/%E5%B1%95%E8%A6%A7%E4%BC%9A%E8%A8%98%E5%BF%B5%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BCb2-%E7%8C%AB%E3%81%AE%E6%95%99%E5%AE%A4-%E4%BC%81%E7%94%BB%E5%B1%95-%E8%97%A4%E7%94%B0%E5%97%A3%E6%B2%BB-%E7%8C%AB%E3%81%A8%E5%B0%91%E5%A5%B3%E3%81%AE%E9%83%A8%E5%B1%8B"
+      },
+      {
+        "id": "ja_044",
+        "confirmed": true,
+        "score": 67.48,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 68,
+          "kana": 74,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 42
+        },
+        "source_id": "ja_007",
+        "source_page": "https://sagainc.co.jp/portfolio/065/index.html"
+      },
+      {
+        "id": "ja_045",
+        "confirmed": true,
+        "score": 67.093,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 106,
+          "kana": 31,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 23
+        },
+        "source_id": "ja_086",
+        "source_page": "https://www.now-net.co.jp/works-flyer-sp/sp-02.html"
+      },
+      {
+        "id": "ja_046",
+        "confirmed": true,
+        "score": 66.944,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 98,
+          "kana": 36,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 3
+        },
+        "source_id": "ja_029",
+        "source_page": "https://www.japandesign.ne.jp/event/tabashio-poster-tsm/"
+      },
+      {
+        "id": "ja_047",
+        "confirmed": true,
+        "score": 66.265,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 85,
+          "kana": 24,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 54
+        },
+        "source_id": "ja_017",
+        "source_page": "https://miyameguri.tochipe.jp/index.php/event/tochigiprefecturalmuseum2025/"
+      },
+      {
+        "id": "ja_048",
+        "confirmed": true,
+        "score": 65.7,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 64,
+          "kana": 46,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 21
+        },
+        "source_id": "ja_094",
+        "source_page": "https://www.manabiaterrace.jp/event/art-gallery/dnp-graphic-sports-posuter/"
+      },
+      {
+        "id": "ja_049",
+        "confirmed": true,
+        "score": 64.23,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 41,
+          "kana": 39,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 21
+        },
+        "source_id": "ja_046",
+        "source_page": "https://co-jin.jp/exhibition/4331/"
+      },
+      {
+        "id": "ja_050",
+        "confirmed": true,
+        "score": 63.384,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 200,
+          "kana": 31,
+          "hangul": 0,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 19
+        },
+        "source_id": "ja_025",
+        "source_page": "https://www.nipponbudokan.or.jp/shodou/kakizome/kaisai"
+      }
+    ]
+  },
+  "ko": {
+    "selected": 50,
+    "ocr_confirmed_native_script": 50,
+    "fallback_count": 0,
+    "with_exhibition_keyword_in_image": 48,
+    "items": [
+      {
+        "id": "ko_001",
+        "confirmed": true,
+        "score": 93.48,
+        "keyword_hits": 24,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 502,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 63
+        },
+        "source_id": "ko_065",
+        "source_page": "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=030610001&str_no=202303070001"
+      },
+      {
+        "id": "ko_002",
+        "confirmed": true,
+        "score": 93.296,
+        "keyword_hits": 6,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 114,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 89
+        },
+        "source_id": "ko_013",
+        "source_page": "https://www.worldculture.news/news/articleView.html?idxno=8660"
+      },
+      {
+        "id": "ko_003",
+        "confirmed": true,
+        "score": 93.26,
+        "keyword_hits": 9,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 155,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 37
+        },
+        "source_id": "ko_093",
+        "source_page": "https://www.bizeconomy.kr/news/articleView.html?idxno=2117"
+      },
+      {
+        "id": "ko_004",
+        "confirmed": true,
+        "score": 90.824,
+        "keyword_hits": 11,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 374,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 98
+        },
+        "source_id": "ko_043",
+        "source_page": "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=030610001&str_no=202303280013"
+      },
+      {
+        "id": "ko_005",
+        "confirmed": true,
+        "score": 82.394,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 162,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 1
+        },
+        "source_id": "ko_019",
+        "source_page": "http://folkpainting.net/m5_1/12578"
+      },
+      {
+        "id": "ko_006",
+        "confirmed": true,
+        "score": 82.165,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 159,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 34
+        },
+        "source_id": "ko_027",
+        "source_page": "https://www.nocutnews.co.kr/news/5493717"
+      },
+      {
+        "id": "ko_007",
+        "confirmed": true,
+        "score": 79.82,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 92,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "ko_092",
+        "source_page": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=5569"
+      },
+      {
+        "id": "ko_008",
+        "confirmed": true,
+        "score": 78.58,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 128,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 481
+        },
+        "source_id": "ko_009",
+        "source_page": "http://www.misulin.co.kr/news/articleView.html?idxno=1528"
+      },
+      {
+        "id": "ko_009",
+        "confirmed": true,
+        "score": 78.49,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 244,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 135
+        },
+        "source_id": "ko_063",
+        "source_page": "https://blog.naver.com/PostView.nhn?blogId=mingyuseo&logNo=100193794046"
+      },
+      {
+        "id": "ko_010",
+        "confirmed": true,
+        "score": 77.623,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 136,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 65
+        },
+        "source_id": "ko_028",
+        "source_page": "https://news.nate.com/view/20250629n09711"
+      },
+      {
+        "id": "ko_011",
+        "confirmed": true,
+        "score": 74.268,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 106,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 131
+        },
+        "source_id": "ko_030",
+        "source_page": "https://www.yna.co.kr/view/AKR20250415147700056"
+      },
+      {
+        "id": "ko_012",
+        "confirmed": true,
+        "score": 73.806,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 67,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 18
+        },
+        "source_id": "ko_021",
+        "source_page": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=1014"
+      },
+      {
+        "id": "ko_013",
+        "confirmed": true,
+        "score": 72.95,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 101,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 62
+        },
+        "source_id": "ko_056",
+        "source_page": "https://v.daum.net/v/05G4Rexpk1"
+      },
+      {
+        "id": "ko_014",
+        "confirmed": true,
+        "score": 71.49,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 78,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 32
+        },
+        "source_id": "ko_002",
+        "source_page": "https://www.mhns.co.kr/news/articleView.html?idxno=739886"
+      },
+      {
+        "id": "ko_015",
+        "confirmed": true,
+        "score": 70.644,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 104,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 146
+        },
+        "source_id": "ko_064",
+        "source_page": "https://m.blog.naver.com/acoredesign/221136039955"
+      },
+      {
+        "id": "ko_016",
+        "confirmed": true,
+        "score": 70.327,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 173,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 449
+        },
+        "source_id": "ko_069",
+        "source_page": "https://www.jungle.co.kr/magazine/24290"
+      },
+      {
+        "id": "ko_017",
+        "confirmed": true,
+        "score": 67.162,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 79,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 23
+        },
+        "source_id": "ko_034",
+        "source_page": "https://koreaartnews.com/post/6wNcxjuw"
+      },
+      {
+        "id": "ko_018",
+        "confirmed": true,
+        "score": 66.888,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 111,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 14
+        },
+        "source_id": "ko_046",
+        "source_page": "https://www.behance.net/gallery/165936539/visual-studio(4)-"
+      },
+      {
+        "id": "ko_019",
+        "confirmed": true,
+        "score": 65.9,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 62,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 70
+        },
+        "source_id": "ko_029",
+        "source_page": "https://koreaartnews.com/post/rPRzzoi0"
+      },
+      {
+        "id": "ko_020",
+        "confirmed": true,
+        "score": 65.698,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 100,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 3
+        },
+        "source_id": "ko_060",
+        "source_page": "http://www.koreadisablednews.com/news/articleView.html?idxno=1881"
+      },
+      {
+        "id": "ko_021",
+        "confirmed": true,
+        "score": 65.119,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 124,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 78
+        },
+        "source_id": "ko_091",
+        "source_page": "https://www.behance.net/gallery/242080321/_"
+      },
+      {
+        "id": "ko_022",
+        "confirmed": true,
+        "score": 61.891,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 77,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 52
+        },
+        "source_id": "ko_023",
+        "source_page": "http://www.muantimes.com/news/articleView.html?idxno=12500"
+      },
+      {
+        "id": "ko_023",
+        "confirmed": true,
+        "score": 57.604,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 55,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 69
+        },
+        "source_id": "ko_049",
+        "source_page": "https://m.blog.naver.com/kenoop/223453303791"
+      },
+      {
+        "id": "ko_024",
+        "confirmed": true,
+        "score": 56.028,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 76,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 379
+        },
+        "source_id": "ko_039",
+        "source_page": "https://www.fnnews.com/news/202403160925076496"
+      },
+      {
+        "id": "ko_025",
+        "confirmed": true,
+        "score": 55.12,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 52,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 147
+        },
+        "source_id": "ko_095",
+        "source_page": "https://www.fnnews.com/news/202303040701242921"
+      },
+      {
+        "id": "ko_026",
+        "confirmed": true,
+        "score": 54.922,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 73,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 12
+        },
+        "source_id": "ko_014",
+        "source_page": "https://www.fnnews.com/news/202306210947210578"
+      },
+      {
+        "id": "ko_027",
+        "confirmed": true,
+        "score": 53.712,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 61,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 44
+        },
+        "source_id": "ko_031",
+        "source_page": "https://www.ohmynews.com/NWS_Web/View/img_pg.aspx?CNTN_CD=IE003219139"
+      },
+      {
+        "id": "ko_028",
+        "confirmed": true,
+        "score": 52.817,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 57,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 56
+        },
+        "source_id": "ko_079",
+        "source_page": "https://www.yna.co.kr/view/AKR20251017121200056"
+      },
+      {
+        "id": "ko_029",
+        "confirmed": true,
+        "score": 52.381,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 65,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 16
+        },
+        "source_id": "ko_004",
+        "source_page": "https://www.yna.co.kr/view/AKR20250730073600056"
+      },
+      {
+        "id": "ko_030",
+        "confirmed": true,
+        "score": 51.852,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 67,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 80
+        },
+        "source_id": "ko_055",
+        "source_page": "https://www.behance.net/gallery/242080321/_"
+      },
+      {
+        "id": "ko_031",
+        "confirmed": true,
+        "score": 51.689,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 52,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 1
+        },
+        "source_id": "ko_010",
+        "source_page": "http://www.muantimes.com/news/articleView.html?idxno=13740"
+      },
+      {
+        "id": "ko_032",
+        "confirmed": true,
+        "score": 50.64,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 42,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 73
+        },
+        "source_id": "ko_082",
+        "source_page": "https://www.globalepic.co.kr/view.php?ud=2025091914402344075f69d33b22_29"
+      },
+      {
+        "id": "ko_033",
+        "confirmed": true,
+        "score": 50.63,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 40,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 118
+        },
+        "source_id": "ko_050",
+        "source_page": "https://www.chilgoklife.com/news/articleView.html?idxno=37066"
+      },
+      {
+        "id": "ko_034",
+        "confirmed": true,
+        "score": 50.25,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 74,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 109
+        },
+        "source_id": "ko_041",
+        "source_page": "https://blog.naver.com/samwon_paper/224188420599"
+      },
+      {
+        "id": "ko_035",
+        "confirmed": true,
+        "score": 49.704,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 46,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 28
+        },
+        "source_id": "ko_024",
+        "source_page": "https://v.daum.net/v/20260113173715622"
+      },
+      {
+        "id": "ko_036",
+        "confirmed": true,
+        "score": 49.633,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 72,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 36
+        },
+        "source_id": "ko_015",
+        "source_page": "https://v.daum.net/v/20250623140524518"
+      },
+      {
+        "id": "ko_037",
+        "confirmed": true,
+        "score": 48.972,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 35,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 57
+        },
+        "source_id": "ko_097",
+        "source_page": "https://finearts.wku.ac.kr/?p=2579"
+      },
+      {
+        "id": "ko_038",
+        "confirmed": true,
+        "score": 48.89,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 34,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 97
+        },
+        "source_id": "ko_003",
+        "source_page": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=2583"
+      },
+      {
+        "id": "ko_039",
+        "confirmed": true,
+        "score": 48.626,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 64,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 80
+        },
+        "source_id": "ko_077",
+        "source_page": "https://www.behance.net/gallery/242080321/_"
+      },
+      {
+        "id": "ko_040",
+        "confirmed": true,
+        "score": 48.395,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 42,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 105
+        },
+        "source_id": "ko_001",
+        "source_page": "http://www.sjsori.com/news/articleView.html?idxno=47922"
+      },
+      {
+        "id": "ko_041",
+        "confirmed": true,
+        "score": 48.27,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 44,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 45
+        },
+        "source_id": "ko_074",
+        "source_page": "https://www.mediapia.co.kr/news/articleView.html?idxno=72726"
+      },
+      {
+        "id": "ko_042",
+        "confirmed": true,
+        "score": 46.41,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 36,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 24
+        },
+        "source_id": "ko_048",
+        "source_page": "https://cc.newdaily.co.kr/site/data/html/2022/09/19/2022091900105.html"
+      },
+      {
+        "id": "ko_043",
+        "confirmed": true,
+        "score": 46.03,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 28,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 62
+        },
+        "source_id": "ko_037",
+        "source_page": "https://www.opengallery.co.kr/exhibition/5267/"
+      },
+      {
+        "id": "ko_044",
+        "confirmed": true,
+        "score": 45.086,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 61,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 12
+        },
+        "source_id": "ko_025",
+        "source_page": "http://niceilc.or.kr/current-affairs/?idx=14911898&bmode=view"
+      },
+      {
+        "id": "ko_045",
+        "confirmed": true,
+        "score": 43.58,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 37,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 106
+        },
+        "source_id": "ko_008",
+        "source_page": "http://www.cuenewss.co.kr/news/articleView.html?idxno=843"
+      },
+      {
+        "id": "ko_046",
+        "confirmed": true,
+        "score": 42.017,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 46,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 16
+        },
+        "source_id": "ko_070",
+        "source_page": "http://www.misulin.co.kr/news/articleView.html?idxno=3882"
+      },
+      {
+        "id": "ko_047",
+        "confirmed": true,
+        "score": 41.92,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 26,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 27
+        },
+        "source_id": "ko_044",
+        "source_page": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=3001"
+      },
+      {
+        "id": "ko_048",
+        "confirmed": true,
+        "score": 41.801,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 36,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 27
+        },
+        "source_id": "ko_052",
+        "source_page": "http://www.pati.kr/projects/bigpicture"
+      },
+      {
+        "id": "ko_049",
+        "confirmed": true,
+        "score": 41.774,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 44,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 42
+        },
+        "source_id": "ko_035",
+        "source_page": "http://www.jejuinnews.co.kr/news/articleView.html?idxno=303782"
+      },
+      {
+        "id": "ko_050",
+        "confirmed": true,
+        "score": 41.126,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 32,
+          "thai": 0,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "ko_094",
+        "source_page": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=201712150000888"
+      }
+    ]
+  },
+  "th": {
+    "selected": 50,
+    "ocr_confirmed_native_script": 50,
+    "fallback_count": 0,
+    "with_exhibition_keyword_in_image": 33,
+    "items": [
+      {
+        "id": "th_001",
+        "confirmed": true,
+        "score": 129.54,
+        "keyword_hits": 8,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 399,
+          "arabic": 0,
+          "latin": 53
+        },
+        "source_id": "th_020",
+        "source_page": "https://www.allthaievent.com/event/27010/"
+      },
+      {
+        "id": "th_002",
+        "confirmed": true,
+        "score": 124.39,
+        "keyword_hits": 10,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 728,
+          "arabic": 0,
+          "latin": 20
+        },
+        "source_id": "th_060",
+        "source_page": "https://www.finearts.go.th/museumnationalgallery/view/39803-%E0%B8%94%E0%B8%B3%E0%B8%A3%E0%B8%87-%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%8A--%E0%B8%9E-%E0%B8%A8--2479---2545-"
+      },
+      {
+        "id": "th_003",
+        "confirmed": true,
+        "score": 124.387,
+        "keyword_hits": 7,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 546,
+          "arabic": 0,
+          "latin": 189
+        },
+        "source_id": "th_035",
+        "source_page": "https://eventpass.co/event/the-art-walk-exhibition-by-tomoko-konno-x-thai-artists/aImfEE"
+      },
+      {
+        "id": "th_004",
+        "confirmed": true,
+        "score": 118.54,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 1286,
+          "arabic": 0,
+          "latin": 56
+        },
+        "source_id": "th_011",
+        "source_page": "https://www.thaipr.net/general/3702316"
+      },
+      {
+        "id": "th_005",
+        "confirmed": true,
+        "score": 116.777,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 333,
+          "arabic": 0,
+          "latin": 13
+        },
+        "source_id": "th_025",
+        "source_page": "http://exhibition.contestwar.com/node/2443"
+      },
+      {
+        "id": "th_006",
+        "confirmed": true,
+        "score": 114.715,
+        "keyword_hits": 5,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 910,
+          "arabic": 0,
+          "latin": 3
+        },
+        "source_id": "th_071",
+        "source_page": "https://www.ocac.go.th/news/%E0%B8%A3%E0%B8%A1%E0%B8%A7-%E0%B8%A7%E0%B8%98-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%96%E0%B8%A5%E0%B8%87/"
+      },
+      {
+        "id": "th_007",
+        "confirmed": true,
+        "score": 107.53,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 306,
+          "arabic": 0,
+          "latin": 125
+        },
+        "source_id": "th_024",
+        "source_page": "https://www.eventpass.co/th/event/the-art-walk-exhibition-by-tomoko-konno-x-thai-artists/aImfEE"
+      },
+      {
+        "id": "th_008",
+        "confirmed": true,
+        "score": 106.092,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 343,
+          "arabic": 0,
+          "latin": 303
+        },
+        "source_id": "th_007",
+        "source_page": "https://www.cuartculture.chula.ac.th/activity/15180/"
+      },
+      {
+        "id": "th_009",
+        "confirmed": true,
+        "score": 103.522,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 257,
+          "arabic": 0,
+          "latin": 56
+        },
+        "source_id": "th_058",
+        "source_page": "http://www.tup.ac.th/news/photo-detail/682"
+      },
+      {
+        "id": "th_010",
+        "confirmed": true,
+        "score": 103.293,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 178,
+          "arabic": 0,
+          "latin": 70
+        },
+        "source_id": "th_089",
+        "source_page": "https://www.finearts.cmu.ac.th/blog/%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B8%A3%E0%B8%A3%E0%B8%A8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9C%E0%B8%A5%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%9E/"
+      },
+      {
+        "id": "th_011",
+        "confirmed": true,
+        "score": 101.401,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 546,
+          "arabic": 0,
+          "latin": 52
+        },
+        "source_id": "th_067",
+        "source_page": "https://www.finearts.go.th/museumnationalgallery/view/39800-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A2%E0%B8%B1%E0%B8%94-%E0%B8%9E%E0%B8%87%E0%B8%A9%E0%B9%8C%E0%B8%94%E0%B8%B3--%E0%B8%9E-%E0%B8%A8--2477---2557-"
+      },
+      {
+        "id": "th_012",
+        "confirmed": true,
+        "score": 99.862,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 214,
+          "arabic": 0,
+          "latin": 29
+        },
+        "source_id": "th_008",
+        "source_page": "https://culture.psu.ac.th/pattani-campus/27350/"
+      },
+      {
+        "id": "th_013",
+        "confirmed": true,
+        "score": 96.59,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 200,
+          "arabic": 0,
+          "latin": 55
+        },
+        "source_id": "th_001",
+        "source_page": "http://exhibition.contestwar.com/node/3599"
+      },
+      {
+        "id": "th_014",
+        "confirmed": true,
+        "score": 95.44,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 156,
+          "arabic": 0,
+          "latin": 70
+        },
+        "source_id": "th_016",
+        "source_page": "http://exhibition.contestwar.com/node/2007"
+      },
+      {
+        "id": "th_015",
+        "confirmed": true,
+        "score": 93.617,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 132,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "th_087",
+        "source_page": "https://huso.yru.ac.th/artedu/page/284/%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B8%A3%E0%B8%A3%E0%B8%A8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B8%B0%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%A2_%E2%80%9C%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%97%E0%B9%89_%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B5%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A7%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E2%80%9D.html"
+      },
+      {
+        "id": "th_016",
+        "confirmed": true,
+        "score": 91.12,
+        "keyword_hits": 4,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 82,
+          "arabic": 0,
+          "latin": 59
+        },
+        "source_id": "th_017",
+        "source_page": "https://www.eventpass.co/th/event/%F0%9F%96%BC%EF%B8%8F%20Art%20Gallery%20%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%88%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%20%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%206%20%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B8%B4%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%9B%E0%B8%B5!/WMLLcZ"
+      },
+      {
+        "id": "th_017",
+        "confirmed": true,
+        "score": 89.6,
+        "keyword_hits": 3,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 87,
+          "arabic": 0,
+          "latin": 116
+        },
+        "source_id": "th_015",
+        "source_page": "https://arch.rmutr.ac.th/5-th-thailand-art-and-design-exhibition/"
+      },
+      {
+        "id": "th_018",
+        "confirmed": true,
+        "score": 85.49,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 196,
+          "arabic": 0,
+          "latin": 70
+        },
+        "source_id": "th_037",
+        "source_page": "http://www.msk-news.com/2023/03/mbk-lead-with-compassion.html"
+      },
+      {
+        "id": "th_019",
+        "confirmed": true,
+        "score": 81.515,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 142,
+          "arabic": 0,
+          "latin": 119
+        },
+        "source_id": "th_088",
+        "source_page": "https://plan.ssru.ac.th/th/news/view/km2019-29aug62"
+      },
+      {
+        "id": "th_020",
+        "confirmed": true,
+        "score": 78.056,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 246,
+          "arabic": 0,
+          "latin": 166
+        },
+        "source_id": "th_023",
+        "source_page": "https://www.ryt9.com/s/prg/12767944"
+      },
+      {
+        "id": "th_021",
+        "confirmed": true,
+        "score": 75.264,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 318,
+          "arabic": 0,
+          "latin": 35
+        },
+        "source_id": "th_018",
+        "source_page": "https://www.finearts.go.th/museumnationalgallery/view/39797-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%9B%E0%B8%B1%E0%B8%97%E0%B8%A1%E0%B8%B2%E0%B8%99%E0%B8%B8%E0%B8%8A--%E0%B8%9E-%E0%B8%A8--2461---2523-"
+      },
+      {
+        "id": "th_022",
+        "confirmed": true,
+        "score": 71.73,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 106,
+          "arabic": 0,
+          "latin": 67
+        },
+        "source_id": "th_034",
+        "source_page": "https://www.canva.com/th_th/posters/"
+      },
+      {
+        "id": "th_023",
+        "confirmed": true,
+        "score": 71.17,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 109,
+          "arabic": 0,
+          "latin": 41
+        },
+        "source_id": "th_043",
+        "source_page": "http://exhibition.contestwar.com/node/3420"
+      },
+      {
+        "id": "th_024",
+        "confirmed": true,
+        "score": 66.817,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 114,
+          "arabic": 0,
+          "latin": 259
+        },
+        "source_id": "th_002",
+        "source_page": "https://www.lemon8-app.com/@louderisan/7384259434165371409?region=th"
+      },
+      {
+        "id": "th_025",
+        "confirmed": true,
+        "score": 65.832,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 159,
+          "arabic": 0,
+          "latin": 445
+        },
+        "source_id": "th_098",
+        "source_page": "https://thematter.co/entertainment/the-making-of-the-poster-serenity-of-madness/5079"
+      },
+      {
+        "id": "th_026",
+        "confirmed": true,
+        "score": 63.58,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 178,
+          "arabic": 0,
+          "latin": 174
+        },
+        "source_id": "th_005",
+        "source_page": "https://kusmp.ac.th/news-all/pr-news/4208-art-in-the-garden-8.html"
+      },
+      {
+        "id": "th_027",
+        "confirmed": true,
+        "score": 63.52,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 150,
+          "arabic": 0,
+          "latin": 246
+        },
+        "source_id": "th_028",
+        "source_page": "https://harc.asia/TADE/index.html"
+      },
+      {
+        "id": "th_028",
+        "confirmed": true,
+        "score": 63.5,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 188,
+          "arabic": 0,
+          "latin": 35
+        },
+        "source_id": "th_022",
+        "source_page": "https://www.canva.com/th_th/poster/templates/landscape/"
+      },
+      {
+        "id": "th_029",
+        "confirmed": true,
+        "score": 63.32,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 5226,
+          "arabic": 0,
+          "latin": 493
+        },
+        "source_id": "th_077",
+        "source_page": "https://www.botlc.or.th/archives/exhibition/00000000005"
+      },
+      {
+        "id": "th_030",
+        "confirmed": true,
+        "score": 63.169,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 318,
+          "arabic": 0,
+          "latin": 34
+        },
+        "source_id": "th_027",
+        "source_page": "https://www.finearts.go.th/museumnationalgallery/view/39797-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%9B%E0%B8%B1%E0%B8%97%E0%B8%A1%E0%B8%B2%E0%B8%99%E0%B8%B8%E0%B8%8A--%E0%B8%9E-%E0%B8%A8--2461---2523-"
+      },
+      {
+        "id": "th_031",
+        "confirmed": true,
+        "score": 62.111,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 70,
+          "arabic": 0,
+          "latin": 75
+        },
+        "source_id": "th_082",
+        "source_page": "https://www.wongnai.com/reviews/51efba7c245c41fca9c86bd8211ba783"
+      },
+      {
+        "id": "th_032",
+        "confirmed": true,
+        "score": 61.857,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 97,
+          "arabic": 0,
+          "latin": 50
+        },
+        "source_id": "th_056",
+        "source_page": "https://www.thailandexhibition.com/en/thai-event-details/man-khue-silapa-art-exhibition-2026/26441"
+      },
+      {
+        "id": "th_033",
+        "confirmed": true,
+        "score": 61.028,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 168,
+          "arabic": 0,
+          "latin": 39
+        },
+        "source_id": "th_085",
+        "source_page": "https://www.canva.com/th_th/poster/templates/festival/?continuation=150"
+      },
+      {
+        "id": "th_034",
+        "confirmed": true,
+        "score": 60.946,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 125,
+          "arabic": 0,
+          "latin": 40
+        },
+        "source_id": "th_036",
+        "source_page": "https://www.canva.com/th_th/poster/templates/landscape/"
+      },
+      {
+        "id": "th_035",
+        "confirmed": true,
+        "score": 60.883,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 109,
+          "arabic": 0,
+          "latin": 5
+        },
+        "source_id": "th_010",
+        "source_page": "https://wonderfularchdesignstudio.com/?p=1396"
+      },
+      {
+        "id": "th_036",
+        "confirmed": true,
+        "score": 60.474,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 110,
+          "arabic": 0,
+          "latin": 36
+        },
+        "source_id": "th_055",
+        "source_page": "https://www.finearts.go.th/museumnationalgallery/view/39803-%E0%B8%94%E0%B8%B3%E0%B8%A3%E0%B8%87-%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%8A--%E0%B8%9E-%E0%B8%A8--2479---2545-"
+      },
+      {
+        "id": "th_037",
+        "confirmed": true,
+        "score": 59.174,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 289,
+          "arabic": 0,
+          "latin": 19
+        },
+        "source_id": "th_084",
+        "source_page": "https://www.canva.com/th_th/poster/templates/science/?continuation=150"
+      },
+      {
+        "id": "th_038",
+        "confirmed": true,
+        "score": 57.97,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 171,
+          "arabic": 0,
+          "latin": 117
+        },
+        "source_id": "th_003",
+        "source_page": "https://www.bangkokbiznews.com/news/1156398"
+      },
+      {
+        "id": "th_039",
+        "confirmed": true,
+        "score": 57.25,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 115,
+          "arabic": 0,
+          "latin": 190
+        },
+        "source_id": "th_033",
+        "source_page": "https://fastwork.co/user/ammarin.m/poster-printing-60875124"
+      },
+      {
+        "id": "th_040",
+        "confirmed": true,
+        "score": 56.501,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 755,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "th_076",
+        "source_page": "https://www.canva.com/th_th/poster/templates/science/"
+      },
+      {
+        "id": "th_041",
+        "confirmed": true,
+        "score": 55.17,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 115,
+          "arabic": 0,
+          "latin": 6
+        },
+        "source_id": "th_031",
+        "source_page": "https://wonderfularchdesignstudio.com/?p=1396"
+      },
+      {
+        "id": "th_042",
+        "confirmed": true,
+        "score": 52.744,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 65,
+          "arabic": 0,
+          "latin": 59
+        },
+        "source_id": "th_009",
+        "source_page": "https://www.thailandexhibition.com/en/thai-event-details/flying-vision-phuket-2026-art-kite-installation-ex/26579"
+      },
+      {
+        "id": "th_043",
+        "confirmed": true,
+        "score": 52.284,
+        "keyword_hits": 2,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 52,
+          "arabic": 0,
+          "latin": 51
+        },
+        "source_id": "th_054",
+        "source_page": "https://thematter.co/brief/231108/231108"
+      },
+      {
+        "id": "th_044",
+        "confirmed": true,
+        "score": 47.001,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 93,
+          "arabic": 0,
+          "latin": 14
+        },
+        "source_id": "th_048",
+        "source_page": "https://helenathailand.co/lifestyle/art-galleries/"
+      },
+      {
+        "id": "th_045",
+        "confirmed": true,
+        "score": 45.34,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 35,
+          "arabic": 0,
+          "latin": 697
+        },
+        "source_id": "th_004",
+        "source_page": "https://harc.asia/TADE/"
+      },
+      {
+        "id": "th_046",
+        "confirmed": true,
+        "score": 45.215,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 71,
+          "arabic": 0,
+          "latin": 115
+        },
+        "source_id": "th_019",
+        "source_page": "https://spacebar.th/culture/font-hunter-explores-font-art-signs-in-cities-that-are-more-than-just-letters"
+      },
+      {
+        "id": "th_047",
+        "confirmed": true,
+        "score": 43.02,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 78,
+          "arabic": 0,
+          "latin": 0
+        },
+        "source_id": "th_049",
+        "source_page": "https://www.lemon8-app.com/@widpim_/7331031127395795457?region=th"
+      },
+      {
+        "id": "th_048",
+        "confirmed": true,
+        "score": 41.01,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 58,
+          "arabic": 0,
+          "latin": 125
+        },
+        "source_id": "th_090",
+        "source_page": "https://www.the1.co.th/en/the1today/articles/7626"
+      },
+      {
+        "id": "th_049",
+        "confirmed": true,
+        "score": 36.603,
+        "keyword_hits": 1,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 31,
+          "arabic": 0,
+          "latin": 82
+        },
+        "source_id": "th_046",
+        "source_page": "http://exhibition.contestwar.com/node/3512"
+      },
+      {
+        "id": "th_050",
+        "confirmed": true,
+        "score": 32.251,
+        "keyword_hits": 0,
+        "script_counts": {
+          "han": 0,
+          "kana": 0,
+          "hangul": 0,
+          "thai": 67,
+          "arabic": 0,
+          "latin": 10
+        },
+        "source_id": "th_100",
+        "source_page": "https://th.trip.com/moments/detail/bangkok-191-136764420/"
+      }
+    ]
+  }
+}

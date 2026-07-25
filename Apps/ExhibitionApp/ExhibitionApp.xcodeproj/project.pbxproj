@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* ExhibitionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* ExhibitionApp.swift */; };
+		A00000000000000000000002 /* AppModelContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* AppModelContainer.swift */; };
+		A00000000000000000000003 /* AppShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* AppShell.swift */; };
+		A00000000000000000000004 /* EngineSmokeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* EngineSmokeViews.swift */; };
+		A00000000000000000000005 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* HistoryView.swift */; };
+		A00000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* Assets.xcassets */; };
+		A00000000000000000000007 /* ExhibitionAppSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* ExhibitionAppSmokeTests.swift */; };
+		A00000000000000000000008 /* ExhibitionPosterLayout in Frameworks */ = {isa = PBXBuildFile; productRef = K00000000000000000000001 /* ExhibitionPosterLayout */; };
+		A00000000000000000000009 /* ExhibitionPosterAppIntegration in Frameworks */ = {isa = PBXBuildFile; productRef = K00000000000000000000002 /* ExhibitionPosterAppIntegration */; };
+		A0000000000000000000000A /* ExhibitionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* ExhibitionModels.swift */; };
+		A0000000000000000000000B /* ExhibitionSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* ExhibitionSchema.swift */; };
+		A0000000000000000000000C /* RecordNormalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* RecordNormalization.swift */; };
+		A0000000000000000000000D /* ExhibitionCreationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* ExhibitionCreationService.swift */; };
+		A0000000000000000000000E /* ManualExhibitionDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* ManualExhibitionDraft.swift */; };
+		A0000000000000000000000F /* ManualEntryFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000010 /* ManualEntryFlow.swift */; };
+		A00000000000000000000010 /* ExhibitionSchemaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* ExhibitionSchemaTests.swift */; };
+		A00000000000000000000011 /* ExhibitionCreationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* ExhibitionCreationServiceTests.swift */; };
+		A00000000000000000000012 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* ProfileView.swift */; };
+		A00000000000000000000013 /* AppShellNavigationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* AppShellNavigationTests.swift */; };
+		A00000000000000000000014 /* PhotoLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* PhotoLibraryService.swift */; };
+		A00000000000000000000015 /* PhotoKitLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* PhotoKitLibraryService.swift */; };
+		A00000000000000000000016 /* PhotoSelectionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* PhotoSelectionCoordinator.swift */; };
+		A00000000000000000000017 /* AssetThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* AssetThumbnailView.swift */; };
+		A00000000000000000000018 /* CameraCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* CameraCaptureView.swift */; };
+		A00000000000000000000019 /* PhotoLibraryServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001A /* PhotoLibraryServiceTests.swift */; };
+		A0000000000000000000001A /* TextRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001C /* TextRecognitionService.swift */; };
+		A0000000000000000000001B /* OCRCandidateExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001D /* OCRCandidateExtractor.swift */; };
+		A0000000000000000000001C /* VisionTextRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001E /* VisionTextRecognitionService.swift */; };
+		A0000000000000000000001D /* VenueAutocompleteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001F /* VenueAutocompleteService.swift */; };
+		A0000000000000000000001E /* CandidateChipRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* CandidateChipRow.swift */; };
+		A0000000000000000000001F /* ManualEntryAssistance.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* ManualEntryAssistance.swift */; };
+		A00000000000000000000020 /* OCRAndVenueSuggestionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E00000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = G00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F00000000000000000000001;
+			remoteInfo = ExhibitionApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* ExhibitionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* AppModelContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelContainer.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* AppShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShell.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* EngineSmokeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineSmokeViews.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000000000000000000007 /* ExhibitionAppSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionAppSmokeTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* ExhibitionApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExhibitionApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000009 /* ExhibitionAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExhibitionAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0000000000000000000000A /* Decisions.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Decisions.md; sourceTree = "<group>"; };
+		B0000000000000000000000B /* ExhibitionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionModels.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* ExhibitionSchema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionSchema.swift; sourceTree = "<group>"; };
+		B0000000000000000000000D /* RecordNormalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordNormalization.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* ExhibitionCreationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionCreationService.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* ManualExhibitionDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualExhibitionDraft.swift; sourceTree = "<group>"; };
+		B00000000000000000000010 /* ManualEntryFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryFlow.swift; sourceTree = "<group>"; };
+		B00000000000000000000011 /* ExhibitionSchemaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionSchemaTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000012 /* ExhibitionCreationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionCreationServiceTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* AppShellNavigationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShellNavigationTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000015 /* PhotoLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryService.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* PhotoKitLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoKitLibraryService.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* PhotoSelectionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSelectionCoordinator.swift; sourceTree = "<group>"; };
+		B00000000000000000000018 /* AssetThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetThumbnailView.swift; sourceTree = "<group>"; };
+		B00000000000000000000019 /* CameraCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraCaptureView.swift; sourceTree = "<group>"; };
+		B0000000000000000000001A /* PhotoLibraryServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryServiceTests.swift; sourceTree = "<group>"; };
+		B0000000000000000000001B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0000000000000000000001C /* TextRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognitionService.swift; sourceTree = "<group>"; };
+		B0000000000000000000001D /* OCRCandidateExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRCandidateExtractor.swift; sourceTree = "<group>"; };
+		B0000000000000000000001E /* VisionTextRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionTextRecognitionService.swift; sourceTree = "<group>"; };
+		B0000000000000000000001F /* VenueAutocompleteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueAutocompleteService.swift; sourceTree = "<group>"; };
+		B00000000000000000000020 /* CandidateChipRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandidateChipRow.swift; sourceTree = "<group>"; };
+		B00000000000000000000021 /* ManualEntryAssistance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryAssistance.swift; sourceTree = "<group>"; };
+		B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRAndVenueSuggestionTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000008 /* ExhibitionPosterLayout in Frameworks */,
+				A00000000000000000000009 /* ExhibitionPosterAppIntegration in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000002 /* ExhibitionApp */,
+				C00000000000000000000007 /* ExhibitionAppTests */,
+				B0000000000000000000000A /* Decisions.md */,
+				C00000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C00000000000000000000002 /* ExhibitionApp */ = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000003 /* App */,
+				C00000000000000000000009 /* Domain */,
+				C00000000000000000000004 /* Features */,
+				C0000000000000000000000A /* Services */,
+				C0000000000000000000000B /* EngineAdapters */,
+				C00000000000000000000006 /* Resources */,
+			);
+			path = ExhibitionApp;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* ExhibitionApp.swift */,
+				B00000000000000000000002 /* AppModelContainer.swift */,
+				B00000000000000000000003 /* AppShell.swift */,
+				B00000000000000000000004 /* EngineSmokeViews.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000004 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000005 /* History */,
+				C0000000000000000000000D /* ManualEntry */,
+				C0000000000000000000000E /* Profile */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000005 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000005 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000006 /* Assets.xcassets */,
+				B0000000000000000000001B /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000007 /* ExhibitionAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000007 /* ExhibitionAppSmokeTests.swift */,
+				B00000000000000000000011 /* ExhibitionSchemaTests.swift */,
+				B00000000000000000000012 /* ExhibitionCreationServiceTests.swift */,
+				B00000000000000000000014 /* AppShellNavigationTests.swift */,
+				B0000000000000000000001A /* PhotoLibraryServiceTests.swift */,
+				B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */,
+			);
+			path = ExhibitionAppTests;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000008 /* ExhibitionApp.app */,
+				B00000000000000000000009 /* ExhibitionAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000009 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				C0000000000000000000000C /* Models */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000E /* ExhibitionCreationService.swift */,
+				C0000000000000000000000F /* PhotoLibrary */,
+				C00000000000000000000010 /* OCR */,
+				C00000000000000000000011 /* Venues */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000B /* EngineAdapters */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = EngineAdapters;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000B /* ExhibitionModels.swift */,
+				B0000000000000000000000C /* ExhibitionSchema.swift */,
+				B0000000000000000000000D /* RecordNormalization.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000D /* ManualEntry */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000F /* ManualExhibitionDraft.swift */,
+				B00000000000000000000010 /* ManualEntryFlow.swift */,
+				B00000000000000000000020 /* CandidateChipRow.swift */,
+				B00000000000000000000021 /* ManualEntryAssistance.swift */,
+			);
+			path = ManualEntry;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000E /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000013 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000000F /* PhotoLibrary */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000015 /* PhotoLibraryService.swift */,
+				B00000000000000000000016 /* PhotoKitLibraryService.swift */,
+				B00000000000000000000017 /* PhotoSelectionCoordinator.swift */,
+				B00000000000000000000018 /* AssetThumbnailView.swift */,
+				B00000000000000000000019 /* CameraCaptureView.swift */,
+			);
+			path = PhotoLibrary;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000010 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000001C /* TextRecognitionService.swift */,
+				B0000000000000000000001D /* OCRCandidateExtractor.swift */,
+				B0000000000000000000001E /* VisionTextRecognitionService.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000011 /* Venues */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000001F /* VenueAutocompleteService.swift */,
+			);
+			path = Venues;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F00000000000000000000001 /* ExhibitionApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = I00000000000000000000002 /* Build configuration list for PBXNativeTarget "ExhibitionApp" */;
+			buildPhases = (
+				D00000000000000000000003 /* Sources */,
+				D00000000000000000000001 /* Frameworks */,
+				D00000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ExhibitionApp;
+			packageProductDependencies = (
+				K00000000000000000000001 /* ExhibitionPosterLayout */,
+				K00000000000000000000002 /* ExhibitionPosterAppIntegration */,
+			);
+			productName = ExhibitionApp;
+			productReference = B00000000000000000000008 /* ExhibitionApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F00000000000000000000002 /* ExhibitionAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = I00000000000000000000003 /* Build configuration list for PBXNativeTarget "ExhibitionAppTests" */;
+			buildPhases = (
+				D00000000000000000000004 /* Sources */,
+				D00000000000000000000002 /* Frameworks */,
+				D00000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E00000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = ExhibitionAppTests;
+			packageProductDependencies = (
+			);
+			productName = ExhibitionAppTests;
+			productReference = B00000000000000000000009 /* ExhibitionAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		G00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					F00000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					F00000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = F00000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = I00000000000000000000001 /* Build configuration list for PBXProject "ExhibitionApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C00000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				J00000000000000000000001 /* XCLocalSwiftPackageReference "../.." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C00000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F00000000000000000000001 /* ExhibitionApp */,
+				F00000000000000000000002 /* ExhibitionAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D00000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D00000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* ExhibitionApp.swift in Sources */,
+				A00000000000000000000002 /* AppModelContainer.swift in Sources */,
+				A00000000000000000000003 /* AppShell.swift in Sources */,
+				A00000000000000000000004 /* EngineSmokeViews.swift in Sources */,
+				A00000000000000000000005 /* HistoryView.swift in Sources */,
+				A0000000000000000000000A /* ExhibitionModels.swift in Sources */,
+				A0000000000000000000000B /* ExhibitionSchema.swift in Sources */,
+				A0000000000000000000000C /* RecordNormalization.swift in Sources */,
+				A0000000000000000000000D /* ExhibitionCreationService.swift in Sources */,
+				A0000000000000000000000E /* ManualExhibitionDraft.swift in Sources */,
+				A0000000000000000000000F /* ManualEntryFlow.swift in Sources */,
+				A00000000000000000000012 /* ProfileView.swift in Sources */,
+				A00000000000000000000014 /* PhotoLibraryService.swift in Sources */,
+				A00000000000000000000015 /* PhotoKitLibraryService.swift in Sources */,
+				A00000000000000000000016 /* PhotoSelectionCoordinator.swift in Sources */,
+				A00000000000000000000017 /* AssetThumbnailView.swift in Sources */,
+				A00000000000000000000018 /* CameraCaptureView.swift in Sources */,
+				A0000000000000000000001A /* TextRecognitionService.swift in Sources */,
+				A0000000000000000000001B /* OCRCandidateExtractor.swift in Sources */,
+				A0000000000000000000001C /* VisionTextRecognitionService.swift in Sources */,
+				A0000000000000000000001D /* VenueAutocompleteService.swift in Sources */,
+				A0000000000000000000001E /* CandidateChipRow.swift in Sources */,
+				A0000000000000000000001F /* ManualEntryAssistance.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000007 /* ExhibitionAppSmokeTests.swift in Sources */,
+				A00000000000000000000010 /* ExhibitionSchemaTests.swift in Sources */,
+				A00000000000000000000011 /* ExhibitionCreationServiceTests.swift in Sources */,
+				A00000000000000000000013 /* AppShellNavigationTests.swift in Sources */,
+				A00000000000000000000019 /* PhotoLibraryServiceTests.swift in Sources */,
+				A00000000000000000000020 /* OCRAndVenueSuggestionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E00000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F00000000000000000000001 /* ExhibitionApp */;
+			targetProxy = E00000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		H00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		H00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		H00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExhibitionApp/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "展覽";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍攝展覽相關照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "將拍攝照片保存到相簿。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "選擇展覽相關照片。";
+				INFOPLIST_KEY_PHPhotoLibraryPreventAutomaticLimitedAccessAlert = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lundychan.ExhibitionApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		H00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ExhibitionApp/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "展覽";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍攝展覽相關照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "將拍攝照片保存到相簿。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "選擇展覽相關照片。";
+				INFOPLIST_KEY_PHPhotoLibraryPreventAutomaticLimitedAccessAlert = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lundychan.ExhibitionApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		H00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lundychan.ExhibitionAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExhibitionApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExhibitionApp";
+		};
+			name = Debug;
+		};
+		H00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lundychan.ExhibitionAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExhibitionApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExhibitionApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		I00000000000000000000001 /* Build configuration list for PBXProject "ExhibitionApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H00000000000000000000001 /* Debug */,
+				H00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		I00000000000000000000002 /* Build configuration list for PBXNativeTarget "ExhibitionApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H00000000000000000000003 /* Debug */,
+				H00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		I00000000000000000000003 /* Build configuration list for PBXNativeTarget "ExhibitionAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H00000000000000000000005 /* Debug */,
+				H00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		J00000000000000000000001 /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		K00000000000000000000001 /* ExhibitionPosterLayout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = J00000000000000000000001 /* XCLocalSwiftPackageReference "../.." */;
+			productName = ExhibitionPosterLayout;
+		};
+		K00000000000000000000002 /* ExhibitionPosterAppIntegration */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = J00000000000000000000001 /* XCLocalSwiftPackageReference "../.." */;
+			productName = ExhibitionPosterAppIntegration;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = G00000000000000000000001 /* Project object */;
+}

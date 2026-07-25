@@ -1,0 +1,645 @@
+{
+  "total": 550,
+  "categories": {
+    "zh": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 46,
+        "square": 2,
+        "landscape": 2
+      },
+      "title_orientation": {
+        "horizontal": 50
+      },
+      "title_alignment": {
+        "center": 17,
+        "leading": 19,
+        "trailing": 14
+      },
+      "title_length_bucket": {
+        "6-12": 18,
+        "1-5": 29,
+        "21+": 2,
+        "13-20": 1
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "nipic.com",
+          8
+        ],
+        [
+          "kknews.cc",
+          4
+        ],
+        [
+          "huaban.com",
+          3
+        ],
+        [
+          "behance.net",
+          3
+        ],
+        [
+          "shetu66.com",
+          3
+        ],
+        [
+          "sj51.net",
+          2
+        ],
+        [
+          "k.sina.cn",
+          2
+        ],
+        [
+          "design006.com",
+          2
+        ]
+      ]
+    },
+    "ja": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 48,
+        "square": 1,
+        "landscape": 1
+      },
+      "title_orientation": {
+        "horizontal": 47,
+        "vertical": 3
+      },
+      "title_alignment": {
+        "center": 20,
+        "leading": 19,
+        "trailing": 11
+      },
+      "title_length_bucket": {
+        "6-12": 19,
+        "13-20": 11,
+        "1-5": 18,
+        "21+": 2
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "kampokan.com",
+          3
+        ],
+        [
+          "abc0120.net",
+          3
+        ],
+        [
+          "crackcoupons.com",
+          2
+        ],
+        [
+          "rakugentyou.blogspot.com",
+          2
+        ],
+        [
+          "now-net.co.jp",
+          2
+        ],
+        [
+          "cooksbaby.com",
+          2
+        ],
+        [
+          "oita-pjc.ac.jp",
+          2
+        ],
+        [
+          "fashionsnap.com",
+          2
+        ]
+      ]
+    },
+    "ko": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 48,
+        "landscape": 1,
+        "square": 1
+      },
+      "title_orientation": {
+        "horizontal": 47,
+        "vertical": 3
+      },
+      "title_alignment": {
+        "center": 30,
+        "leading": 13,
+        "trailing": 7
+      },
+      "title_length_bucket": {
+        "6-12": 20,
+        "1-5": 26,
+        "21+": 2,
+        "13-20": 2
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "munwhamagazine.co.kr",
+          4
+        ],
+        [
+          "behance.net",
+          4
+        ],
+        [
+          "yna.co.kr",
+          3
+        ],
+        [
+          "v.daum.net",
+          3
+        ],
+        [
+          "fnnews.com",
+          3
+        ],
+        [
+          "contestkorea.com",
+          2
+        ],
+        [
+          "misulin.co.kr",
+          2
+        ],
+        [
+          "blog.naver.com",
+          2
+        ]
+      ]
+    },
+    "th": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 28,
+        "square": 14,
+        "landscape": 8
+      },
+      "title_orientation": {
+        "horizontal": 49,
+        "vertical": 1
+      },
+      "title_alignment": {
+        "center": 32,
+        "trailing": 6,
+        "leading": 12
+      },
+      "title_length_bucket": {
+        "1-5": 17,
+        "21+": 15,
+        "6-12": 12,
+        "13-20": 6
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "canva.com",
+          6
+        ],
+        [
+          "finearts.go.th",
+          5
+        ],
+        [
+          "exhibition.contestwar.com",
+          5
+        ],
+        [
+          "eventpass.co",
+          3
+        ],
+        [
+          "lemon8-app.com",
+          2
+        ],
+        [
+          "thematter.co",
+          2
+        ],
+        [
+          "harc.asia",
+          2
+        ],
+        [
+          "thailandexhibition.com",
+          2
+        ]
+      ]
+    },
+    "en": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 33,
+        "square": 6,
+        "landscape": 11
+      },
+      "title_orientation": {
+        "horizontal": 45,
+        "vertical": 5
+      },
+      "title_alignment": {
+        "leading": 16,
+        "center": 22,
+        "trailing": 12
+      },
+      "title_length_bucket": {
+        "1-5": 16,
+        "6-12": 28,
+        "13-20": 6
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "behance.net",
+          13
+        ],
+        [
+          "canva.com",
+          7
+        ],
+        [
+          "venngage.com",
+          4
+        ],
+        [
+          "vecteezy.com",
+          2
+        ],
+        [
+          "es.postermywall.com",
+          2
+        ],
+        [
+          "deartline.com",
+          1
+        ],
+        [
+          "pngtree.com",
+          1
+        ],
+        [
+          "paolomejia.com",
+          1
+        ]
+      ]
+    },
+    "es": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 33,
+        "landscape": 8,
+        "square": 9
+      },
+      "title_orientation": {
+        "horizontal": 48,
+        "vertical": 2
+      },
+      "title_alignment": {
+        "center": 33,
+        "leading": 9,
+        "trailing": 8
+      },
+      "title_length_bucket": {
+        "13-20": 6,
+        "1-5": 13,
+        "6-12": 27,
+        "21+": 4
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "freepik.es",
+          8
+        ],
+        [
+          "arteinformado.com",
+          3
+        ],
+        [
+          "elmarcoverde.com",
+          3
+        ],
+        [
+          "edit.org",
+          2
+        ],
+        [
+          "canva.com",
+          2
+        ],
+        [
+          "behance.net",
+          2
+        ],
+        [
+          "occoartgallery.com",
+          1
+        ],
+        [
+          "europapress.es",
+          1
+        ]
+      ]
+    },
+    "ar": {
+      "count": 50,
+      "image_orientation": {
+        "square": 12,
+        "landscape": 19,
+        "portrait": 19
+      },
+      "title_orientation": {
+        "horizontal": 49,
+        "vertical": 1
+      },
+      "title_alignment": {
+        "center": 33,
+        "leading": 7,
+        "trailing": 10
+      },
+      "title_length_bucket": {
+        "13-20": 7,
+        "6-12": 18,
+        "21+": 14,
+        "1-5": 11
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "behance.net",
+          17
+        ],
+        [
+          "iraqipas.com",
+          2
+        ],
+        [
+          "aawsat.com",
+          2
+        ],
+        [
+          "tasmimak.com",
+          2
+        ],
+        [
+          "artconnection.com.sa",
+          2
+        ],
+        [
+          "almasryalyoum.com",
+          2
+        ],
+        [
+          "ffa.najah.edu",
+          2
+        ],
+        [
+          "annahar.com",
+          1
+        ]
+      ]
+    },
+    "sv": {
+      "count": 50,
+      "image_orientation": {
+        "square": 10,
+        "portrait": 34,
+        "landscape": 6
+      },
+      "title_orientation": {
+        "horizontal": 48,
+        "vertical": 1,
+        "unrecognized": 1
+      },
+      "title_alignment": {
+        "center": 43,
+        "trailing": 3,
+        "leading": 4
+      },
+      "title_length_bucket": {
+        "1-5": 7,
+        "6-12": 26,
+        "13-20": 11,
+        "21+": 5,
+        "unrecognized": 1
+      },
+      "unrecognized": 1,
+      "top_source_domains": [
+        [
+          "auctionet.com",
+          7
+        ],
+        [
+          "shop.goteborgskonstmuseum.se",
+          6
+        ],
+        [
+          "historly.se",
+          2
+        ],
+        [
+          "dkf.se",
+          2
+        ],
+        [
+          "orebrokonsthall.se",
+          2
+        ],
+        [
+          "thatsup.se",
+          2
+        ],
+        [
+          "konstnarscentrum.org",
+          1
+        ],
+        [
+          "auktion.se",
+          1
+        ]
+      ]
+    },
+    "no": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 32,
+        "landscape": 13,
+        "square": 5
+      },
+      "title_orientation": {
+        "horizontal": 48,
+        "unrecognized": 1,
+        "vertical": 1
+      },
+      "title_alignment": {
+        "center": 33,
+        "trailing": 10,
+        "leading": 7
+      },
+      "title_length_bucket": {
+        "13-20": 15,
+        "6-12": 21,
+        "1-5": 10,
+        "21+": 3,
+        "unrecognized": 1
+      },
+      "unrecognized": 1,
+      "top_source_domains": [
+        [
+          "digitaltmuseum.no",
+          10
+        ],
+        [
+          "gallerii.art",
+          5
+        ],
+        [
+          "behance.net",
+          4
+        ],
+        [
+          "boprestegard.no",
+          3
+        ],
+        [
+          "glasslaven.no",
+          3
+        ],
+        [
+          "trollheimsporten.no",
+          2
+        ],
+        [
+          "plakatbar.no",
+          2
+        ],
+        [
+          "kunstbanken.no",
+          2
+        ]
+      ]
+    },
+    "zh_en": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 44,
+        "square": 4,
+        "landscape": 2
+      },
+      "title_orientation": {
+        "horizontal": 45,
+        "vertical": 5
+      },
+      "title_alignment": {
+        "center": 16,
+        "leading": 22,
+        "trailing": 12
+      },
+      "title_length_bucket": {
+        "6-12": 18,
+        "1-5": 25,
+        "21+": 1,
+        "13-20": 6
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "sj51.net",
+          7
+        ],
+        [
+          "behance.net",
+          4
+        ],
+        [
+          "huaban.com",
+          4
+        ],
+        [
+          "artemperor.tw",
+          3
+        ],
+        [
+          "k.sina.com.cn",
+          2
+        ],
+        [
+          "zhuanlan.zhihu.com",
+          2
+        ],
+        [
+          "kknews.cc",
+          2
+        ],
+        [
+          "big5.china.com.cn",
+          1
+        ]
+      ]
+    },
+    "ja_en": {
+      "count": 50,
+      "image_orientation": {
+        "portrait": 45,
+        "landscape": 4,
+        "square": 1
+      },
+      "title_orientation": {
+        "horizontal": 47,
+        "vertical": 3
+      },
+      "title_alignment": {
+        "leading": 19,
+        "center": 27,
+        "trailing": 4
+      },
+      "title_length_bucket": {
+        "1-5": 20,
+        "6-12": 26,
+        "13-20": 3,
+        "21+": 1
+      },
+      "unrecognized": 0,
+      "top_source_domains": [
+        [
+          "tokyoartbeat.com",
+          3
+        ],
+        [
+          "tobikan.jp",
+          3
+        ],
+        [
+          "kisspress.jp",
+          2
+        ],
+        [
+          "pref.shizuoka.jp",
+          2
+        ],
+        [
+          "satosakura.jp",
+          2
+        ],
+        [
+          "mimoca.jp",
+          1
+        ],
+        [
+          "nmwa.go.jp",
+          1
+        ],
+        [
+          "news.livedoor.com",
+          1
+        ]
+      ]
+    }
+  }
+}

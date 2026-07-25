@@ -1,0 +1,476 @@
+[
+  {
+    "height" : 600,
+    "name" : "4x3-dense",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 671,
+          "maxY" : 402,
+          "minX" : 329,
+          "minY" : 365
+        },
+        "changedPixelCount" : 31,
+        "changedPixelRatio" : 6.458333333333334e-05,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.16129032258064516,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 671,
+          "maxY" : 402,
+          "minX" : 329,
+          "minY" : 365
+        },
+        "changedPixelCount" : 31,
+        "changedPixelRatio" : 6.458333333333334e-05,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.16129032258064516,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 671,
+          "maxY" : 402,
+          "minX" : 329,
+          "minY" : 365
+        },
+        "changedPixelCount" : 31,
+        "changedPixelRatio" : 6.458333333333334e-05,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.16129032258064516,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 671,
+          "maxY" : 402,
+          "minX" : 329,
+          "minY" : 365
+        },
+        "changedPixelCount" : 31,
+        "changedPixelRatio" : 6.458333333333334e-05,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.16129032258064516,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 671,
+          "maxY" : 402,
+          "minX" : 329,
+          "minY" : 365
+        },
+        "changedPixelCount" : 31,
+        "changedPixelRatio" : 6.458333333333334e-05,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.16129032258064516,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 800
+  },
+  {
+    "height" : 600,
+    "name" : "4x3-stacked",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 792,
+          "maxY" : 590,
+          "minX" : 194,
+          "minY" : 148
+        },
+        "changedPixelCount" : 189,
+        "changedPixelRatio" : 0.00039375,
+        "dominantRegion" : "bottom-right",
+        "edgeConcentrationRatio" : 0.08465608465608465,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 792,
+          "maxY" : 590,
+          "minX" : 194,
+          "minY" : 148
+        },
+        "changedPixelCount" : 189,
+        "changedPixelRatio" : 0.00039375,
+        "dominantRegion" : "bottom-right",
+        "edgeConcentrationRatio" : 0.08465608465608465,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 792,
+          "maxY" : 590,
+          "minX" : 194,
+          "minY" : 148
+        },
+        "changedPixelCount" : 189,
+        "changedPixelRatio" : 0.00039375,
+        "dominantRegion" : "bottom-right",
+        "edgeConcentrationRatio" : 0.08465608465608465,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 792,
+          "maxY" : 590,
+          "minX" : 194,
+          "minY" : 148
+        },
+        "changedPixelCount" : 189,
+        "changedPixelRatio" : 0.00039375,
+        "dominantRegion" : "bottom-right",
+        "edgeConcentrationRatio" : 0.08465608465608465,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 792,
+          "maxY" : 590,
+          "minX" : 194,
+          "minY" : 148
+        },
+        "changedPixelCount" : 189,
+        "changedPixelRatio" : 0.00039375,
+        "dominantRegion" : "bottom-right",
+        "edgeConcentrationRatio" : 0.08465608465608465,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 800
+  },
+  {
+    "height" : 720,
+    "name" : "arabic-centered",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 480
+  },
+  {
+    "height" : 720,
+    "name" : "arabic-right-aligned",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 453,
+          "maxY" : 679,
+          "minX" : 38,
+          "minY" : 42
+        },
+        "changedPixelCount" : 394,
+        "changedPixelRatio" : 0.0011400462962962963,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.46446700507614214,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 480
+  },
+  {
+    "height" : 600,
+    "name" : "cjk-read-order-monumental-4-characters",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 599,
+          "maxY" : 415,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 295,
+        "changedPixelRatio" : 0.0006145833333333333,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.9254237288135593,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 599,
+          "maxY" : 415,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 295,
+        "changedPixelRatio" : 0.0006145833333333333,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.9254237288135593,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 599,
+          "maxY" : 415,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 295,
+        "changedPixelRatio" : 0.0006145833333333333,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.9254237288135593,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 599,
+          "maxY" : 415,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 295,
+        "changedPixelRatio" : 0.0006145833333333333,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.9254237288135593,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 599,
+          "maxY" : 415,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 295,
+        "changedPixelRatio" : 0.0006145833333333333,
+        "dominantRegion" : "center",
+        "edgeConcentrationRatio" : 0.9254237288135593,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 800
+  },
+  {
+    "height" : 600,
+    "name" : "cjk-read-order-stacked-4-characters",
+    "renderRunsPixelIdentical" : true,
+    "representativeRun" : 3,
+    "runs" : [
+      {
+        "boundingBox" : {
+          "maxX" : 171,
+          "maxY" : 210,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 22,
+        "changedPixelRatio" : 4.5833333333333334e-05,
+        "dominantRegion" : "top-left",
+        "edgeConcentrationRatio" : 0,
+        "maximumChannelDifference" : 1,
+        "run" : 1
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 171,
+          "maxY" : 210,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 22,
+        "changedPixelRatio" : 4.5833333333333334e-05,
+        "dominantRegion" : "top-left",
+        "edgeConcentrationRatio" : 0,
+        "maximumChannelDifference" : 1,
+        "run" : 2
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 171,
+          "maxY" : 210,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 22,
+        "changedPixelRatio" : 4.5833333333333334e-05,
+        "dominantRegion" : "top-left",
+        "edgeConcentrationRatio" : 0,
+        "maximumChannelDifference" : 1,
+        "run" : 3
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 171,
+          "maxY" : 210,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 22,
+        "changedPixelRatio" : 4.5833333333333334e-05,
+        "dominantRegion" : "top-left",
+        "edgeConcentrationRatio" : 0,
+        "maximumChannelDifference" : 1,
+        "run" : 4
+      },
+      {
+        "boundingBox" : {
+          "maxX" : 171,
+          "maxY" : 210,
+          "minX" : 4,
+          "minY" : 15
+        },
+        "changedPixelCount" : 22,
+        "changedPixelRatio" : 4.5833333333333334e-05,
+        "dominantRegion" : "top-left",
+        "edgeConcentrationRatio" : 0,
+        "maximumChannelDifference" : 1,
+        "run" : 5
+      }
+    ],
+    "width" : 800
+  }
+]

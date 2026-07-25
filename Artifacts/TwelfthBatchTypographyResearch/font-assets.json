@@ -1,0 +1,163 @@
+[
+  {
+    "axisTags" : [
+      "wght",
+      "wdth"
+    ],
+    "bytes" : 658596,
+    "fileName" : "Archivo-VF.ttf",
+    "id" : "Archivo-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "Archivo-SemiBold",
+    "weightCoverage" : "100–900; wdth 62–125"
+  },
+  {
+    "axisTags" : [
+      "wght"
+    ],
+    "bytes" : 15054976,
+    "fileName" : "SourceHanSansCN-VF.otf",
+    "id" : "SourceHanSansCN-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSansCNVF-ExtraLight",
+    "weightCoverage" : "variable 250–900; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 5832296,
+    "fileName" : "SourceHanSansTW-Bold.otf",
+    "id" : "SourceHanSansTW-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSansTW-Bold",
+    "weightCoverage" : "Bold regional face; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 4665748,
+    "fileName" : "SourceHanSansJP-Bold.otf",
+    "id" : "SourceHanSansJP-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSansJP-Bold",
+    "weightCoverage" : "Bold regional face; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 4782548,
+    "fileName" : "SourceHanSansKR-Bold.otf",
+    "id" : "SourceHanSansKR-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSansKR-Bold",
+    "weightCoverage" : "Bold regional fallback; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+      "wght",
+      "wdth"
+    ],
+    "bytes" : 844676,
+    "fileName" : "NotoSansArabic-VF.ttf",
+    "id" : "NotoSansArabic-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "NotoSansArabic-Regular",
+    "weightCoverage" : "100–900; wdth 62.5–100"
+  },
+  {
+    "axisTags" : [
+      "wght",
+      "wdth"
+    ],
+    "bytes" : 218652,
+    "fileName" : "NotoSansThai-VF.ttf",
+    "id" : "NotoSansThai-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "NotoSansThai-Regular",
+    "weightCoverage" : "100–900; wdth 62.5–100"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 70012,
+    "fileName" : "InstrumentSerif-Regular.ttf",
+    "id" : "InstrumentSerif-Regular",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "InstrumentSerif-Regular",
+    "weightCoverage" : "400 Regular + 400 Italic only"
+  },
+  {
+    "axisTags" : [
+      "opsz",
+      "wght",
+      "SOFT",
+      "WONK"
+    ],
+    "bytes" : 360440,
+    "fileName" : "Fraunces-VF.ttf",
+    "id" : "Fraunces-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "Fraunces-9ptBlack",
+    "weightCoverage" : "100–900; opsz 9–144; SOFT 0–100; WONK 0–1"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 8253648,
+    "fileName" : "SourceHanSerifTW-Bold.otf",
+    "id" : "SourceHanSerifTW-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSerifTW-Bold",
+    "weightCoverage" : "Bold research asset; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 6479516,
+    "fileName" : "SourceHanSerifJP-Bold.otf",
+    "id" : "SourceHanSerifJP-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSerifJP-Bold",
+    "weightCoverage" : "Bold regional face; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+
+    ],
+    "bytes" : 7910576,
+    "fileName" : "SourceHanSerifKR-Bold.otf",
+    "id" : "SourceHanSerifKR-Bold",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "SourceHanSerifKR-Bold",
+    "weightCoverage" : "Bold regional fallback; seven named weights upstream"
+  },
+  {
+    "axisTags" : [
+      "wght"
+    ],
+    "bytes" : 307592,
+    "fileName" : "NotoNaskhArabic-VF.ttf",
+    "id" : "NotoNaskhArabic-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "NotoNaskhArabic-Regular",
+    "weightCoverage" : "400–700"
+  },
+  {
+    "axisTags" : [
+      "wght",
+      "wdth"
+    ],
+    "bytes" : 292188,
+    "fileName" : "NotoSerifThai-VF.ttf",
+    "id" : "NotoSerifThai-VF",
+    "license" : "SIL OFL 1.1",
+    "postScriptName" : "NotoSerifThai-Regular",
+    "weightCoverage" : "100–900; wdth 62.5–100"
+  }
+]
