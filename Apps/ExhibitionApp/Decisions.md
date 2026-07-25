@@ -127,7 +127,7 @@ Status: Accepted
 
 ## 2026-07-25 · Temporary snapshot acceptance gate
 
-Status: Accepted pending frozen-baseline decision
+Status: Superseded by the calibrated snapshot-instrument decision below
 
 ### Gate
 
@@ -140,3 +140,31 @@ Status: Accepted pending frozen-baseline decision
 - On macOS 27.0 build `26A5388g`, Xcode 26.6 build `17F113`, and Swift 6.3.3, five consecutive snapshot runs produced the same six failures. Five separately captured current renders were pixel-identical, and every changed channel differed from its golden by at most 1/255.
 - This is classified as deterministic environment drift, not rendering nondeterminism. The full evidence, metrics, and golden/current/difference triptychs are recorded in `Analysis/FifthStepSnapshotDiagnostics.md`.
 - The supplied workspace contains no Git metadata, CI workflow/log, or decision entry that records the exact macOS and Xcode versions used to create the frozen baseline. The baseline dates and minimum platforms are known, but the former host/toolchain versions remain an evidence gap and are not inferred.
+
+## 2026-07-25 · Version-control baseline and calibrated snapshot instrument
+
+Status: Accepted
+
+### Version-control and cloud-sync boundary
+
+- The complete workspace entered Git on branch `main` at baseline commit `91f11dcc4b5c95826cdee31fd48be1b20234abaf`. Annotated tag `frozen-engines-2026-07` pins that commit as the pre-calibration frozen-engine baseline.
+- Build products and user-local state are excluded through `.gitignore`, including `.build`, `.swiftpm`, `DerivedData`, `xcuserdata`, Xcode result bundles, archives, and platform build artifacts.
+- The workspace is inside `~/Documents`, which the local File Provider reports as the `com.apple.CloudDocs.iCloudDriveFileProvider` domain. The workspace was uploaded and synchronization was active during this audit.
+- To prevent iCloud from syncing or conflicting with Git objects, refs, locks, and journals, the actual Git directory lives outside the File Provider domain at `/Users/lundychan/.local/share/git-repositories/exhibit-ver-1.git`. The workspace `.git` file contains only an absolute `gitdir:` pointer. `fileproviderctl` reports no File Provider item for the external repository directory.
+- Tradeoff: the absolute `.git` pointer is intentionally machine-local. Copying only the iCloud workspace to another Mac will not carry its repository history and the pointer will be invalid there. Recovery or migration must clone from a remote once one exists, or copy/recreate the separate Git directory and repair the pointer explicitly.
+
+### Frozen-protocol revision
+
+- The snapshot comparator is a measuring instrument, not part of either frozen rendering engine. Calibrating the comparator may change only test-side comparison logic; engine source, layout and design constants, and golden PNGs remain frozen.
+- Same-coordinate RGBA comparison now accepts a render only when both conditions hold: every channel differs by at most `1/255`, and changed pixels account for at most `0.2%` of the image.
+- The comparator performs no translation search, registration, blur, resampling, or image alignment. Dimension or pixel-format mismatches, a channel difference above `1/255`, a changed-pixel ratio above `0.2%`, and actual layout displacement continue to fail.
+- Existing test-count neutrality is retained. The deterministic-render test also calibrates the instrument in memory at the tolerance boundary and verifies rejection of `2/255`, `>0.2%`, and a one-point layout shift.
+- The tolerance is justified by `Analysis/FifthStepSnapshotDiagnostics.md`: five same-host runs produced pixel-identical current renders, while the six drifting goldens differed by at most `1/255` across only `0.004583%`–`0.114005%` of pixels.
+- SHA-256 manifests for all 32 golden PNGs are stored at `Analysis/SnapshotDiagnostics/golden-before.sha256` and `golden-after.sha256`; they compare byte-for-byte equal.
+
+### Pinned snapshot baseline
+
+- New reference host: macOS 27.0 build `26A5388g`.
+- New reference Xcode: Xcode 26.6 build `17F113`.
+- New reference Swift: Swift 6.3.3 (`swiftlang-6.3.3.1.3`).
+- With this host/toolchain and calibrated instrument, the full package gate returns to 104/104. The temporary 95-test non-snapshot exception is retired; App acceptance still independently requires its complete test target to pass.

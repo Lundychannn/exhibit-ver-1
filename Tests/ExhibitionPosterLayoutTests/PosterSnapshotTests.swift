@@ -66,7 +66,57 @@ final class PosterSnapshotTests: XCTestCase {
             aspectRatio: .landscapeFourToThree
         )
         let size = CGSize(width: 400, height: 300)
-        XCTAssertEqual(try renderPNG(view, size: size), try renderPNG(view, size: size))
+        let firstRender = try renderPNG(view, size: size)
+        XCTAssertEqual(firstRender, try renderPNG(view, size: size))
+
+        let raster = try snapshotRaster(in: firstRender)
+        let tolerancePixelCount = Int(
+            Double(raster.width * raster.height)
+                * SnapshotPixelComparison.maximumAllowedChangedPixelRatio
+        )
+        let toleranceBoundary = try png(
+            byChangingFirstPixelsIn: firstRender,
+            count: tolerancePixelCount,
+            channelDifference: 1
+        )
+        XCTAssertTrue(
+            try compareSnapshotPixels(
+                rendered: toleranceBoundary,
+                expected: firstRender
+            ).isWithinTolerance
+        )
+
+        let channelLimitExceeded = try png(
+            byChangingFirstPixelsIn: firstRender,
+            count: 1,
+            channelDifference: 2
+        )
+        XCTAssertFalse(
+            try compareSnapshotPixels(
+                rendered: channelLimitExceeded,
+                expected: firstRender
+            ).isWithinTolerance
+        )
+
+        let pixelRatioExceeded = try png(
+            byChangingFirstPixelsIn: firstRender,
+            count: tolerancePixelCount + 1,
+            channelDifference: 1
+        )
+        XCTAssertFalse(
+            try compareSnapshotPixels(
+                rendered: pixelRatioExceeded,
+                expected: firstRender
+            ).isWithinTolerance
+        )
+
+        let shiftedRender = try renderPNG(view.offset(x: 1), size: size)
+        XCTAssertFalse(
+            try compareSnapshotPixels(
+                rendered: shiftedRender,
+                expected: firstRender
+            ).isWithinTolerance
+        )
     }
 
     func testSplitGridCJKDoesNotWrapInsideTokenizerToken() throws {
@@ -261,10 +311,10 @@ final class PosterSnapshotTests: XCTestCase {
             return
         }
         let expected = try Data(contentsOf: baseline)
-        XCTAssertEqual(
-            try pixelBytes(in: rendered),
-            try pixelBytes(in: expected),
-            "Snapshot differs: \(name)",
+        let comparison = try compareSnapshotPixels(rendered: rendered, expected: expected)
+        XCTAssertTrue(
+            comparison.isWithinTolerance,
+            comparison.failureMessage(for: name),
             file: file,
             line: line
         )
@@ -282,11 +332,166 @@ final class PosterSnapshotTests: XCTestCase {
         return png
     }
 
-    private func pixelBytes(in png: Data) throws -> Data {
+    private func compareSnapshotPixels(
+        rendered: Data,
+        expected: Data
+    ) throws -> SnapshotPixelComparison {
+        let renderedRaster = try snapshotRaster(in: rendered)
+        let expectedRaster = try snapshotRaster(in: expected)
+        guard renderedRaster.width == expectedRaster.width,
+              renderedRaster.height == expectedRaster.height else {
+            return SnapshotPixelComparison(
+                maximumChannelDifference: 255,
+                changedPixelCount: 0,
+                totalPixelCount: 0,
+                structuralMismatch: """
+                dimensions \(renderedRaster.width)x\(renderedRaster.height) rendered vs \
+                \(expectedRaster.width)x\(expectedRaster.height) golden
+                """
+            )
+        }
+        guard renderedRaster.bytesPerPixel == expectedRaster.bytesPerPixel else {
+            return SnapshotPixelComparison(
+                maximumChannelDifference: 255,
+                changedPixelCount: 0,
+                totalPixelCount: 0,
+                structuralMismatch: """
+                pixel formats \(renderedRaster.bytesPerPixel) rendered bytes/pixel vs \
+                \(expectedRaster.bytesPerPixel) golden bytes/pixel
+                """
+            )
+        }
+
+        var maximumChannelDifference = 0
+        var changedPixelCount = 0
+        let totalPixelCount = renderedRaster.width * renderedRaster.height
+
+        // Fixed-coordinate comparison is intentional: no alignment, translation, blur,
+        // or resampling is allowed to hide a layout displacement.
+        for y in 0 ..< renderedRaster.height {
+            for x in 0 ..< renderedRaster.width {
+                let renderedOffset = y * renderedRaster.bytesPerRow
+                    + x * renderedRaster.bytesPerPixel
+                let expectedOffset = y * expectedRaster.bytesPerRow
+                    + x * expectedRaster.bytesPerPixel
+                var pixelChanged = false
+
+                for channel in 0 ..< renderedRaster.bytesPerPixel {
+                    let channelDifference = abs(
+                        Int(renderedRaster.bytes[renderedOffset + channel])
+                            - Int(expectedRaster.bytes[expectedOffset + channel])
+                    )
+                    maximumChannelDifference = max(
+                        maximumChannelDifference,
+                        channelDifference
+                    )
+                    pixelChanged = pixelChanged || channelDifference > 0
+                }
+                changedPixelCount += pixelChanged ? 1 : 0
+            }
+        }
+
+        return SnapshotPixelComparison(
+            maximumChannelDifference: maximumChannelDifference,
+            changedPixelCount: changedPixelCount,
+            totalPixelCount: totalPixelCount,
+            structuralMismatch: nil
+        )
+    }
+
+    private func snapshotRaster(in png: Data) throws -> SnapshotRaster {
         guard let representation = NSBitmapImageRep(data: png),
-              let bytes = representation.bitmapData else {
+              let bitmapData = representation.bitmapData,
+              !representation.isPlanar,
+              representation.bitsPerSample == 8,
+              representation.bitsPerPixel.isMultiple(of: 8) else {
             throw CocoaError(.fileReadCorruptFile)
         }
-        return Data(bytes: bytes, count: representation.bytesPerRow * representation.pixelsHigh)
+        return SnapshotRaster(
+            width: representation.pixelsWide,
+            height: representation.pixelsHigh,
+            bytesPerRow: representation.bytesPerRow,
+            bytesPerPixel: representation.bitsPerPixel / 8,
+            bytes: [UInt8](
+                Data(
+                    bytes: bitmapData,
+                    count: representation.bytesPerRow * representation.pixelsHigh
+                )
+            )
+        )
+    }
+
+    private func png(
+        byChangingFirstPixelsIn source: Data,
+        count: Int,
+        channelDifference: UInt8
+    ) throws -> Data {
+        guard let representation = NSBitmapImageRep(data: source),
+              let bitmapData = representation.bitmapData,
+              !representation.isPlanar,
+              representation.bitsPerSample == 8,
+              representation.bitsPerPixel.isMultiple(of: 8) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+
+        let pixelCount = min(count, representation.pixelsWide * representation.pixelsHigh)
+        let bytesPerPixel = representation.bitsPerPixel / 8
+        for pixel in 0 ..< pixelCount {
+            let x = pixel % representation.pixelsWide
+            let y = pixel / representation.pixelsWide
+            let offset = y * representation.bytesPerRow + x * bytesPerPixel
+            let original = bitmapData[offset]
+            bitmapData[offset] = original <= UInt8.max - channelDifference
+                ? original + channelDifference
+                : original - channelDifference
+        }
+
+        guard let png = representation.representation(using: .png, properties: [:]) else {
+            throw CocoaError(.fileWriteUnknown)
+        }
+        return png
+    }
+
+    private struct SnapshotRaster {
+        let width: Int
+        let height: Int
+        let bytesPerRow: Int
+        let bytesPerPixel: Int
+        let bytes: [UInt8]
+    }
+
+    private struct SnapshotPixelComparison {
+        static let maximumAllowedChannelDifference = 1
+        static let maximumAllowedChangedPixelRatio = 0.002
+
+        let maximumChannelDifference: Int
+        let changedPixelCount: Int
+        let totalPixelCount: Int
+        let structuralMismatch: String?
+
+        var changedPixelRatio: Double {
+            guard totalPixelCount > 0 else { return 1 }
+            return Double(changedPixelCount) / Double(totalPixelCount)
+        }
+
+        var isWithinTolerance: Bool {
+            structuralMismatch == nil
+                && maximumChannelDifference <= Self.maximumAllowedChannelDifference
+                && changedPixelRatio <= Self.maximumAllowedChangedPixelRatio
+        }
+
+        func failureMessage(for name: String) -> String {
+            if let structuralMismatch {
+                return "Snapshot differs: \(name); \(structuralMismatch)"
+            }
+            return """
+            Snapshot differs: \(name); maximum channel difference \
+            \(maximumChannelDifference)/255 (allowed ≤ \
+            \(Self.maximumAllowedChannelDifference)/255), changed pixels \
+            \(changedPixelCount)/\(totalPixelCount) = \
+            \(String(format: "%.6f%%", changedPixelRatio * 100)) (allowed ≤ \
+            \(String(format: "%.1f%%", Self.maximumAllowedChangedPixelRatio * 100)))
+            """
+        }
     }
 }
