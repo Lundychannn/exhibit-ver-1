@@ -1,10 +1,18 @@
 import SwiftData
 import SwiftUI
 
-private enum ExhibitionDetailSheet: String, Identifiable {
+private enum ExhibitionDetailSheet: Identifiable {
     case addPhotos
+    case shareCard(URL)
 
-    var id: String { rawValue }
+    var id: String {
+        switch self {
+        case .addPhotos:
+            "add-photos"
+        case .shareCard:
+            "share-card"
+        }
+    }
 }
 
 struct PhotoViewerDestination: Identifiable {
@@ -66,6 +74,7 @@ private struct ExhibitionDetailContent: View {
     @State private var pendingRemoval: PhotoReferenceRecord?
     @State private var errorMessage: String?
     @State private var savedMessage: String?
+    @State private var isRenderingShareCard = false
 
     init(
         record: ExhibitionRecord,
@@ -89,7 +98,18 @@ private struct ExhibitionDetailContent: View {
             .padding(.bottom, 32)
         }
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItemGroup(placement: .topBarTrailing) {
+                Button {
+                    Task { await generateShareCard() }
+                } label: {
+                    Label(
+                        "分享展覽卡",
+                        systemImage: "square.and.arrow.up"
+                    )
+                }
+                .disabled(isRenderingShareCard)
+                .accessibilityIdentifier("detail-share-card-button")
+
                 Button {
                     presentedSheet = .addPhotos
                 } label: {
@@ -98,11 +118,16 @@ private struct ExhibitionDetailContent: View {
                 .accessibilityIdentifier("detail-add-photos-button")
             }
         }
-        .sheet(item: $presentedSheet) { _ in
-            PhotoAdditionSheet(
-                exhibition: record,
-                photoLibrary: photoLibrary
-            )
+        .sheet(item: $presentedSheet) { sheet in
+            switch sheet {
+            case .addPhotos:
+                PhotoAdditionSheet(
+                    exhibition: record,
+                    photoLibrary: photoLibrary
+                )
+            case let .shareCard(fileURL):
+                SystemShareSheet(activityItems: [fileURL])
+            }
         }
         .fullScreenCover(item: $viewerDestination) { destination in
             PhotoFullScreenViewer(
@@ -125,10 +150,23 @@ private struct ExhibitionDetailContent: View {
         } message: { _ in
             Text("只會從這筆展覽移除引用，不會刪除系統相簿中的原圖。")
         }
-        .alert("無法保存", isPresented: errorIsPresented) {
+        .alert("無法完成", isPresented: errorIsPresented) {
             Button("好", role: .cancel) {}
         } message: {
             Text(errorMessage ?? "請稍後再試。")
+        }
+        .overlay {
+            if isRenderingShareCard {
+                ProgressView("生成分享卡…")
+                    .padding()
+                    .background(
+                        .regularMaterial,
+                        in: .rect(cornerRadius: 12)
+                    )
+                    .accessibilityIdentifier(
+                        "detail-share-card-progress"
+                    )
+            }
         }
         .task(id: coverResolutionInput) {
             coverSource = await CoverSourceResolver(photoLibrary: photoLibrary)
@@ -390,6 +428,32 @@ private struct ExhibitionDetailContent: View {
             try ExhibitionDetailService(context: modelContext)
                 .removePhotoReference(reference, from: record)
             pendingRemoval = nil
+        } catch {
+            errorMessage = error.localizedDescription
+        }
+    }
+
+    private func generateShareCard() async {
+        guard !isRenderingShareCard else { return }
+        isRenderingShareCard = true
+        defer { isRenderingShareCard = false }
+
+        do {
+            let service = ExhibitionShareCardRenderingService(
+                photoLibrary: photoLibrary
+            )
+            let output = try await service.render(
+                record: record,
+                in: modelContext
+            )
+            try Task.checkCancellation()
+            let fileURL = try service.writePNG(
+                output,
+                recordID: record.id
+            )
+            presentedSheet = .shareCard(fileURL)
+        } catch is CancellationError {
+            return
         } catch {
             errorMessage = error.localizedDescription
         }

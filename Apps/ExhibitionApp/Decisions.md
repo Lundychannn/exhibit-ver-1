@@ -324,3 +324,24 @@ Status: Accepted
 - Each commit subject or body must name the corresponding step number and summarize its accepted scope. A step is not considered handed off until its final report includes the resulting full commit hash.
 - Acceptance artifacts produced for that step belong in the same commit as the implementation unless the step explicitly establishes a different archival boundary.
 - Steps 6 through 11 predate this cadence and are intentionally captured in one consolidated commit because their accumulated working-tree changes cannot be separated retrospectively without risking false history.
+
+## 2026-07-26 · Single-exhibition share-card contract
+
+Status: Accepted
+
+### Deterministic image geometry
+
+- The IG Story output is a 540 × 960-point SwiftUI canvas rendered at an explicit scale of 2. `ImageRenderer.proposedSize` is set to that logical canvas, producing exactly 1080 × 1920 pixels without reading the current screen or environment display scale.
+- The renderer requires a `CGImage` result and validates its actual width and height before any file is shared. A wrong-size or non-bitmap result is an error rather than a best-effort export.
+- The V1 card is one warm-white, system-typography composition containing only resolved cover, exhibition title, canonical venue name, and visit date. Ratings, reviews, watermarks, copy generation, and alternate templates remain out of scope pending Figma.
+
+### Photo preload and cover fallback
+
+- `ImageRenderer` is treated as a synchronous snapshot boundary. A photo-backed cover never embeds an asynchronous PhotoKit view: the service first resolves the normal cover chain, awaits `originalImageData`, decodes it to an immutable `UIImage`, and only then constructs the render payload and calls the renderer.
+- If the selected photo cannot supply decodable original data, its `PhotoReferenceRecord` is retained and marked unavailable, and the share card renders the exhibition's generated-cover descriptor instead. Records without photos enter that same generated path directly.
+- Generated covers remain pure SwiftUI and use the frozen poster engine through its existing `title`/`seed`/`paletteVersion` contract. No package source or persisted schema changes are introduced.
+
+### Sharing boundary
+
+- The detail toolbar starts generation and shows one plain progress indicator while work is active. The finished bitmap is atomically written as a local PNG and passed by file URL to the standard system activity sheet.
+- The App performs no share-card network request and does not save directly to Photos. Saving to the photo library remains an explicit user-selected system share-sheet action.

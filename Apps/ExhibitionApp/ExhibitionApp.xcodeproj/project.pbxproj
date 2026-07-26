@@ -65,6 +65,10 @@
 		A00000000000000000000038 /* ExhibitionExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003A /* ExhibitionExportService.swift */; };
 		A00000000000000000000039 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003B /* ExportView.swift */; };
 		A0000000000000000000003A /* StatisticsAndExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003C /* StatisticsAndExportTests.swift */; };
+		A0000000000000000000003B /* ExhibitionShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003D /* ExhibitionShareCardView.swift */; };
+		A0000000000000000000003C /* ExhibitionShareCardRenderingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003E /* ExhibitionShareCardRenderingService.swift */; };
+		A0000000000000000000003D /* SystemShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003F /* SystemShareSheet.swift */; };
+		A0000000000000000000003E /* ShareCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000040 /* ShareCardTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -138,6 +142,10 @@
 		B0000000000000000000003A /* ExhibitionExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionExportService.swift; sourceTree = "<group>"; };
 		B0000000000000000000003B /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
 		B0000000000000000000003C /* StatisticsAndExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsAndExportTests.swift; sourceTree = "<group>"; };
+		B0000000000000000000003D /* ExhibitionShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionShareCardView.swift; sourceTree = "<group>"; };
+		B0000000000000000000003E /* ExhibitionShareCardRenderingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionShareCardRenderingService.swift; sourceTree = "<group>"; };
+		B0000000000000000000003F /* SystemShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemShareSheet.swift; sourceTree = "<group>"; };
+		B00000000000000000000040 /* ShareCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -204,6 +212,8 @@
 				C0000000000000000000000E /* Profile */,
 				C00000000000000000000019 /* Statistics */,
 				C0000000000000000000001A /* Export */,
+				C0000000000000000000001C /* ShareCard */,
+				C0000000000000000000001D /* Sharing */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -243,6 +253,7 @@
 				B00000000000000000000033 /* ExhibitionDetailTests.swift */,
 				B00000000000000000000037 /* BackfillTests.swift */,
 				B0000000000000000000003C /* StatisticsAndExportTests.swift */,
+				B00000000000000000000040 /* ShareCardTests.swift */,
 			);
 			path = ExhibitionAppTests;
 			sourceTree = "<group>";
@@ -277,6 +288,7 @@
 				C00000000000000000000016 /* ExhibitionDetail */,
 				C00000000000000000000018 /* Backfill */,
 				C0000000000000000000001B /* Export */,
+				C0000000000000000000001E /* ShareCard */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -434,6 +446,30 @@
 			path = Export;
 			sourceTree = "<group>";
 		};
+		C0000000000000000000001C /* ShareCard */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000003D /* ExhibitionShareCardView.swift */,
+			);
+			path = ShareCard;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000001D /* Sharing */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000003F /* SystemShareSheet.swift */,
+			);
+			path = Sharing;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000001E /* ShareCard */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000003E /* ExhibitionShareCardRenderingService.swift */,
+			);
+			path = ShareCard;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -586,6 +622,9 @@
 				A00000000000000000000037 /* StatisticsView.swift in Sources */,
 				A00000000000000000000038 /* ExhibitionExportService.swift in Sources */,
 				A00000000000000000000039 /* ExportView.swift in Sources */,
+				A0000000000000000000003B /* ExhibitionShareCardView.swift in Sources */,
+				A0000000000000000000003C /* ExhibitionShareCardRenderingService.swift in Sources */,
+				A0000000000000000000003D /* SystemShareSheet.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -605,6 +644,7 @@
 				A00000000000000000000031 /* ExhibitionDetailTests.swift in Sources */,
 				A00000000000000000000035 /* BackfillTests.swift in Sources */,
 				A0000000000000000000003A /* StatisticsAndExportTests.swift in Sources */,
+				A0000000000000000000003E /* ShareCardTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

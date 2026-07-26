@@ -1,6 +1,5 @@
 import SwiftData
 import SwiftUI
-import UIKit
 
 struct ExportView: View {
     @Environment(\.modelContext) private var modelContext
@@ -80,22 +79,4 @@ private struct ExportShareItem: Identifiable {
     let url: URL
 
     var id: URL { url }
-}
-
-private struct SystemShareSheet: UIViewControllerRepresentable {
-    let activityItems: [Any]
-
-    func makeUIViewController(
-        context: Context
-    ) -> UIActivityViewController {
-        UIActivityViewController(
-            activityItems: activityItems,
-            applicationActivities: nil
-        )
-    }
-
-    func updateUIViewController(
-        _ uiViewController: UIActivityViewController,
-        context: Context
-    ) {}
 }
