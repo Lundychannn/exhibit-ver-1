@@ -69,6 +69,11 @@
 		A0000000000000000000003C /* ExhibitionShareCardRenderingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003E /* ExhibitionShareCardRenderingService.swift */; };
 		A0000000000000000000003D /* SystemShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003F /* SystemShareSheet.swift */; };
 		A0000000000000000000003E /* ShareCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000040 /* ShareCardTests.swift */; };
+		A0000000000000000000003F /* NeedsReviewQueueQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000041 /* NeedsReviewQueueQuery.swift */; };
+		A00000000000000000000040 /* ManualEntryForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000042 /* ManualEntryForm.swift */; };
+		A00000000000000000000041 /* NeedsReviewQueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000043 /* NeedsReviewQueueView.swift */; };
+		A00000000000000000000042 /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000044 /* AppSettingsView.swift */; };
+		A00000000000000000000043 /* NeedsReviewQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000045 /* NeedsReviewQueueTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -146,6 +151,11 @@
 		B0000000000000000000003E /* ExhibitionShareCardRenderingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionShareCardRenderingService.swift; sourceTree = "<group>"; };
 		B0000000000000000000003F /* SystemShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemShareSheet.swift; sourceTree = "<group>"; };
 		B00000000000000000000040 /* ShareCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000041 /* NeedsReviewQueueQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeedsReviewQueueQuery.swift; sourceTree = "<group>"; };
+		B00000000000000000000042 /* ManualEntryForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryForm.swift; sourceTree = "<group>"; };
+		B00000000000000000000043 /* NeedsReviewQueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeedsReviewQueueView.swift; sourceTree = "<group>"; };
+		B00000000000000000000044 /* AppSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsView.swift; sourceTree = "<group>"; };
+		B00000000000000000000045 /* NeedsReviewQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeedsReviewQueueTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -254,6 +264,7 @@
 				B00000000000000000000037 /* BackfillTests.swift */,
 				B0000000000000000000003C /* StatisticsAndExportTests.swift */,
 				B00000000000000000000040 /* ShareCardTests.swift */,
+				B00000000000000000000045 /* NeedsReviewQueueTests.swift */,
 			);
 			path = ExhibitionAppTests;
 			sourceTree = "<group>";
@@ -319,6 +330,7 @@
 				B00000000000000000000010 /* ManualEntryFlow.swift */,
 				B00000000000000000000020 /* CandidateChipRow.swift */,
 				B00000000000000000000021 /* ManualEntryAssistance.swift */,
+				B00000000000000000000042 /* ManualEntryForm.swift */,
 			);
 			path = ManualEntry;
 			sourceTree = "<group>";
@@ -327,6 +339,8 @@
 			isa = PBXGroup;
 			children = (
 				B00000000000000000000013 /* ProfileView.swift */,
+				B00000000000000000000043 /* NeedsReviewQueueView.swift */,
+				B00000000000000000000044 /* AppSettingsView.swift */,
 			);
 			path = Profile;
 			sourceTree = "<group>";
@@ -374,6 +388,7 @@
 			children = (
 				B00000000000000000000026 /* ExhibitionHistoryQuery.swift */,
 				B00000000000000000000038 /* ExhibitionStatisticsQuery.swift */,
+				B00000000000000000000041 /* NeedsReviewQueueQuery.swift */,
 			);
 			path = Queries;
 			sourceTree = "<group>";
@@ -625,6 +640,10 @@
 				A0000000000000000000003B /* ExhibitionShareCardView.swift in Sources */,
 				A0000000000000000000003C /* ExhibitionShareCardRenderingService.swift in Sources */,
 				A0000000000000000000003D /* SystemShareSheet.swift in Sources */,
+				A0000000000000000000003F /* NeedsReviewQueueQuery.swift in Sources */,
+				A00000000000000000000040 /* ManualEntryForm.swift in Sources */,
+				A00000000000000000000041 /* NeedsReviewQueueView.swift in Sources */,
+				A00000000000000000000042 /* AppSettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -645,6 +664,7 @@
 				A00000000000000000000035 /* BackfillTests.swift in Sources */,
 				A0000000000000000000003A /* StatisticsAndExportTests.swift in Sources */,
 				A0000000000000000000003E /* ShareCardTests.swift in Sources */,
+				A00000000000000000000043 /* NeedsReviewQueueTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

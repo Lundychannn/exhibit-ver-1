@@ -26,6 +26,49 @@ struct ManualExhibitionDraft {
     var coverPhotoIdentifier: String?
     var photos: [PhotoReferenceInput] = []
 
+    init() {}
+
+    @MainActor
+    init(record: ExhibitionRecord) {
+        let fallbackDate = record.visitDate
+            ?? record.startDate
+            ?? record.endDate
+            ?? .now
+
+        title = record.title
+        venueName = record.venue?.canonicalName ?? ""
+        venueCity = record.venue?.city ?? ""
+        venueAddress = record.venue?.address ?? ""
+        status = record.status
+        hasStartDate = record.startDate != nil
+        startDate = record.startDate ?? fallbackDate
+        hasEndDate = record.endDate != nil
+        endDate = record.endDate ?? fallbackDate
+        hasVisitDate = record.visitDate != nil
+        visitDate = record.visitDate ?? fallbackDate
+        rating = record.rating ?? 0
+        publicReview = record.publicReview
+        privateNote = record.privateNote
+        tagsText = record.tags
+            .sorted {
+                $0.displayName.localizedStandardCompare($1.displayName)
+                    == .orderedAscending
+            }
+            .map(\.displayName)
+            .joined(separator: ", ")
+        generatedCoverSeed = record.generatedCover?.seed
+            ?? Int.random(in: 0...Int.max)
+        coverPhotoIdentifier = record.coverPhotoIdentifier
+        photos = record.photos.map {
+            PhotoReferenceInput(
+                localIdentifier: $0.localIdentifier,
+                capturedAt: $0.capturedAt,
+                sortOrder: $0.sortOrder,
+                lastAvailability: $0.lastAvailability
+            )
+        }
+    }
+
     mutating func applySuggestion(
         _ text: String,
         to field: ManualEntrySuggestionField

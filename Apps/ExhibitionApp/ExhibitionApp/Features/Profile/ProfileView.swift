@@ -1,3 +1,4 @@
+import SwiftData
 import SwiftUI
 
 private enum ProfileSheet: String, Identifiable {
@@ -8,9 +9,9 @@ private enum ProfileSheet: String, Identifiable {
 
 enum ProfileDestination: String, CaseIterable, Hashable, Identifiable {
     case statistics
-    case settings
     case export
     case needsReview
+    case settings
 
     var id: Self { self }
 
@@ -32,17 +33,11 @@ enum ProfileDestination: String, CaseIterable, Hashable, Identifiable {
         }
     }
 
-    var isEnabled: Bool {
-        switch self {
-        case .statistics, .export:
-            true
-        case .settings, .needsReview:
-            false
-        }
-    }
 }
 
 struct ProfileView: View {
+    @Query private var pendingDrafts: [ExhibitionRecord]
+
     private let photoLibrary: any PhotoLibraryServing
     private let textRecognizer: any TextRecognitionServing
 
@@ -58,6 +53,7 @@ struct ProfileView: View {
         _photoAuthorization = State(
             initialValue: photoLibrary.authorizationStatus(for: .readWrite)
         )
+        _pendingDrafts = Query(NeedsReviewQueueQuery.descriptor())
     }
 
     var body: some View {
@@ -76,9 +72,22 @@ struct ProfileView: View {
             Section("個人") {
                 ForEach(ProfileDestination.allCases) { destination in
                     NavigationLink(value: destination) {
-                        Label(destination.title, systemImage: destination.systemImage)
+                        HStack {
+                            Label(
+                                destination.title,
+                                systemImage: destination.systemImage
+                            )
+                            Spacer()
+                            if destination == .needsReview {
+                                Text("\(pendingDrafts.count)")
+                                    .foregroundStyle(.secondary)
+                                    .monospacedDigit()
+                                    .accessibilityLabel(
+                                        "\(pendingDrafts.count) 筆待處理"
+                                    )
+                            }
+                        }
                     }
-                    .disabled(!destination.isEnabled)
                     .accessibilityIdentifier("profile-\(destination.rawValue)-entry")
                 }
             }
@@ -102,12 +111,13 @@ struct ProfileView: View {
                 StatisticsView()
             case .export:
                 ExportView()
-            case .settings, .needsReview:
-                ContentUnavailableView(
-                    destination.title,
-                    systemImage: destination.systemImage,
-                    description: Text("此功能將在後續步驟實作。")
+            case .needsReview:
+                NeedsReviewQueueView(
+                    photoLibrary: photoLibrary,
+                    textRecognizer: textRecognizer
                 )
+            case .settings:
+                AppSettingsView(photoLibrary: photoLibrary)
             }
         }
     }

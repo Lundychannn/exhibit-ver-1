@@ -345,3 +345,27 @@ Status: Accepted
 
 - The detail toolbar starts generation and shows one plain progress indicator while work is active. The finished bitmap is atomically written as a local PNG and passed by file URL to the standard system activity sheet.
 - The App performs no share-card network request and does not save directly to Photos. Saving to the photo library remains an explicit user-selected system share-sheet action.
+
+## 2026-07-26 · Needs-review queue and plain-V1 closure
+
+Status: Accepted
+
+### Draft completion and deletion
+
+- `ExhibitionCreationService` is the only persistence path for both initial creation and needs-review completion. Its update operation revalidates the complete-record contract, preserves the record identity, photo artwork notes, creation timestamp, and generated-cover identity, then changes `ingestionState` to `complete`.
+- Venue resolution continues to use the normalized personal-library key. Updating a draft to the same venue does not increment usage twice; changing from one venue to another decrements the previous usage and increments the resolved destination once. Completing a venue-less draft against an existing normalized venue reuses that record.
+- Deleting from the queue is restricted to `needsReview` records. SwiftData cascade deletion removes the draft's `PhotoReferenceRecord` and generated-cover relationships, while no PhotoKit deletion API is called; system-library originals remain untouched.
+- Cascade child attributes are materialized before deletion. This keeps still-alive SwiftUI tab stacks from observing an unresolved `ExhibitionCoverRecord` or photo fault after SwiftData detaches the deleted graph.
+- Queue completion immediately enters the existing statistics eligibility rule and leaves the needs-review query. SwiftData observation supplies the corresponding profile badge, queue, history list, wall, and statistics updates without a parallel cache.
+
+### Shared form and navigation
+
+- Manual creation and draft completion share `ManualEntryForm` and `ManualExhibitionDraft`. The queue editor exposes the established fields, OCR chips, and personal-venue autocomplete, but saves through the update operation rather than creating a second exhibition.
+- The profile tab retains its independent `NavigationStack`. Statistics, export, needs review, and settings are all native `NavigationLink` destinations; the needs-review row displays the live pending count.
+- Queue empty state uses `ContentUnavailableView`. Draft deletion requires an explicit destructive confirmation whose copy states that only App references are removed.
+
+### Settings and V1 boundary
+
+- V1 settings intentionally contain only current PhotoKit read/write authorization, a standard jump to the App's system Settings page, and bundle version/build metadata.
+- Cloud backup, theming, notifications, import, and all other undecided preferences remain outside `v1-plain`.
+- `v1-plain` identifies the accepted plain-UI, full-function V1 baseline. Figma work may restyle these screens later but must preserve the persistence, service, navigation, and engine-adapter contracts recorded here.
