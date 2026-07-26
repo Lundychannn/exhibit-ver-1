@@ -12,6 +12,10 @@ enum AppSheet: Identifiable {
     var id: Self { self }
 }
 
+enum HistoryRoute: Hashable {
+    case exhibitionDetail(UUID)
+}
+
 struct AppShellNavigationState {
     var selectedTab: AppTab = .history
     var historyPath = NavigationPath()
@@ -29,6 +33,7 @@ struct AppShellNavigationState {
 
 struct AppShell: View {
     @State private var navigation = AppShellNavigationState()
+    @State private var isManualEntryPresented = false
     private let photoLibrary: any PhotoLibraryServing
     private let textRecognizer: any TextRecognitionServing
 
@@ -44,7 +49,19 @@ struct AppShell: View {
         TabView(selection: tabSelection) {
             Tab("展歷", systemImage: "rectangle.grid.1x2", value: AppTab.history) {
                 NavigationStack(path: $navigation.historyPath) {
-                    HistoryView()
+                    HistoryView(
+                        photoLibrary: photoLibrary,
+                        textRecognizer: textRecognizer
+                    )
+                        .navigationDestination(for: HistoryRoute.self) { route in
+                            switch route {
+                            case let .exhibitionDetail(recordID):
+                                ExhibitionDetailView(
+                                    recordID: recordID,
+                                    photoLibrary: photoLibrary
+                                )
+                            }
+                        }
                 }
             }
 
@@ -55,25 +72,33 @@ struct AppShell: View {
 
             Tab("個人", systemImage: "person.crop.circle", value: AppTab.profile) {
                 NavigationStack(path: $navigation.profilePath) {
-                    ProfileView()
+                    ProfileView(
+                        photoLibrary: photoLibrary,
+                        textRecognizer: textRecognizer
+                    )
                 }
             }
         }
-        .sheet(item: $navigation.presentedSheet) { sheet in
-            switch sheet {
-            case .manualEntry:
-                ManualEntryFlow(
-                    photoLibrary: photoLibrary,
-                    textRecognizer: textRecognizer
-                )
-            }
+        .sheet(
+            isPresented: $isManualEntryPresented,
+            onDismiss: { navigation.presentedSheet = nil }
+        ) {
+            ManualEntryFlow(
+                photoLibrary: photoLibrary,
+                textRecognizer: textRecognizer
+            )
         }
     }
 
     private var tabSelection: Binding<AppTab> {
         Binding(
             get: { navigation.selectedTab },
-            set: { navigation.requestSelection($0) }
+            set: { requestedTab in
+                navigation.requestSelection(requestedTab)
+                if requestedTab == .record {
+                    isManualEntryPresented = true
+                }
+            }
         )
     }
 }

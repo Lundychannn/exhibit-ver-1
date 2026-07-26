@@ -39,6 +39,32 @@
 		A0000000000000000000001E /* CandidateChipRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* CandidateChipRow.swift */; };
 		A0000000000000000000001F /* ManualEntryAssistance.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* ManualEntryAssistance.swift */; };
 		A00000000000000000000020 /* OCRAndVenueSuggestionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */; };
+		A00000000000000000000021 /* CoverSourceResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000023 /* CoverSourceResolver.swift */; };
+		A00000000000000000000022 /* ImagePasteboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000024 /* ImagePasteboardService.swift */; };
+		A00000000000000000000023 /* CoverChainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000025 /* CoverChainTests.swift */; };
+		A00000000000000000000024 /* ExhibitionHistoryQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000026 /* ExhibitionHistoryQuery.swift */; };
+		A00000000000000000000025 /* ExhibitionHistoryQueryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000027 /* ExhibitionHistoryQueryTests.swift */; };
+		A00000000000000000000026 /* HistoryFilterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000028 /* HistoryFilterSheet.swift */; };
+		A00000000000000000000027 /* HistoryListComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000029 /* HistoryListComponents.swift */; };
+		A00000000000000000000028 /* HangingWallRecordAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002A /* HangingWallRecordAdapter.swift */; };
+		A00000000000000000000029 /* YearWallStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002B /* YearWallStateStore.swift */; };
+		A0000000000000000000002A /* HistoryWallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002C /* HistoryWallView.swift */; };
+		A0000000000000000000002B /* HangingWallAppIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002D /* HangingWallAppIntegrationTests.swift */; };
+		A0000000000000000000002C /* ExhibitionDetailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002E /* ExhibitionDetailService.swift */; };
+		A0000000000000000000002D /* ExhibitionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002F /* ExhibitionDetailView.swift */; };
+		A0000000000000000000002E /* ExhibitionPhotoGallery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000030 /* ExhibitionPhotoGallery.swift */; };
+		A0000000000000000000002F /* PhotoFullScreenViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000031 /* PhotoFullScreenViewer.swift */; };
+		A00000000000000000000030 /* PhotoAdditionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000032 /* PhotoAdditionSheet.swift */; };
+		A00000000000000000000031 /* ExhibitionDetailTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000033 /* ExhibitionDetailTests.swift */; };
+		A00000000000000000000032 /* BackfillService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000034 /* BackfillService.swift */; };
+		A00000000000000000000033 /* BackfillFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000035 /* BackfillFlow.swift */; };
+		A00000000000000000000034 /* BackfillPromptCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000036 /* BackfillPromptCard.swift */; };
+		A00000000000000000000035 /* BackfillTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000037 /* BackfillTests.swift */; };
+		A00000000000000000000036 /* ExhibitionStatisticsQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000038 /* ExhibitionStatisticsQuery.swift */; };
+		A00000000000000000000037 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000039 /* StatisticsView.swift */; };
+		A00000000000000000000038 /* ExhibitionExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003A /* ExhibitionExportService.swift */; };
+		A00000000000000000000039 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003B /* ExportView.swift */; };
+		A0000000000000000000003A /* StatisticsAndExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000003C /* StatisticsAndExportTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -86,6 +112,32 @@
 		B00000000000000000000020 /* CandidateChipRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandidateChipRow.swift; sourceTree = "<group>"; };
 		B00000000000000000000021 /* ManualEntryAssistance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryAssistance.swift; sourceTree = "<group>"; };
 		B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRAndVenueSuggestionTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000023 /* CoverSourceResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverSourceResolver.swift; sourceTree = "<group>"; };
+		B00000000000000000000024 /* ImagePasteboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePasteboardService.swift; sourceTree = "<group>"; };
+		B00000000000000000000025 /* CoverChainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverChainTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000026 /* ExhibitionHistoryQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionHistoryQuery.swift; sourceTree = "<group>"; };
+		B00000000000000000000027 /* ExhibitionHistoryQueryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionHistoryQueryTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000028 /* HistoryFilterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryFilterSheet.swift; sourceTree = "<group>"; };
+		B00000000000000000000029 /* HistoryListComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListComponents.swift; sourceTree = "<group>"; };
+		B0000000000000000000002A /* HangingWallRecordAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HangingWallRecordAdapter.swift; sourceTree = "<group>"; };
+		B0000000000000000000002B /* YearWallStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearWallStateStore.swift; sourceTree = "<group>"; };
+		B0000000000000000000002C /* HistoryWallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryWallView.swift; sourceTree = "<group>"; };
+		B0000000000000000000002D /* HangingWallAppIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HangingWallAppIntegrationTests.swift; sourceTree = "<group>"; };
+		B0000000000000000000002E /* ExhibitionDetailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionDetailService.swift; sourceTree = "<group>"; };
+		B0000000000000000000002F /* ExhibitionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionDetailView.swift; sourceTree = "<group>"; };
+		B00000000000000000000030 /* ExhibitionPhotoGallery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionPhotoGallery.swift; sourceTree = "<group>"; };
+		B00000000000000000000031 /* PhotoFullScreenViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFullScreenViewer.swift; sourceTree = "<group>"; };
+		B00000000000000000000032 /* PhotoAdditionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAdditionSheet.swift; sourceTree = "<group>"; };
+		B00000000000000000000033 /* ExhibitionDetailTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionDetailTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000034 /* BackfillService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackfillService.swift; sourceTree = "<group>"; };
+		B00000000000000000000035 /* BackfillFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackfillFlow.swift; sourceTree = "<group>"; };
+		B00000000000000000000036 /* BackfillPromptCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackfillPromptCard.swift; sourceTree = "<group>"; };
+		B00000000000000000000037 /* BackfillTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackfillTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000038 /* ExhibitionStatisticsQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionStatisticsQuery.swift; sourceTree = "<group>"; };
+		B00000000000000000000039 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000003A /* ExhibitionExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionExportService.swift; sourceTree = "<group>"; };
+		B0000000000000000000003B /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		B0000000000000000000003C /* StatisticsAndExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsAndExportTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -146,8 +198,12 @@
 			isa = PBXGroup;
 			children = (
 				C00000000000000000000005 /* History */,
+				C00000000000000000000015 /* ExhibitionDetail */,
+				C00000000000000000000017 /* Backfill */,
 				C0000000000000000000000D /* ManualEntry */,
 				C0000000000000000000000E /* Profile */,
+				C00000000000000000000019 /* Statistics */,
+				C0000000000000000000001A /* Export */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -156,6 +212,9 @@
 			isa = PBXGroup;
 			children = (
 				B00000000000000000000005 /* HistoryView.swift */,
+				B00000000000000000000028 /* HistoryFilterSheet.swift */,
+				B00000000000000000000029 /* HistoryListComponents.swift */,
+				B0000000000000000000002C /* HistoryWallView.swift */,
 			);
 			path = History;
 			sourceTree = "<group>";
@@ -178,6 +237,12 @@
 				B00000000000000000000014 /* AppShellNavigationTests.swift */,
 				B0000000000000000000001A /* PhotoLibraryServiceTests.swift */,
 				B00000000000000000000022 /* OCRAndVenueSuggestionTests.swift */,
+				B00000000000000000000025 /* CoverChainTests.swift */,
+				B00000000000000000000027 /* ExhibitionHistoryQueryTests.swift */,
+				B0000000000000000000002D /* HangingWallAppIntegrationTests.swift */,
+				B00000000000000000000033 /* ExhibitionDetailTests.swift */,
+				B00000000000000000000037 /* BackfillTests.swift */,
+				B0000000000000000000003C /* StatisticsAndExportTests.swift */,
 			);
 			path = ExhibitionAppTests;
 			sourceTree = "<group>";
@@ -195,6 +260,7 @@
 			isa = PBXGroup;
 			children = (
 				C0000000000000000000000C /* Models */,
+				C00000000000000000000013 /* Queries */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -206,6 +272,11 @@
 				C0000000000000000000000F /* PhotoLibrary */,
 				C00000000000000000000010 /* OCR */,
 				C00000000000000000000011 /* Venues */,
+				C00000000000000000000012 /* Clipboard */,
+				C00000000000000000000014 /* WallState */,
+				C00000000000000000000016 /* ExhibitionDetail */,
+				C00000000000000000000018 /* Backfill */,
+				C0000000000000000000001B /* Export */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -213,6 +284,8 @@
 		C0000000000000000000000B /* EngineAdapters */ = {
 			isa = PBXGroup;
 			children = (
+				B00000000000000000000023 /* CoverSourceResolver.swift */,
+				B0000000000000000000002A /* HangingWallRecordAdapter.swift */,
 			);
 			path = EngineAdapters;
 			sourceTree = "<group>";
@@ -274,6 +347,91 @@
 				B0000000000000000000001F /* VenueAutocompleteService.swift */,
 			);
 			path = Venues;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000012 /* Clipboard */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000024 /* ImagePasteboardService.swift */,
+			);
+			path = Clipboard;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000013 /* Queries */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000026 /* ExhibitionHistoryQuery.swift */,
+				B00000000000000000000038 /* ExhibitionStatisticsQuery.swift */,
+			);
+			path = Queries;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000014 /* WallState */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000002B /* YearWallStateStore.swift */,
+			);
+			path = WallState;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000015 /* ExhibitionDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000002F /* ExhibitionDetailView.swift */,
+				B00000000000000000000030 /* ExhibitionPhotoGallery.swift */,
+				B00000000000000000000031 /* PhotoFullScreenViewer.swift */,
+				B00000000000000000000032 /* PhotoAdditionSheet.swift */,
+			);
+			path = ExhibitionDetail;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000016 /* ExhibitionDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000002E /* ExhibitionDetailService.swift */,
+			);
+			path = ExhibitionDetail;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000017 /* Backfill */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000035 /* BackfillFlow.swift */,
+				B00000000000000000000036 /* BackfillPromptCard.swift */,
+			);
+			path = Backfill;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000018 /* Backfill */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000034 /* BackfillService.swift */,
+			);
+			path = Backfill;
+			sourceTree = "<group>";
+		};
+		C00000000000000000000019 /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000039 /* StatisticsView.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000001A /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000003B /* ExportView.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		C0000000000000000000001B /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000003A /* ExhibitionExportService.swift */,
+			);
+			path = Export;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -408,6 +566,26 @@
 				A0000000000000000000001D /* VenueAutocompleteService.swift in Sources */,
 				A0000000000000000000001E /* CandidateChipRow.swift in Sources */,
 				A0000000000000000000001F /* ManualEntryAssistance.swift in Sources */,
+				A00000000000000000000021 /* CoverSourceResolver.swift in Sources */,
+				A00000000000000000000022 /* ImagePasteboardService.swift in Sources */,
+				A00000000000000000000024 /* ExhibitionHistoryQuery.swift in Sources */,
+				A00000000000000000000026 /* HistoryFilterSheet.swift in Sources */,
+				A00000000000000000000027 /* HistoryListComponents.swift in Sources */,
+				A00000000000000000000028 /* HangingWallRecordAdapter.swift in Sources */,
+				A00000000000000000000029 /* YearWallStateStore.swift in Sources */,
+				A0000000000000000000002A /* HistoryWallView.swift in Sources */,
+				A0000000000000000000002C /* ExhibitionDetailService.swift in Sources */,
+				A0000000000000000000002D /* ExhibitionDetailView.swift in Sources */,
+				A0000000000000000000002E /* ExhibitionPhotoGallery.swift in Sources */,
+				A0000000000000000000002F /* PhotoFullScreenViewer.swift in Sources */,
+				A00000000000000000000030 /* PhotoAdditionSheet.swift in Sources */,
+				A00000000000000000000032 /* BackfillService.swift in Sources */,
+				A00000000000000000000033 /* BackfillFlow.swift in Sources */,
+				A00000000000000000000034 /* BackfillPromptCard.swift in Sources */,
+				A00000000000000000000036 /* ExhibitionStatisticsQuery.swift in Sources */,
+				A00000000000000000000037 /* StatisticsView.swift in Sources */,
+				A00000000000000000000038 /* ExhibitionExportService.swift in Sources */,
+				A00000000000000000000039 /* ExportView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -421,6 +599,12 @@
 				A00000000000000000000013 /* AppShellNavigationTests.swift in Sources */,
 				A00000000000000000000019 /* PhotoLibraryServiceTests.swift in Sources */,
 				A00000000000000000000020 /* OCRAndVenueSuggestionTests.swift in Sources */,
+				A00000000000000000000023 /* CoverChainTests.swift in Sources */,
+				A00000000000000000000025 /* ExhibitionHistoryQueryTests.swift in Sources */,
+				A0000000000000000000002B /* HangingWallAppIntegrationTests.swift in Sources */,
+				A00000000000000000000031 /* ExhibitionDetailTests.swift in Sources */,
+				A00000000000000000000035 /* BackfillTests.swift in Sources */,
+				A0000000000000000000003A /* StatisticsAndExportTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

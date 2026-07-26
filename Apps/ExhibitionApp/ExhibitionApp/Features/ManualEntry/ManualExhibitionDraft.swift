@@ -1,4 +1,5 @@
 import Foundation
+import ExhibitionPosterLayout
 
 enum ManualEntrySuggestionField {
     case title
@@ -22,6 +23,7 @@ struct ManualExhibitionDraft {
     var privateNote = ""
     var tagsText = ""
     var generatedCoverSeed = Int.random(in: 0...Int.max)
+    var coverPhotoIdentifier: String?
     var photos: [PhotoReferenceInput] = []
 
     mutating func applySuggestion(
@@ -59,6 +61,75 @@ struct ManualExhibitionDraft {
         }
     }
 
+    mutating func applyPastedCover(_ material: PastedCoverMaterial) {
+        coverPhotoIdentifier = material.coverPhotoIdentifier
+        let nextSortOrder = (photos.map(\.sortOrder).max() ?? -1) + 1
+        let pastedReference = PhotoReferenceInput(
+            localIdentifier: material.reference.localIdentifier,
+            capturedAt: material.reference.capturedAt,
+            sortOrder: photos.isEmpty ? 0 : nextSortOrder,
+            lastAvailability: material.reference.lastAvailability
+        )
+
+        if let existingIndex = photos.firstIndex(
+            where: { $0.localIdentifier == pastedReference.localIdentifier }
+        ) {
+            let existing = photos[existingIndex]
+            photos[existingIndex] = PhotoReferenceInput(
+                localIdentifier: existing.localIdentifier,
+                capturedAt: existing.capturedAt ?? pastedReference.capturedAt,
+                sortOrder: existing.sortOrder,
+                lastAvailability: pastedReference.lastAvailability
+            )
+        } else {
+            photos.append(pastedReference)
+        }
+    }
+
+    mutating func applyAvailabilityUpdates(
+        _ updates: [String: PhotoAvailabilityStatus]
+    ) {
+        photos = photos.map { photo in
+            guard let availability = updates[photo.localIdentifier],
+                  availability != photo.lastAvailability else {
+                return photo
+            }
+            return PhotoReferenceInput(
+                localIdentifier: photo.localIdentifier,
+                capturedAt: photo.capturedAt,
+                sortOrder: photo.sortOrder,
+                lastAvailability: availability
+            )
+        }
+    }
+
+    mutating func rerollGeneratedCover(
+        using generator: () -> Int = { Int.random(in: 0...Int.max) }
+    ) {
+        let previousSeed = generatedCoverSeed
+        let proposedSeed = generator()
+        generatedCoverSeed = proposedSeed == previousSeed
+            ? (previousSeed == .max ? 0 : previousSeed + 1)
+            : proposedSeed
+    }
+
+    var coverResolutionInput: CoverResolutionInput {
+        CoverResolutionInput(
+            specifiedPhotoIdentifier: coverPhotoIdentifier,
+            photos: photos.map {
+                CoverPhotoCandidate(
+                    localIdentifier: $0.localIdentifier,
+                    sortOrder: $0.sortOrder
+                )
+            },
+            generatedCover: GeneratedCoverDescriptor(
+                title: title,
+                seed: generatedCoverSeed,
+                paletteVersion: .current
+            )
+        )
+    }
+
     var creationInput: ExhibitionCreationInput {
         ExhibitionCreationInput(
             title: title,
@@ -69,6 +140,7 @@ struct ManualExhibitionDraft {
             rating: rating == 0 ? nil : rating,
             publicReview: publicReview,
             privateNote: privateNote,
+            coverPhotoIdentifier: coverPhotoIdentifier,
             generatedCoverSeed: generatedCoverSeed,
             venueName: venueName,
             venueAddress: venueAddress,

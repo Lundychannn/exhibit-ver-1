@@ -17,7 +17,10 @@ struct PhotoSelectionCoordinator {
         guard !identifiers.isEmpty else { return .ready([]) }
 
         let authorization = await photoLibrary.requestAuthorization(for: .readWrite)
-        guard authorization != .denied else { return .denied }
+        guard authorization != .denied,
+              authorization != .notDetermined else {
+            return .denied
+        }
 
         let metadata = await photoLibrary.metadata(for: identifiers)
         let availableIdentifiers = Set(metadata.map(\.localIdentifier))

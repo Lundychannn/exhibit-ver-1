@@ -22,6 +22,7 @@ struct ManualEntryFlow: View {
     @Environment(\.modelContext) private var modelContext
 
     private let photoLibrary: any PhotoLibraryServing
+    private let imagePasteboard: any ImagePasteboardServing
 
     @State private var assistance: ManualEntryAssistance
     @State private var step: ManualEntryStep = .sourceStart
@@ -31,13 +32,17 @@ struct ManualEntryFlow: View {
     @State private var isProcessingMaterial = false
     @State private var showsCamera = false
     @State private var showsLimitedAccessPrompt = false
+    @State private var hasPasteboardImage = false
+    @State private var resolvedCoverSource: ResolvedCoverSource?
     @State private var errorMessage: String?
 
     init(
         photoLibrary: any PhotoLibraryServing = PhotoKitLibraryService(),
-        textRecognizer: any TextRecognitionServing = VisionTextRecognitionService()
+        textRecognizer: any TextRecognitionServing = VisionTextRecognitionService(),
+        imagePasteboard: any ImagePasteboardServing = SystemImagePasteboardService()
     ) {
         self.photoLibrary = photoLibrary
+        self.imagePasteboard = imagePasteboard
         _assistance = State(
             initialValue: ManualEntryAssistance(
                 photoLibrary: photoLibrary,
@@ -73,6 +78,12 @@ struct ManualEntryFlow: View {
         .onChange(of: pickerItems) { _, newItems in
             guard !newItems.isEmpty else { return }
             Task { await receivePickerItems(newItems) }
+        }
+        .task {
+            hasPasteboardImage = PasteboardCoverCoordinator(
+                pasteboard: imagePasteboard,
+                photoLibrary: photoLibrary
+            ).detectImageWithoutReading()
         }
         .task(id: venueLookupKey) {
             guard step == .manualForm else {
@@ -154,6 +165,16 @@ struct ManualEntryFlow: View {
                 }
                 .buttonStyle(.bordered)
                 .accessibilityIdentifier("manual-flow-library-button")
+
+                if hasPasteboardImage {
+                    Button {
+                        Task { await pasteImageAsSpecifiedCover() }
+                    } label: {
+                        Label("貼上作封面", systemImage: "doc.on.clipboard")
+                    }
+                    .buttonStyle(.bordered)
+                    .accessibilityIdentifier("manual-flow-paste-cover-button")
+                }
 
                 Button("純手動") {
                     step = .manualForm
@@ -250,13 +271,30 @@ struct ManualEntryFlow: View {
 
     private var confirmation: some View {
         Form {
-            Section("生成式 fallback 封面") {
-                ExhibitionPosterCard(
-                    title: previewTitle,
-                    seed: draft.generatedCoverSeed,
-                    paletteVersion: .current
+            Section("封面預覽") {
+                ResolvedCoverView(
+                    source: resolvedCoverSource ?? fallbackCoverSource,
+                    photoLibrary: photoLibrary
                 )
                 .accessibilityHidden(true)
+
+                LabeledContent(
+                    "來源",
+                    value: (resolvedCoverSource ?? fallbackCoverSource).displayName
+                )
+
+                if (resolvedCoverSource ?? fallbackCoverSource).isGenerated {
+                    Button("換一張") {
+                        draft.rerollGeneratedCover()
+                        resolvedCoverSource = fallbackCoverSource
+                    }
+                    .accessibilityIdentifier("manual-reroll-cover-button")
+
+                    Text("seed \(draft.generatedCoverSeed) · \(PosterPaletteVersion.current.rawValue)")
+                        .font(.caption.monospaced())
+                        .foregroundStyle(.secondary)
+                        .accessibilityIdentifier("generated-cover-parameters")
+                }
             }
             Section("確認資料") {
                 LabeledContent("展名", value: previewTitle)
@@ -279,6 +317,9 @@ struct ManualEntryFlow: View {
                     .frame(maxWidth: .infinity)
             }
         }
+        .task(id: draft.coverResolutionInput) {
+            await resolveCoverPreview()
+        }
     }
 
     private var navigationTitle: String {
@@ -292,6 +333,10 @@ struct ManualEntryFlow: View {
     private var previewTitle: String {
         let normalized = RecordNormalization.displayText(draft.title)
         return normalized.isEmpty ? "未命名展覽" : normalized
+    }
+
+    private var fallbackCoverSource: ResolvedCoverSource {
+        .generated(draft.coverResolutionInput.generatedCover)
     }
 
     private var venueLookupKey: VenueLookupKey {
@@ -396,6 +441,36 @@ struct ManualEntryFlow: View {
             errorMessage = error.localizedDescription
         }
         isProcessingMaterial = false
+    }
+
+    private func pasteImageAsSpecifiedCover() async {
+        isProcessingMaterial = true
+        defer { isProcessingMaterial = false }
+
+        do {
+            let coordinator = PasteboardCoverCoordinator(
+                pasteboard: imagePasteboard,
+                photoLibrary: photoLibrary
+            )
+            guard let material = try await coordinator.pasteImageAsCoverAfterUserAction() else {
+                hasPasteboardImage = false
+                errorMessage = "剪貼簿目前沒有可貼上的圖片。"
+                return
+            }
+            draft.applyPastedCover(material)
+            resolvedCoverSource = nil
+            hasPasteboardImage = false
+            step = .manualForm
+        } catch {
+            errorMessage = error.localizedDescription
+        }
+    }
+
+    private func resolveCoverPreview() async {
+        let resolution = await CoverSourceResolver(photoLibrary: photoLibrary)
+            .resolve(draft.coverResolutionInput)
+        draft.applyAvailabilityUpdates(resolution.availabilityUpdates)
+        resolvedCoverSource = resolution.source
     }
 
     private func save(as ingestionState: IngestionState) {

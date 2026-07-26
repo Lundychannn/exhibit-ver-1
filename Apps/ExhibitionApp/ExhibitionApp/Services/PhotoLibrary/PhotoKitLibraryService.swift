@@ -40,10 +40,52 @@ final class PhotoKitLibraryService: PhotoLibraryServing {
         assets.enumerateObjects { asset, _, _ in
             metadataByIdentifier[asset.localIdentifier] = PhotoAssetMetadata(
                 localIdentifier: asset.localIdentifier,
-                creationDate: asset.creationDate
+                creationDate: asset.creationDate,
+                pixelWidth: asset.pixelWidth,
+                pixelHeight: asset.pixelHeight
             )
         }
         return localIdentifiers.compactMap { metadataByIdentifier[$0] }
+    }
+
+    func assets(
+        in creationDateInterval: DateInterval
+    ) async -> [PhotoAssetMetadata] {
+        guard authorizationStatus(for: .readWrite) != .denied else {
+            return []
+        }
+
+        let options = PHFetchOptions()
+        options.predicate = NSPredicate(
+            format: "creationDate >= %@ AND creationDate < %@",
+            creationDateInterval.start as NSDate,
+            creationDateInterval.end as NSDate
+        )
+        options.sortDescriptors = [
+            NSSortDescriptor(key: "creationDate", ascending: true),
+        ]
+
+        let assets = PHAsset.fetchAssets(with: .image, options: options)
+        var result: [PhotoAssetMetadata] = []
+        result.reserveCapacity(assets.count)
+        assets.enumerateObjects { asset, _, _ in
+            result.append(
+                PhotoAssetMetadata(
+                    localIdentifier: asset.localIdentifier,
+                    creationDate: asset.creationDate,
+                    pixelWidth: asset.pixelWidth,
+                    pixelHeight: asset.pixelHeight
+                )
+            )
+        }
+        return result.sorted {
+            let lhsDate = $0.creationDate ?? .distantFuture
+            let rhsDate = $1.creationDate ?? .distantFuture
+            if lhsDate == rhsDate {
+                return $0.localIdentifier < $1.localIdentifier
+            }
+            return lhsDate < rhsDate
+        }
     }
 
     func thumbnail(
@@ -58,13 +100,35 @@ final class PhotoKitLibraryService: PhotoLibraryServing {
         options.isNetworkAccessAllowed = true
 
         return await withCheckedContinuation { continuation in
+            let pendingContinuation = Mutex<CheckedContinuation<UIImage?, Never>?>(
+                continuation
+            )
             imageManager.requestImage(
                 for: asset,
                 targetSize: targetSize,
                 contentMode: .aspectFill,
                 options: options
-            ) { image, _ in
-                continuation.resume(returning: image)
+            ) { image, info in
+                if let image {
+                    pendingContinuation.withLock {
+                        $0?.resume(returning: image)
+                        $0 = nil
+                    }
+                    return
+                }
+
+                let wasCancelled = info?[PHImageCancelledKey] as? Bool == true
+                let hasError = info?[PHImageErrorKey] != nil
+                guard wasCancelled || hasError else {
+                    // PhotoKit can emit an interim nil result before a usable
+                    // local or iCloud-backed thumbnail arrives.
+                    return
+                }
+
+                pendingContinuation.withLock {
+                    $0?.resume(returning: nil)
+                    $0 = nil
+                }
             }
         }
     }
@@ -146,7 +210,9 @@ final class PhotoKitLibraryService: PhotoLibraryServing {
         let fetchedMetadata = await metadata(for: [identifier]).first
         return fetchedMetadata ?? PhotoAssetMetadata(
             localIdentifier: identifier,
-            creationDate: creationDate
+            creationDate: creationDate,
+            pixelWidth: Int(image.size.width * image.scale),
+            pixelHeight: Int(image.size.height * image.scale)
         )
     }
 
@@ -163,7 +229,9 @@ final class PhotoKitLibraryService: PhotoLibraryServing {
             .full
         case .limited:
             .limited
-        case .denied, .restricted, .notDetermined:
+        case .notDetermined:
+            .notDetermined
+        case .denied, .restricted:
             .denied
         @unknown default:
             .denied
